@@ -1,0 +1,12 @@
+ {
+    "name":"blindpwn",
+    "flag":"midnight{m4k3_y0ur_w4y_through_d4rkness}",
+    "chall_type":"pwn",
+    "points":50,
+    "hint":"Where are you?",
+    "info":"We did a portscan of their network and found this service. Looks vulnerable.",
+    "author":"ZetaTwo",
+    "play_url":"nc crypto.midnightsunctf.se 31337 | nc 34.249.127.77 31337",
+    "download_url":"",
+    "bonus":3
+},

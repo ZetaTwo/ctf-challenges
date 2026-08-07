@@ -1,0 +1,12 @@
+{
+    "name":"diary",
+    "flag":"midnight{if_an_object_ref_falls_and_no_one_hears}",
+    "chall_type":"for",
+    "points":50,
+    "hint":"",
+    "info":"We found a torn diary on the ground. It seems to belong to a local boy.",
+    "author":"ZetaTwo",
+    "play_url":"",
+    "download_url":"diary.tgz",
+    "bonus":3
+},

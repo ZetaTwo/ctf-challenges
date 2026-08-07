@@ -36,13 +36,14 @@ this table.
 <!-- BEGIN SOURCES -->
 | Event | Repo | Path | Status |
 |---|---|---|---|
-| Midnight Sun 2018 | [https://github.com/ZetaTwo/midnightsunctf-2018](https://github.com/ZetaTwo/midnightsunctf-2018) |  | not-started |
-| Midnight Sun 2019 Quals | [https://github.com/ZetaTwo/midnightsunctf-2019](https://github.com/ZetaTwo/midnightsunctf-2019) |  | not-started |
-| Midnight Sun 2019 Finals | [https://github.com/ZetaTwo/midnightsunctf-2019](https://github.com/ZetaTwo/midnightsunctf-2019) |  | not-started |
-| Midnight Sun 2020 Quals | [https://github.com/ZetaTwo/midnightsunctf-2020](https://github.com/ZetaTwo/midnightsunctf-2020) |  | not-started |
-| Midnight Sun 2020 Finals | [https://github.com/ZetaTwo/midnightsunctf-2020](https://github.com/ZetaTwo/midnightsunctf-2020) |  | not-started |
-| Midnight Sun 2021 Quals | [https://github.com/ZetaTwo/midnightsunctf-2021](https://github.com/ZetaTwo/midnightsunctf-2021) |  | not-started |
-| Midnight Sun 2021 Finals | [https://github.com/ZetaTwo/midnightsunctf-2021](https://github.com/ZetaTwo/midnightsunctf-2021) |  | not-started |
+| Midnight Sun 2018 Quals | [git@github.com:ZetaTwo/midnightsunctf-2018.git](git@github.com:ZetaTwo/midnightsunctf-2018.git) | challenges | done |
+| Midnight Sun 2018 Finals | [git@github.com:ZetaTwo/midnightsunctf-2018.git](git@github.com:ZetaTwo/midnightsunctf-2018.git) | finals/challenges | done |
+| Midnight Sun 2019 Quals | [git@github.com:ZetaTwo/midnightsunctf-2019.git](git@github.com:ZetaTwo/midnightsunctf-2019.git) |  | not-started |
+| Midnight Sun 2019 Finals | [git@github.com:ZetaTwo/midnightsunctf-2019.git](git@github.com:ZetaTwo/midnightsunctf-2019.git) |  | not-started |
+| Midnight Sun 2020 Quals | [git@github.com:ZetaTwo/midnightsunctf-2020.git](git@github.com:ZetaTwo/midnightsunctf-2020.git) |  | not-started |
+| Midnight Sun 2020 Finals | [git@github.com:ZetaTwo/midnightsunctf-2020.git](git@github.com:ZetaTwo/midnightsunctf-2020.git) |  | not-started |
+| Midnight Sun 2021 Quals | [git@github.com:ZetaTwo/midnightsunctf-2021.git](git@github.com:ZetaTwo/midnightsunctf-2021.git) |  | not-started |
+| Midnight Sun 2021 Finals | [git@github.com:ZetaTwo/midnightsunctf-2021.git](git@github.com:ZetaTwo/midnightsunctf-2021.git) |  | not-started |
 | Google CTF 2021 | [https://github.com/google/google-ctf](https://github.com/google/google-ctf) |  | not-started |
 | Google CTF 2022 | [https://github.com/google/google-ctf](https://github.com/google/google-ctf) |  | not-started |
 | Google CTF 2023 | [https://github.com/google/google-ctf](https://github.com/google/google-ctf) |  | not-started |
@@ -76,5 +77,12 @@ this table.
 ## Index
 
 <!-- BEGIN CHALLENGE INDEX -->
-_No challenges archived yet._
+| Year | Event | Challenge | Category | Difficulty |
+|---|---|---|---|---|
+| 2018 | Midnight Sun 2018 Finals | [Blinder Pwn](events/2018-midnight-sun-finals/blinderpwn/README.md) | pwn | hard |
+| 2018 | Midnight Sun 2018 Finals | [Crawling Code Creature](events/2018-midnight-sun-finals/creature/README.md) | rev | hard |
+| 2018 | Midnight Sun 2018 Finals | [Encrypted ESPionage Equipment](events/2018-midnight-sun-finals/wifi-dga/README.md) | rev | hard |
+| 2018 | Midnight Sun 2018 Quals | [blindpwn](events/2018-midnight-sun-quals/blindpwn/README.md) | pwn | easy |
+| 2018 | Midnight Sun 2018 Quals | [diary](events/2018-midnight-sun-quals/diary/README.md) | forensics | easy |
+| 2018 | Midnight Sun 2018 Quals | [whistleblower](events/2018-midnight-sun-quals/whistleblower/README.md) | crypto | medium |
 <!-- END CHALLENGE INDEX -->
