@@ -42,8 +42,8 @@ this table.
 |---|---|---|---|
 | Midnight Sun 2018 Quals | [git@github.com:ZetaTwo/midnightsunctf-2018.git](git@github.com:ZetaTwo/midnightsunctf-2018.git) | challenges | done |
 | Midnight Sun 2018 Finals | [git@github.com:ZetaTwo/midnightsunctf-2018.git](git@github.com:ZetaTwo/midnightsunctf-2018.git) | finals/challenges | done |
-| Midnight Sun 2019 Quals | [git@github.com:ZetaTwo/midnightsunctf-2019.git](git@github.com:ZetaTwo/midnightsunctf-2019.git) |  | not-started |
-| Midnight Sun 2019 Finals | [git@github.com:ZetaTwo/midnightsunctf-2019.git](git@github.com:ZetaTwo/midnightsunctf-2019.git) |  | not-started |
+| Midnight Sun 2019 Quals | [git@github.com:ZetaTwo/midnightsunctf-2019.git](git@github.com:ZetaTwo/midnightsunctf-2019.git) | qualifiers/zetatwo | done |
+| Midnight Sun 2019 Finals | [git@github.com:ZetaTwo/midnightsunctf-2019.git](git@github.com:ZetaTwo/midnightsunctf-2019.git) | finals/zetatwo | done |
 | Midnight Sun 2020 Quals | [git@github.com:ZetaTwo/midnightsunctf-2020.git](git@github.com:ZetaTwo/midnightsunctf-2020.git) |  | not-started |
 | Midnight Sun 2020 Finals | [git@github.com:ZetaTwo/midnightsunctf-2020.git](git@github.com:ZetaTwo/midnightsunctf-2020.git) |  | not-started |
 | Midnight Sun 2021 Quals | [git@github.com:ZetaTwo/midnightsunctf-2021.git](git@github.com:ZetaTwo/midnightsunctf-2021.git) |  | not-started |
@@ -89,4 +89,8 @@ this table.
 | 2018 | Midnight Sun 2018 Quals | [blindpwn](events/2018/midnight-sun-quals/blindpwn/README.md) | pwn | easy |
 | 2018 | Midnight Sun 2018 Quals | [diary](events/2018/midnight-sun-quals/diary/README.md) | forensics | easy |
 | 2018 | Midnight Sun 2018 Quals | [whistleblower](events/2018/midnight-sun-quals/whistleblower/README.md) | crypto | medium |
+| 2019 | Midnight Sun 2019 Finals | [Essay](events/2019/midnight-sun-finals/essay/README.md) | pwn | unknown |
+| 2019 | Midnight Sun 2019 Finals | [Essay V2](events/2019/midnight-sun-finals/essay2/README.md) | pwn | unknown |
+| 2019 | Midnight Sun 2019 Quals | [Dr. Evil](events/2019/midnight-sun-quals/dr-evil/README.md) | forensics | unknown |
+| 2019 | Midnight Sun 2019 Quals | [polyshell](events/2019/midnight-sun-quals/polyshell/README.md) | misc | unknown |
 <!-- END CHALLENGE INDEX -->

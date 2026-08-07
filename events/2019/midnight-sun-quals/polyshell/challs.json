@@ -1,0 +1,16 @@
+{
+	"name": "polyshell",
+	"flag": "Its_shellz_all_the_w4y_d0wn",
+	"category": "misc",
+	"tags": ["programming"],
+	"points": 1337,
+	"info": "You might be cool, but are you 5 popped shells cool?",
+	"author": "ZetaTwo",
+	"play_url": "nc polyshell-01.play.midnightsunctf.se 30000",
+	"download_url": "",
+	"update": false,
+	"status_check": {
+		"enabled": true,
+		"targets": ["polyshell-01.play.midnightsunctf.se:30000"]
+	}
+}

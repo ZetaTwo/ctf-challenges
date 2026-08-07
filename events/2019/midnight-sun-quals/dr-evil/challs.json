@@ -1,0 +1,16 @@
+{
+	"name": "Dr. Evil",
+	"flag": "1_Milli0n_evil_b1tz!",
+	"category": "forensics",
+	"tags": ["network"],
+	"points": 1337,
+	"info": "We have managed to intercept communications from Dr. Evil's base but it seems to be encrypted. Can you recover the secret message.",
+	"author": "ZetaTwo",
+	"play_url": "",
+	"download_url": "dist.tgz",
+	"update": false,
+	"status_check": {
+		"enabled": false,
+		"targets": []
+	}
+}

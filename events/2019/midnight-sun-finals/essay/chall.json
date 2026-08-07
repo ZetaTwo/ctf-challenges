@@ -1,0 +1,16 @@
+{
+	"name": "Essay",
+	"flag": "its_4ll_jUst_d4TA_in_dat_e55ay",
+	"category": "pwn",
+	"tags": ["pwn", "shellcode"],
+	"points": 31337,
+	"info": "The teacher has given you a writing assignment for the weekend and you are short on time. You did manage get a copy of the spell checking program he uses for the assignments. Maybe you can trick him and save some time.",
+	"author": "ZetaTwo",
+	"play_url": "nc essay-01.play.midnightsunctf.se 31337",
+	"download_url": "essay.tar.gz",
+	"update": false,
+	"status_check": {
+		"enabled": false,
+		"targets": ["essay-01.play.midnightsunctf.se:31337"]
+	}
+}
