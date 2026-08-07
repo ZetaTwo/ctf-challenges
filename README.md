@@ -21,33 +21,41 @@ format. Helper scripts:
 - `scripts/find_author_challenges.py <path-to-cloned-source-repo>` — scans a
   cloned repo for author metadata / git-blame signals to find candidate
   challenges.
-- `scripts/generate_index.py` — rebuilds the index table below from every
-  challenge's front-matter. Run after adding challenges.
+- `scripts/generate_index.py` — rebuilds both tables below (sources and
+  challenge index) from `sources.yaml` and each challenge's front-matter.
+  Run after adding a source repo URL or importing challenges.
 
-## CTFs
+## Sources
 
-Events to source challenges from (checked off once extracted):
+Tracked in `sources.yaml` (event name, source repo URL, import status).
+Update that file — filling in a `repo` URL or flipping `status` to
+`in-progress`/`done` — then rerun `scripts/generate_index.py` to refresh
+this table.
 
-* [ ] Midnight Sun 2019 Quals
-* [ ] Midnight Sun 2019 Finals
-* [ ] Midnight Sun 2020 Quals
-* [ ] Midnight Sun 2020 Finals
-* [ ] Midnight Sun 2021 Quals
-* [ ] Midnight Sun 2021 Finals
-* [ ] Google CTF 2021
-* [ ] Google CTF 2022
-* [ ] Google CTF 2023
-* [ ] Google CTF 2024
-* [ ] LiveCTF 2022 Finals
-* [ ] LiveCTF 2023 Quals
-* [ ] LiveCTF 2023 Finals
-* [ ] LiveCTF 2024 Quals
-* [ ] LiveCTF 2024 Finals
-* [ ] LiveCTF 2025 Quals
-* [ ] LiveCTF 2025 Finals
-* [ ] LiveCTF 2026 Quals
-* [ ] Säkerhets-SM 2016-2026
-* [ ] SNHT ???
+<!-- BEGIN SOURCES -->
+| Event | Repo | Status |
+|---|---|---|
+| Midnight Sun 2019 Quals | _unknown_ | not-started |
+| Midnight Sun 2019 Finals | _unknown_ | not-started |
+| Midnight Sun 2020 Quals | _unknown_ | not-started |
+| Midnight Sun 2020 Finals | _unknown_ | not-started |
+| Midnight Sun 2021 Quals | _unknown_ | not-started |
+| Midnight Sun 2021 Finals | _unknown_ | not-started |
+| Google CTF 2021 | _unknown_ | not-started |
+| Google CTF 2022 | _unknown_ | not-started |
+| Google CTF 2023 | _unknown_ | not-started |
+| Google CTF 2024 | _unknown_ | not-started |
+| LiveCTF 2022 Finals | _unknown_ | not-started |
+| LiveCTF 2023 Quals | _unknown_ | not-started |
+| LiveCTF 2023 Finals | _unknown_ | not-started |
+| LiveCTF 2024 Quals | _unknown_ | not-started |
+| LiveCTF 2024 Finals | _unknown_ | not-started |
+| LiveCTF 2025 Quals | _unknown_ | not-started |
+| LiveCTF 2025 Finals | _unknown_ | not-started |
+| LiveCTF 2026 Quals | _unknown_ | not-started |
+| Säkerhets-SM 2016-2026 | _unknown_ | not-started |
+| SNHT ??? | _unknown_ | not-started |
+<!-- END SOURCES -->
 
 ## Index
 

@@ -1,0 +1,110 @@
+# Tracks which CTF-organizer repos challenges are sourced from and import status.
+# status: not-started | in-progress | done
+- event: Midnight Sun 2018
+  repo: https://github.com/ZetaTwo/midnightsunctf-2018
+  status: not-started
+- event: Midnight Sun 2019 Quals
+  repo: https://github.com/ZetaTwo/midnightsunctf-2019
+  status: not-started
+- event: Midnight Sun 2019 Finals
+  repo: https://github.com/ZetaTwo/midnightsunctf-2019
+  status: not-started
+- event: Midnight Sun 2020 Quals
+  repo: https://github.com/ZetaTwo/midnightsunctf-2020
+  status: not-started
+- event: Midnight Sun 2020 Finals
+  repo: https://github.com/ZetaTwo/midnightsunctf-2020
+  status: not-started
+- event: Midnight Sun 2021 Quals
+  repo: https://github.com/ZetaTwo/midnightsunctf-2021
+  status: not-started
+- event: Midnight Sun 2021 Finals
+  repo: https://github.com/ZetaTwo/midnightsunctf-2021
+  status: not-started
+- event: Google CTF 2021
+  repo: https://github.com/google/google-ctf
+  status: not-started
+- event: Google CTF 2022
+  repo: https://github.com/google/google-ctf
+  status: not-started
+- event: Google CTF 2023
+  repo: https://github.com/google/google-ctf
+  status: not-started
+- event: Google CTF 2024
+  repo: https://github.com/google/google-ctf
+  status: not-started
+- event: LiveCTF 2022 Finals
+  repo: https://github.com/Live-CTF/LiveCTF-DEFCON30
+  status: not-started
+- event: LiveCTF 2023 Quals
+  repo: https://github.com/Live-CTF/LiveCTF-DEFCON31
+  status: not-started
+- event: LiveCTF 2023 Finals
+  repo: https://github.com/Live-CTF/LiveCTF-DEFCON31
+  status: not-started
+- event: LiveCTF 2024 Quals
+  repo: https://github.com/Live-CTF/LiveCTF-DEFCON32
+  status: not-started
+- event: LiveCTF 2024 Finals
+  repo: https://github.com/Live-CTF/LiveCTF-DEFCON32
+  status: not-started
+- event: LiveCTF 2025 Quals
+  repo: https://github.com/Live-CTF/LiveCTF-DEFCON33
+  status: not-started
+- event: LiveCTF 2025 Finals
+  repo: https://github.com/Live-CTF/LiveCTF-DEFCON33
+  status: not-started
+- event: LiveCTF 2026 Quals
+  repo: https://github.com/Live-CTF/LiveCTF-DEFCON34
+  status: not-started
+- event: Säkerhets-SM 2016
+  repo: https://github.com/Kodsport/sakerhetssm-2016
+  status: not-started
+- event: Säkerhets-SM 2016
+  repo: https://github.com/Kodsport/sakerhetssm-2016
+  status: not-started
+- event: Säkerhets-SM 2019
+  repo: https://github.com/Kodsport/sakerhetssm-2019
+  status: not-started
+- event: Säkerhets-SM 2020
+  repo: https://github.com/Kodsport/sakerhetssm-2020
+  status: not-started
+- event: Säkerhets-SM 2021 Kval
+  repo: https://github.com/Kodsport/sakerhetssm-2021
+  status: not-started
+- event: Säkerhets-SM 2021 Final
+  repo: https://github.com/Kodsport/sakerhetssm-2021
+  status: not-started
+- event: Säkerhets-SM 2022 Kval
+  repo: https://github.com/Kodsport/sakerhetssm-2022
+  status: not-started
+- event: Säkerhets-SM 2022 Final
+  repo: https://github.com/Kodsport/sakerhetssm-2022
+  status: not-started
+- event: Säkerhets-SM 2023 Kval
+  repo: https://github.com/Kodsport/sakerhetssm-2023
+  status: not-started
+- event: Säkerhets-SM 2023 Final
+  repo: https://github.com/Kodsport/sakerhetssm-2023
+  status: not-started
+- event: Säkerhets-SM 2024 Kval
+  repo: https://github.com/Kodsport/sakerhetssm-problemskapning
+  status: not-started
+- event: Säkerhets-SM 2024 Final
+  repo: https://github.com/Kodsport/sakerhetssm-problemskapning
+  status: not-started
+- event: Säkerhets-SM 2025 Kval
+  repo: https://github.com/Kodsport/sakerhetssm-problemskapning
+  status: not-started
+- event: Säkerhets-SM 2025 Final
+  repo: https://github.com/Kodsport/sakerhetssm-problemskapning
+  status: not-started
+- event: Säkerhets-SM 2026 Kval
+  repo: https://github.com/Kodsport/sakerhetssm-problemskapning
+  status: not-started
+- event: Säkerhets-SM 2026 Final
+  repo: https://github.com/Kodsport/sakerhetssm-problemskapning
+  status: not-started
+- event: SNHT ???
+  repo: null
+  status: not-started

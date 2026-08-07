@@ -1,8 +1,11 @@
 #!/usr/bin/env python3
-"""Regenerate the index table in the root README.md from per-challenge front-matter.
+"""Regenerate the generated tables in the root README.md.
 
-Walks events/*/*/README.md, parses each file's YAML front-matter, and writes a
-Markdown table between the BEGIN/END markers in the root README.md.
+Two tables are kept in sync:
+- Challenge index: walks events/*/*/README.md, parses each file's YAML
+  front-matter, and writes a table between the CHALLENGE INDEX markers.
+- Sources: reads sources.yaml (event name / source repo / import status)
+  and writes a table between the SOURCES markers.
 """
 import re
 import sys
@@ -13,9 +16,12 @@ import yaml
 ROOT = Path(__file__).resolve().parent.parent
 EVENTS_DIR = ROOT / "events"
 ROOT_README = ROOT / "README.md"
+SOURCES_FILE = ROOT / "sources.yaml"
 
-BEGIN_MARKER = "<!-- BEGIN CHALLENGE INDEX -->"
-END_MARKER = "<!-- END CHALLENGE INDEX -->"
+CHALLENGE_BEGIN = "<!-- BEGIN CHALLENGE INDEX -->"
+CHALLENGE_END = "<!-- END CHALLENGE INDEX -->"
+SOURCES_BEGIN = "<!-- BEGIN SOURCES -->"
+SOURCES_END = "<!-- END SOURCES -->"
 
 FRONT_MATTER_RE = re.compile(r"^---\n(.*?\n)---\n", re.DOTALL)
 
@@ -34,7 +40,7 @@ def load_challenges():
     return challenges
 
 
-def render_table(challenges):
+def render_challenge_table(challenges):
     if not challenges:
         return "_No challenges archived yet._"
 
@@ -55,23 +61,50 @@ def render_table(challenges):
     return "\n".join(rows)
 
 
-def update_root_readme(table):
-    text = ROOT_README.read_text() if ROOT_README.exists() else ""
-    if BEGIN_MARKER not in text or END_MARKER not in text:
-        raise SystemExit(
-            f"root README.md is missing {BEGIN_MARKER} / {END_MARKER} markers"
-        )
-    before, rest = text.split(BEGIN_MARKER, 1)
-    _, after = rest.split(END_MARKER, 1)
-    new_text = f"{before}{BEGIN_MARKER}\n{table}\n{END_MARKER}{after}"
-    ROOT_README.write_text(new_text)
+def load_sources():
+    if not SOURCES_FILE.exists():
+        return []
+    return yaml.safe_load(SOURCES_FILE.read_text()) or []
+
+
+def render_sources_table(sources):
+    if not sources:
+        return "_No sources tracked yet._"
+
+    rows = [
+        "| Event | Repo | Status |",
+        "|---|---|---|",
+    ]
+    for s in sources:
+        repo = s.get("repo") or "_unknown_"
+        repo_cell = f"[{repo}]({repo})" if repo != "_unknown_" else repo
+        rows.append(f"| {s.get('event', '')} | {repo_cell} | {s.get('status', '')} |")
+    return "\n".join(rows)
+
+
+def replace_between_markers(text, begin, end, content):
+    if begin not in text or end not in text:
+        raise SystemExit(f"root README.md is missing {begin} / {end} markers")
+    before, rest = text.split(begin, 1)
+    _, after = rest.split(end, 1)
+    return f"{before}{begin}\n{content}\n{end}{after}"
 
 
 def main():
+    text = ROOT_README.read_text() if ROOT_README.exists() else ""
+
     challenges = load_challenges()
-    table = render_table(challenges)
-    update_root_readme(table)
-    print(f"indexed {len(challenges)} challenge(s)")
+    text = replace_between_markers(
+        text, CHALLENGE_BEGIN, CHALLENGE_END, render_challenge_table(challenges)
+    )
+
+    sources = load_sources()
+    text = replace_between_markers(
+        text, SOURCES_BEGIN, SOURCES_END, render_sources_table(sources)
+    )
+
+    ROOT_README.write_text(text)
+    print(f"indexed {len(challenges)} challenge(s), {len(sources)} source(s)")
 
 
 if __name__ == "__main__":
