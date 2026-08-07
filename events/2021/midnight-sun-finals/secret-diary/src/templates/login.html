@@ -1,0 +1,19 @@
+{% extends "base.html" %}
+{% block title %}Index{% endblock %}
+{% block head %}
+    {{ super() }}
+    <style type="text/css">
+        .important { color: #336699; }
+    </style>
+{% endblock %}
+{% block content %}
+    <h1>Login</h1>
+    {% if login_failed %}
+    <p>Invalid credentials</p>
+    {% endif %}
+    <form method="post">
+        <div>Username: <input type="text" name="username"></div>
+        <div>Password: <input type="password" name="password"></div>
+        <div><input type="submit" name="login" value="login"></div>
+    </form>
+{% endblock %}

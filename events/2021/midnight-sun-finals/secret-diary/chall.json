@@ -1,0 +1,17 @@
+{
+    "name": "secret-diary",
+    "flag": "scopes_where_we_are_going_we_dont_need_scopes",
+    "category": "web",
+    "tags": ["web"],
+    "points": 500,
+    "info": "This company is raising funds for their new secret diary service. Please check it out so that our investors can decide whether to pour money on this or the latest crypto scam.",
+    "author": "ZetaTwo",
+    "author_url": "https://twitter.com/ZetaTwo",
+    "play_url": "http://secretdiary-01.play.midnightsunctf.se:5000",
+    "download_url": "secretdiary.tgz",
+    "update": false,
+    "status_check": {
+        "enabled": false,
+        "targets": [""]
+    }
+}

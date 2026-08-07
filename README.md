@@ -46,8 +46,8 @@ this table.
 | Midnight Sun 2019 Finals | [git@github.com:ZetaTwo/midnightsunctf-2019.git](git@github.com:ZetaTwo/midnightsunctf-2019.git) | finals/zetatwo | done |
 | Midnight Sun 2020 Quals | [git@github.com:ZetaTwo/midnightsunctf-2020.git](git@github.com:ZetaTwo/midnightsunctf-2020.git) | qualifiers/zetatwo | done |
 | Midnight Sun 2020 Finals | [git@github.com:ZetaTwo/midnightsunctf-2020.git](git@github.com:ZetaTwo/midnightsunctf-2020.git) | finals/zetatwo | done |
-| Midnight Sun 2021 Quals | [git@github.com:ZetaTwo/midnightsunctf-2021.git](git@github.com:ZetaTwo/midnightsunctf-2021.git) |  | not-started |
-| Midnight Sun 2021 Finals | [git@github.com:ZetaTwo/midnightsunctf-2021.git](git@github.com:ZetaTwo/midnightsunctf-2021.git) |  | not-started |
+| Midnight Sun 2021 Quals | [git@github.com:ZetaTwo/midnightsunctf-2021.git](git@github.com:ZetaTwo/midnightsunctf-2021.git) |  | done |
+| Midnight Sun 2021 Finals | [git@github.com:ZetaTwo/midnightsunctf-2021.git](git@github.com:ZetaTwo/midnightsunctf-2021.git) | finals/zetatwo | done |
 | Google CTF 2021 | [https://github.com/google/google-ctf](https://github.com/google/google-ctf) |  | not-started |
 | Google CTF 2022 | [https://github.com/google/google-ctf](https://github.com/google/google-ctf) |  | not-started |
 | Google CTF 2023 | [https://github.com/google/google-ctf](https://github.com/google/google-ctf) |  | not-started |
@@ -101,4 +101,5 @@ this table.
 | 2020 | Midnight Sun 2020 Quals | [Verifier 2](events/2020/midnight-sun-quals/verifier2/README.md) | crypto | unknown |
 | 2020 | Midnight Sun 2020 Quals | [masterpiece](events/2020/midnight-sun-quals/masterpiece/README.md) | forensics | unknown |
 | 2020 | Midnight Sun 2020 Quals | [pysonIVY](events/2020/midnight-sun-quals/python-obfuscation/README.md) | rev | unknown |
+| 2021 | Midnight Sun 2021 Finals | [secret-diary](events/2021/midnight-sun-finals/secret-diary/README.md) | web | unknown |
 <!-- END CHALLENGE INDEX -->

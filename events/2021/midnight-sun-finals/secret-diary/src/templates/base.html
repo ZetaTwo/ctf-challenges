@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    {% block head %}
+    <title>{% block title %}{% endblock %} - Secret Diary</title>
+    <style>
+      body {
+        background-color: {{ styles.bgcolor }};
+        color: {{ styles.textcolor }};
+      }
+    </style>
+    {% endblock %}
+</head>
+<body>
+    <div id="menu">
+      <ul>
+        <li><a href="/">Home</a></li>
+        <li><a href="/register">Register</a></li>
+        {% if user %}
+        <li><a href="/logout">Logout</a></li>
+        <li><a href="/posts">Posts</a></li>
+        {% else %}
+        <li><a href="/login">Login</a></li>
+        {% endif %}
+      </ul>
+    </div>
+    <div id="content">{% block content %}{% endblock %}</div>
+    <div id="footer">
+        {% block footer %}
+        &copy; Copyright 2021 by PleaseFundUs.
+        {% endblock %}
+    </div>
+</body>
+</html>

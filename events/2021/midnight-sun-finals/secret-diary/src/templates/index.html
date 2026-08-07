@@ -1,0 +1,14 @@
+{% extends "base.html" %}
+{% block title %}Index{% endblock %}
+{% block head %}
+    {{ super() }}
+    <style type="text/css">
+        .important { color: #336699; }
+    </style>
+{% endblock %}
+{% block content %}
+    <h1>Secret Diary</h1>
+    <p class="important">
+      Welcome to the secret diary. Here you can register an account and keep a diary. It will be protected by military grade encryption and completely safe.
+    </p>
+{% endblock %}

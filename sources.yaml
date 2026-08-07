@@ -31,11 +31,12 @@
 - event: Midnight Sun 2021 Quals
   repo: git@github.com:ZetaTwo/midnightsunctf-2021.git
   path: null
-  status: not-started
+  status: done
+  note: No challenges by Calle Svensson found (only quals/b0bb and quals/quend exist; no author metadata or git blame match).
 - event: Midnight Sun 2021 Finals
   repo: git@github.com:ZetaTwo/midnightsunctf-2021.git
-  path: null
-  status: not-started
+  path: finals/zetatwo
+  status: done
 - event: Google CTF 2021
   repo: https://github.com/google/google-ctf
   path: null

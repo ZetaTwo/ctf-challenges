@@ -1,0 +1,6 @@
+To build dockerfile + distribution: make
+This will build a docker image and create dist.tgz
+dist.tgz which should contain _only_ app.py is to be given to the teams.
+The docker image exposes port 5000
+
+To test that the challenge is working, run: python3 dev/solution.py <challenge-hostname>
