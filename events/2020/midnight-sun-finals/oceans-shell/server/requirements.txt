@@ -1,0 +1,5 @@
+pycryptodome
+capstone
+unicorn
+arc4
+six

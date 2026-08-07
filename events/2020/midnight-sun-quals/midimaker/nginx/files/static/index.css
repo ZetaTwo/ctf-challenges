@@ -1,0 +1,159 @@
+ /*
+
+        Not part of the chall, just copy pasted CSS. Don't waste your time.
+
+        */
+        .fullscreen-bg {
+            position: fixed;
+            top: 0;
+            right: 0;
+            bottom: 0;
+            left: 0;
+            overflow: hidden;
+            z-index: -100;
+        }
+        
+        .fullscreen-bg__video {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+        }
+        
+        @media (min-aspect-ratio: 16/9) {
+            .fullscreen-bg__video {
+                height: 300%;
+                top: -100%;
+            }
+        }
+        
+        @media (max-aspect-ratio: 16/9) {
+            .fullscreen-bg__video {
+                width: 300%;
+                left: -100%;
+            }
+        }
+        
+        @media (max-width: 767px) {
+            .fullscreen-bg__video {
+                display: none;
+            }
+        }
+        
+        .main {
+            margin-top: 50px;
+        }
+        
+        .main-content {
+            background-color: rgba(0,0,0,0.8);
+            border: 2px solid #2E2E2E;
+            margin: 0 auto;
+            max-width: 500px;
+            padding: 20px 40px;
+            color: #ccc;
+            text-shadow: none;
+        }
+        
+        .red-text {
+            color: red;
+        }
+        
+        .green-text {
+            color: green;
+        }
+        
+        .header {
+            background-color: #2E2E2E !important;
+        }
+        
+        .text-black {
+            color: black !important;
+        }
+        
+        .dashboard-content {
+            /*    background-color:#009edf;*/
+            border: 2px solid #FBC02D;
+            margin: 0 auto;
+            padding: 20px 40px;
+            color: #ccc;
+            text-shadow: none;
+        }
+        
+        a {
+            color: #ff00e7 !important;
+        }
+        
+        select {
+            text-align-last: center;
+        }
+        
+        .hidden {
+            display: 0;
+        }
+        
+        .yellow {
+            color: #FBC02D !important;
+        }
+        
+        .input-double {
+            width: 49%;
+        }
+        
+        .black {
+            color: #000000 !important;
+            background-color: #FBC02D !important;
+        }
+        
+        .black-text {
+            color: #fff !important;
+        }
+        
+        .dashboard-form-header {
+            margin: 0 auto;
+            color: #fff;
+            width: 100%;
+            padding: 20px 0px;
+            border-top-right-radius: 10px;
+            border-top-left-radius: 10px
+        }
+        
+        .frame {
+            filter: grayscale(100%);
+        }
+        
+        .input-group {
+            margin: 20px 0px;
+        }
+        
+        .input-group-addon {
+            color: #ffffff;
+            background-color: rgba(0,0,0,0);
+            font-size: 17px;
+        }
+        
+        .login-button {
+            margin: 0px auto;
+            max-width: 200px;
+            ;
+        }
+        
+        .menu-button {
+            margin: 0px auto;
+            margin-left: 10px;
+            max-width: 200px;
+        }
+        
+        .form-header {
+            max-width: 500px;
+            margin: 0 auto;
+            color: #fff;
+            width: 100%;
+            padding: 20px 0px;
+            border-top-right-radius: 10px;
+            border-top-left-radius: 10px
+        }
+        
+        .remember {
+            color: black;
+        }

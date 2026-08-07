@@ -1,0 +1,8 @@
+https://github.com/snes9xgit/snes9x/blob/master/docs/snapshots.txt
+
+Mario Paint (Japan, USA).000 - On notes screen (dump 1)
+Mario Paint (Japan, USA).001 - On paint screen (dump 2)
+Mario Paint (Japan, USA).002 - Blank reference
+
+
+Flag: midnight{ITS_A_ME_FLAG_IN_THE_A_GAME}

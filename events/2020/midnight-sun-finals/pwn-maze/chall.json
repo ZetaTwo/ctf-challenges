@@ -1,0 +1,17 @@
+{
+    "name": "Pwn Maze",
+    "flag": "if_y0u_st4re_into_the_spl0it_the_spl0it_stares_back_at_you",
+    "category": "pwn",
+    "tags": ["pwn"],
+    "points": 500,
+    "info": "AFTER WANDERING THE MATRIX FOR A LONG TIME YOU COME ACROSS THIS LONG FORGOTTEN CORNER OF THE WORLD. YOU OPEN THE DOOR AND STEP INTO THE DARKNESS. WILL YOU MAKE IT OUT ALIVE?",
+    "author": "ZetaTwo",
+    "author_url": "https://twitter.com/ZetaTwo",
+    "play_url": "nc maze-01.play.midnightsunctf.se 10000",
+    "download_url": "maze.tgz",
+    "update": false,
+    "status_check": {
+        "enabled": false,
+        "targets": [""]
+    }
+}

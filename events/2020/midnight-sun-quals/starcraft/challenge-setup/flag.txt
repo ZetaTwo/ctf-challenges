@@ -1,0 +1,19 @@
+Congratulations on exploiting the Extended Unit Death, or EUD for short, bug!
+
+First, the important part: midnight{C0nstruCt_adDiti0nal_PyL0ns!}
+
+This bug has a lot of history attached to it.
+It was used by map makers to introduce new game mechanics originally not supported by the game engine.
+Unfortunately, as you have demonstrated, it was also a security vulnerability and was thus patched in version 1.13f (2006-01-18).
+However, this also killed off a lot of these very fun maps so the community created tools, such as EUDEnable, to re-introduce the bug.
+On 2009-01-21, version 1.16.1 was released which would be the last patch in 8 years and that version has therefore been extensively studied and
+reverse engineered, for example by projects such as BWAPI enabling an API for building bots.
+This is why I chose to use 1.16.1 with the patch reverted instead of running for example 1.13e or an even older version.
+
+On 2017-12-07 version 1.21.0 was released which included something special, an EUD emulator.
+This re-introduced the bug in a safe manner to enable these old fun custom maps to be played again but without exposing yourself to memory corruption attacks.
+The emulator and work was presented in a blog post by Blizzard: https://starcraft.com/en-us/articles/21313396 and was presented at REcon Brussels 2018 by Blizzard employee Elias Bachaalany: http://0xeb.net/2018/02/starcraft-emulating-a-buffer-overflow-for-fun-and-profit-recon-brussels-2018/
+
+I hope you enjoyed this challenge. Good luck with the rest of the CTF!
+
+//ZetaTwo

@@ -1,0 +1,8 @@
+version: '2'
+services:
+  midimaker:
+    image: 172002523750.dkr.ecr.eu-west-1.amazonaws.com/midnightsunctf-2020:midimaker
+    working_dir: /home/ctf
+    container_name: midimaker
+    ports:
+      - "80:80"

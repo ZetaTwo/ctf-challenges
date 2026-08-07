@@ -1,0 +1,10 @@
+.gdb_history
+core
+.vscode
+*.id0
+*.id1
+*.id2
+*.nam
+*.til
+test.wav
+corrupt.wav

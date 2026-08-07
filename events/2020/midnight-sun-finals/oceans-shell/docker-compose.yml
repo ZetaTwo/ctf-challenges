@@ -1,0 +1,19 @@
+version: '2'
+
+services:
+  oceansshell_protector:
+    container_name: oceansshell_protector
+    image: 172002523750.dkr.ecr.eu-west-1.amazonaws.com/midnightsunctf-2020:oceansshell_protector
+    build:
+      context: ./
+      dockerfile: ./docker/protector/Dockerfile
+    ports:
+      - "10000:1337"
+  oceansshell_victim:
+    container_name: oceansshell_victim
+    image: 172002523750.dkr.ecr.eu-west-1.amazonaws.com/midnightsunctf-2020:oceansshell_victim
+    build:
+      context: ./
+      dockerfile: ./docker/victim/Dockerfile
+    ports:
+      - "10001:1337"

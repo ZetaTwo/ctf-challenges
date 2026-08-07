@@ -1,0 +1,17 @@
+{
+    "name": "Verifier",
+    "flag": "number_used_once_or_twice_or_more",
+    "category": "crypto",
+    "tags": ["crypto"],
+    "points": 500,
+    "info": "I created this really smooth service where you can get your messages verified and signed. It's so simple to use.",
+    "author": "ZetaTwo",
+    "author_url": "https://twitter.com/ZetaTwo",
+    "play_url": "nc verifier-01.play.midnightsunctf.se 31337",
+    "download_url": "",
+    "update": false,
+    "status_check": {
+        "enabled": true,
+        "targets": ["verifier-01.play.midnightsunctf.se:31337"]
+    }
+}

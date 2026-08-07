@@ -1,0 +1,17 @@
+
+uint8_t current_notes[128];
+for ts in timeslices:
+    for freq, intensity in top_x_freq_this_timeslice:
+    note_index = f(freq)
+    if current_notes[note_index] != intensity:
+        generate_midi_packet()
+        current_notes[note_index] = intensity
+
+
+f=440*2**(n−69)/12
+
+f/440=2**(n−69)/12
+
+log2(f/440)=(n−69)/12
+
+12*log2(f/440)+69=n

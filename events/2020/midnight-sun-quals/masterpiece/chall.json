@@ -1,0 +1,17 @@
+{
+    "name": "masterpiece",
+    "flag": "ITS_A_ME_FLAG_IN_THE_A_GAME",
+    "category": "for",
+    "tags": ["forensics"],
+    "points": 10,
+    "info": "You have to help. I'm really devestated now. I was making this really beautiful piece of art and had it saved and everything but now when I try to look at it everything just crashes. I'm really sad about this.",
+    "author": "ZetaTwo",
+    "author_url": "https://twitter.com/ZetaTwo",
+    "play_url": "",
+    "download_url": "masterpiece-dist.tgz",
+    "update": false,
+    "status_check": {
+        "enabled": false,
+        "targets": [""]
+    }
+}

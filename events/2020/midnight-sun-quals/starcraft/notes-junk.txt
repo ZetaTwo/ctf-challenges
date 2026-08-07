@@ -1,0 +1,33 @@
+Set:   16929 -> 0x006509A0
+Set: -111923 -> 0x0051CE98
+
+Get: 15573 -> 0x00640B58
+Get: 4294844616 -> 0x00512684
+
+Set: 15573 -> 0x00640B58
+
+15573 ->   0x00640B58   -> 0x63ce83
+-111923 -> 0x0051CE98   -> 0x5383cb
+
+MemoryAddr(0x0050BFF8, Set To, 0);
+
+MemoryAddr(0x0050C000, Set To, 0);
+MemoryAddr(0x0050C004, Set To, 1);
+
+MemoryAddr(0x00519E50, Set To, 0);
+MemoryAddr(0x00519E58, Set To, 1);
+MemoryAddr(0x00519E60, Set To, 2);
+MemoryAddr(0x00519E68, Set To, 3);
+MemoryAddr(0x00519E70, Set To, 4);
+MemoryAddr(0x00519E78, Set To, 5);
+MemoryAddr(0x00519E80, Set To, 6);
+MemoryAddr(0x00519E88, Set To, 7);
+MemoryAddr(0x00519E90, Set To, 8);
+MemoryAddr(0x00519E98, Set To, 9);
+
+MemoryAddr(0x0051b5a0, Set To, 0);
+
+
+http://www.staredit.net/topic/16490/
+pip install eudtrg
+eudtrg-examples.zip

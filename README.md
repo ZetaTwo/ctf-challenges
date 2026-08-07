@@ -44,8 +44,8 @@ this table.
 | Midnight Sun 2018 Finals | [git@github.com:ZetaTwo/midnightsunctf-2018.git](git@github.com:ZetaTwo/midnightsunctf-2018.git) | finals/challenges | done |
 | Midnight Sun 2019 Quals | [git@github.com:ZetaTwo/midnightsunctf-2019.git](git@github.com:ZetaTwo/midnightsunctf-2019.git) | qualifiers/zetatwo | done |
 | Midnight Sun 2019 Finals | [git@github.com:ZetaTwo/midnightsunctf-2019.git](git@github.com:ZetaTwo/midnightsunctf-2019.git) | finals/zetatwo | done |
-| Midnight Sun 2020 Quals | [git@github.com:ZetaTwo/midnightsunctf-2020.git](git@github.com:ZetaTwo/midnightsunctf-2020.git) |  | not-started |
-| Midnight Sun 2020 Finals | [git@github.com:ZetaTwo/midnightsunctf-2020.git](git@github.com:ZetaTwo/midnightsunctf-2020.git) |  | not-started |
+| Midnight Sun 2020 Quals | [git@github.com:ZetaTwo/midnightsunctf-2020.git](git@github.com:ZetaTwo/midnightsunctf-2020.git) | qualifiers/zetatwo | done |
+| Midnight Sun 2020 Finals | [git@github.com:ZetaTwo/midnightsunctf-2020.git](git@github.com:ZetaTwo/midnightsunctf-2020.git) | finals/zetatwo | done |
 | Midnight Sun 2021 Quals | [git@github.com:ZetaTwo/midnightsunctf-2021.git](git@github.com:ZetaTwo/midnightsunctf-2021.git) |  | not-started |
 | Midnight Sun 2021 Finals | [git@github.com:ZetaTwo/midnightsunctf-2021.git](git@github.com:ZetaTwo/midnightsunctf-2021.git) |  | not-started |
 | Google CTF 2021 | [https://github.com/google/google-ctf](https://github.com/google/google-ctf) |  | not-started |
@@ -93,4 +93,12 @@ this table.
 | 2019 | Midnight Sun 2019 Finals | [Essay V2](events/2019/midnight-sun-finals/essay2/README.md) | pwn | unknown |
 | 2019 | Midnight Sun 2019 Quals | [Dr. Evil](events/2019/midnight-sun-quals/dr-evil/README.md) | forensics | unknown |
 | 2019 | Midnight Sun 2019 Quals | [polyshell](events/2019/midnight-sun-quals/polyshell/README.md) | misc | unknown |
+| 2020 | Midnight Sun 2020 Finals | [Ocean's Shell](events/2020/midnight-sun-finals/oceans-shell/README.md) | crypto | unknown |
+| 2020 | Midnight Sun 2020 Finals | [Pwn Maze](events/2020/midnight-sun-finals/pwn-maze/README.md) | pwn | unknown |
+| 2020 | Midnight Sun 2020 Quals | [MIDI Mania](events/2020/midnight-sun-quals/midimaker/README.md) | pwn | unknown |
+| 2020 | Midnight Sun 2020 Quals | [Starcraft](events/2020/midnight-sun-quals/starcraft/README.md) | pwn | unknown |
+| 2020 | Midnight Sun 2020 Quals | [Verifier](events/2020/midnight-sun-quals/verifier/README.md) | crypto | unknown |
+| 2020 | Midnight Sun 2020 Quals | [Verifier 2](events/2020/midnight-sun-quals/verifier2/README.md) | crypto | unknown |
+| 2020 | Midnight Sun 2020 Quals | [masterpiece](events/2020/midnight-sun-quals/masterpiece/README.md) | forensics | unknown |
+| 2020 | Midnight Sun 2020 Quals | [pysonIVY](events/2020/midnight-sun-quals/python-obfuscation/README.md) | rev | unknown |
 <!-- END CHALLENGE INDEX -->

@@ -1,0 +1,17 @@
+{
+    "name": "Starcraft",
+    "flag": "C0nstruCt_adDiti0nal_PyL0ns!",
+    "category": "pwn",
+    "tags": ["pwn", "game"],
+    "points": 10,
+    "info": "We have identified that the sysadmin likes to spend his off time playing this great classic. However, they should maybe not do it when logged in on that computer.",
+    "author": "ZetaTwo",
+    "author_url": "https://twitter.com/ZetaTwo",
+    "play_url": "",
+    "download_url": "starcraft1-dist.tgz",
+    "update": false,
+    "status_check": {
+        "enabled": true,
+        "targets": ["bnet.play.midnightsunctf.se"]
+    }
+}

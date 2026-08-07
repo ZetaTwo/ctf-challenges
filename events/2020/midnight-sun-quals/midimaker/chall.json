@@ -1,0 +1,17 @@
+{
+    "name": "MIDI Mania",
+    "flag": "my_sploit_still_remains_within_the_sound_of_pwning",
+    "category": "pwn",
+    "tags": ["pwn", "web"],
+    "points": 10,
+    "info": "My friend launched this new cool site where you can convert WAV files to MIDI. I like it but I'm worried that he is going to be hacked. Can you please make sure that the service is secure?<br><br>Note: No binary is provided for this challenge.",
+    "author": "ZetaTwo / LarsH",
+    "author_url": "https://twitter.com/ZetaTwo",
+    "play_url": "http://midimaker-01.play.midnightsunctf.se",
+    "download_url": "",
+    "update": false,
+    "status_check": {
+        "enabled": false,
+        "targets": [""]
+    }
+}

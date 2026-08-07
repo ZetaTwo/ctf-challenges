@@ -1,0 +1,11 @@
+version: '2'
+
+services:
+  pwn_maze:
+    container_name: pwn_maze
+    build:
+      context: ./
+      dockerfile: ./docker/Dockerfile
+    ports:
+      - "10000:1337"
+    image: 172002523750.dkr.ecr.eu-west-1.amazonaws.com/midnightsunctf-2020:pwn_maze

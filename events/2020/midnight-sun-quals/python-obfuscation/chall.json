@@ -1,0 +1,17 @@
+{
+    "name": "pysonIVY",
+    "flag": "you_m1gh7_want_t0_ch3ck_dat_d3compilati0n",
+    "category": "rev",
+    "tags": ["rev"],
+    "points": 10,
+    "info": "It seems our powerplant has been hit by a really sophisticated APT attack. The only thing we could find on the control server was this file. Please can you figure it out? It looks like the reactor is going critical anytime now.",
+    "author": "ZetaTwo",
+    "author_url": "https://twitter.com/ZetaTwo",
+    "play_url": "",
+    "download_url": "dist.tgz",
+    "update": false,
+    "status_check": {
+        "enabled": false,
+        "targets": [""]
+    }
+}

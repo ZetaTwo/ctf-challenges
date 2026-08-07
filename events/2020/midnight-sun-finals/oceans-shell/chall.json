@@ -1,0 +1,17 @@
+{
+    "name": "Ocean's Shell",
+    "flag": "smh_bitten_by_salamanders_in_my_siv",
+    "category": "crypto",
+    "tags": ["crypto", "misc"],
+    "points": 500,
+    "info": "We lost our juju, so now we're only hackingforso :/",
+    "author": "ZetaTwo",
+    "author_url": "https://twitter.com/ZetaTwo",
+    "play_url": "nc oceans-shell.play.midnightsunctf.se 10000/10001",
+    "download_url": "oceans-shell.tgz",
+    "update": false,
+    "status_check": {
+        "enabled": false,
+        "targets": [""]
+    }
+}

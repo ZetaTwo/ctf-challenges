@@ -1,0 +1,9 @@
+version: '2'
+services:
+  verifier:
+    image: 172002523750.dkr.ecr.eu-west-1.amazonaws.com/midnightsunctf-2020:verifier 
+    working_dir: /home/ctf
+    container_name: verifier
+    ports:
+      - "31337:1337"
+    entrypoint: "/usr/sbin/xinetd -dontfork"

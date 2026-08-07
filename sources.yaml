@@ -22,12 +22,12 @@
   status: done
 - event: Midnight Sun 2020 Quals
   repo: git@github.com:ZetaTwo/midnightsunctf-2020.git
-  path: null
-  status: not-started
+  path: qualifiers/zetatwo
+  status: done
 - event: Midnight Sun 2020 Finals
   repo: git@github.com:ZetaTwo/midnightsunctf-2020.git
-  path: null
-  status: not-started
+  path: finals/zetatwo
+  status: done
 - event: Midnight Sun 2021 Quals
   repo: git@github.com:ZetaTwo/midnightsunctf-2021.git
   path: null

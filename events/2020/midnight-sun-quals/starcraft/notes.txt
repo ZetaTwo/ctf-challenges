@@ -1,0 +1,71 @@
+TODO:
+* server rate limit
+* manually login to servers (no restart between runs)
+* set up one server
+* make 5-10 copies
+* connect with RDP
+
+https://www.battle.net/download/getInstallerForGame?os=win&gameProgram=STARCRAFT&version=Live
+
+StarCraft-Setup.exe
+SHA256 FAE3CB61EB750E681901978C3CBA24A8B7A2B84CBD87D229C206599596C220F3
+
+
+StarCraft.exe
+SHA256 AD6B58B27B8948845CCFA69BCFCC1B10D6AA7A27A371EE3E61453925288C6A46
+MD5 C39B033A55856E331ECAB5D5E384C611
+
+
+Base: 0x400000
+
+
+0x0050C004 = 0
+0x0051B59E = 0
+
+Death table: 0x0058A364
+             0x0058A368
+
+
+0x0051B5A0
+
+MemoryAddr(0x00509E88, Set To, 0);
+
+00400000  4D 5A 90 00 03 00 00 00 04 00 00 00 FF FF 00 00  MZ..........ÿÿ..  
+
+
+http://farty1billion.dyndns.org/EUDDB/
+http://www.starcraftai.com/wiki/CHK_Format#Trigger_Actions_List
+
+https://news.ycombinator.com/item?id=16305769
+
+
+
+
+# Windows bot
+7zip
+
+starcraft 1.16.1 https://files.theabyss.ru/sc/starcraft.zip
+chaoslauncher
+eudenable
+install_gateway
+
+autologon
+python
+pyautogui
+
+
+Administrator / --jPgR)*tM4jXuOIbd%Nd!Go@sFKuQSc
+
+# Central server
+apt-get install -y python3 python3-pip git build-essential cmake zlib1g-dev
+git clone https://github.com/pvpgn/pvpgn-server.git
+cd pvpgn-server && mkdir build && cd build
+cmake .. && make
+make install
+
+
+bot2 Administrator / vNJZg;XXP$5N(@D=2uymrXB?g?SMzWRo
+
+One Starcraft 1.16.1 mirror (I CAN GIVE NO GUARANTEES FOR THIS LINK, RUN UNTRUSTED STUFF IN A VM): https: // files.theabyss.ru /sc/starcraft.zip
+Unofficial Starcraft 1.16.1 mirror (Remember to always handle programs downloaded from the internet with care): https://files.theabyss.ru/sc/starcraft.zip
+
