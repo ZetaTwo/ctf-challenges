@@ -8,10 +8,14 @@ alongside a cover-page `README.md` with context about the challenge.
 ## Layout
 
 ```
-events/<year>-<event-slug>/<challenge-slug>/
+events/<year>/<event-slug>/<challenge-slug>/
   README.md          # cover page: metadata front-matter + description/context
   ...                # original challenge files (source, Dockerfile, handout, solution, etc)
 ```
+
+`<event-slug>` gets a `-quals` / `-finals` suffix when an event is split into
+separate stages (e.g. `events/2018/midnight-sun-quals/`,
+`events/2018/midnight-sun-finals/`).
 
 ## Adding challenges
 
@@ -79,10 +83,10 @@ this table.
 <!-- BEGIN CHALLENGE INDEX -->
 | Year | Event | Challenge | Category | Difficulty |
 |---|---|---|---|---|
-| 2018 | Midnight Sun 2018 Finals | [Blinder Pwn](events/2018-midnight-sun-finals/blinderpwn/README.md) | pwn | hard |
-| 2018 | Midnight Sun 2018 Finals | [Crawling Code Creature](events/2018-midnight-sun-finals/creature/README.md) | rev | hard |
-| 2018 | Midnight Sun 2018 Finals | [Encrypted ESPionage Equipment](events/2018-midnight-sun-finals/wifi-dga/README.md) | rev | hard |
-| 2018 | Midnight Sun 2018 Quals | [blindpwn](events/2018-midnight-sun-quals/blindpwn/README.md) | pwn | easy |
-| 2018 | Midnight Sun 2018 Quals | [diary](events/2018-midnight-sun-quals/diary/README.md) | forensics | easy |
-| 2018 | Midnight Sun 2018 Quals | [whistleblower](events/2018-midnight-sun-quals/whistleblower/README.md) | crypto | medium |
+| 2018 | Midnight Sun 2018 Finals | [Blinder Pwn](events/2018/midnight-sun-finals/blinderpwn/README.md) | pwn | hard |
+| 2018 | Midnight Sun 2018 Finals | [Crawling Code Creature](events/2018/midnight-sun-finals/creature/README.md) | rev | hard |
+| 2018 | Midnight Sun 2018 Finals | [Encrypted ESPionage Equipment](events/2018/midnight-sun-finals/wifi-dga/README.md) | rev | hard |
+| 2018 | Midnight Sun 2018 Quals | [blindpwn](events/2018/midnight-sun-quals/blindpwn/README.md) | pwn | easy |
+| 2018 | Midnight Sun 2018 Quals | [diary](events/2018/midnight-sun-quals/diary/README.md) | forensics | easy |
+| 2018 | Midnight Sun 2018 Quals | [whistleblower](events/2018/midnight-sun-quals/whistleblower/README.md) | crypto | medium |
 <!-- END CHALLENGE INDEX -->

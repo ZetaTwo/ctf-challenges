@@ -2,8 +2,10 @@
 """Regenerate the generated tables in the root README.md.
 
 Two tables are kept in sync:
-- Challenge index: walks events/*/*/README.md, parses each file's YAML
-  front-matter, and writes a table between the CHALLENGE INDEX markers.
+- Challenge index: walks events/<year>/<event-slug>/<challenge>/README.md
+  (event-slug carries a -quals/-finals suffix when an event has separate
+  stages), parses each file's YAML front-matter, and writes a table between
+  the CHALLENGE INDEX markers.
 - Sources: reads sources.yaml (event name / source repo / import status)
   and writes a table between the SOURCES markers.
 """
@@ -28,7 +30,7 @@ FRONT_MATTER_RE = re.compile(r"^---\n(.*?\n)---\n", re.DOTALL)
 
 def load_challenges():
     challenges = []
-    for readme in sorted(EVENTS_DIR.glob("*/*/README.md")):
+    for readme in sorted(EVENTS_DIR.rglob("README.md")):
         text = readme.read_text()
         match = FRONT_MATTER_RE.match(text)
         if not match:
