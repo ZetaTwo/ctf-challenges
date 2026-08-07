@@ -72,13 +72,14 @@ def render_sources_table(sources):
         return "_No sources tracked yet._"
 
     rows = [
-        "| Event | Repo | Status |",
-        "|---|---|---|",
+        "| Event | Repo | Path | Status |",
+        "|---|---|---|---|",
     ]
     for s in sources:
         repo = s.get("repo") or "_unknown_"
         repo_cell = f"[{repo}]({repo})" if repo != "_unknown_" else repo
-        rows.append(f"| {s.get('event', '')} | {repo_cell} | {s.get('status', '')} |")
+        path = s.get("path") or ""
+        rows.append(f"| {s.get('event', '')} | {repo_cell} | {path} | {s.get('status', '')} |")
     return "\n".join(rows)
 
 

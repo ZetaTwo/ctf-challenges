@@ -1,110 +1,146 @@
 # Tracks which CTF-organizer repos challenges are sourced from and import status.
 # status: not-started | in-progress | done
+# path: subdirectory within `repo` this event's challenges live under, when
+#   multiple events share one repo (e.g. separate quals/finals or per-year
+#   subdirs in the same repo). Leave null if the repo is dedicated to a
+#   single event or the layout isn't known yet.
 - event: Midnight Sun 2018
   repo: https://github.com/ZetaTwo/midnightsunctf-2018
+  path: null
   status: not-started
 - event: Midnight Sun 2019 Quals
   repo: https://github.com/ZetaTwo/midnightsunctf-2019
+  path: null
   status: not-started
 - event: Midnight Sun 2019 Finals
   repo: https://github.com/ZetaTwo/midnightsunctf-2019
+  path: null
   status: not-started
 - event: Midnight Sun 2020 Quals
   repo: https://github.com/ZetaTwo/midnightsunctf-2020
+  path: null
   status: not-started
 - event: Midnight Sun 2020 Finals
   repo: https://github.com/ZetaTwo/midnightsunctf-2020
+  path: null
   status: not-started
 - event: Midnight Sun 2021 Quals
   repo: https://github.com/ZetaTwo/midnightsunctf-2021
+  path: null
   status: not-started
 - event: Midnight Sun 2021 Finals
   repo: https://github.com/ZetaTwo/midnightsunctf-2021
+  path: null
   status: not-started
 - event: Google CTF 2021
   repo: https://github.com/google/google-ctf
+  path: null
   status: not-started
 - event: Google CTF 2022
   repo: https://github.com/google/google-ctf
+  path: null
   status: not-started
 - event: Google CTF 2023
   repo: https://github.com/google/google-ctf
+  path: null
   status: not-started
 - event: Google CTF 2024
   repo: https://github.com/google/google-ctf
+  path: null
   status: not-started
 - event: LiveCTF 2022 Finals
   repo: https://github.com/Live-CTF/LiveCTF-DEFCON30
+  path: null
   status: not-started
 - event: LiveCTF 2023 Quals
   repo: https://github.com/Live-CTF/LiveCTF-DEFCON31
+  path: null
   status: not-started
 - event: LiveCTF 2023 Finals
   repo: https://github.com/Live-CTF/LiveCTF-DEFCON31
+  path: null
   status: not-started
 - event: LiveCTF 2024 Quals
   repo: https://github.com/Live-CTF/LiveCTF-DEFCON32
+  path: null
   status: not-started
 - event: LiveCTF 2024 Finals
   repo: https://github.com/Live-CTF/LiveCTF-DEFCON32
+  path: null
   status: not-started
 - event: LiveCTF 2025 Quals
   repo: https://github.com/Live-CTF/LiveCTF-DEFCON33
+  path: null
   status: not-started
 - event: LiveCTF 2025 Finals
   repo: https://github.com/Live-CTF/LiveCTF-DEFCON33
+  path: null
   status: not-started
 - event: LiveCTF 2026 Quals
   repo: https://github.com/Live-CTF/LiveCTF-DEFCON34
+  path: null
   status: not-started
 - event: Säkerhets-SM 2016
   repo: https://github.com/Kodsport/sakerhetssm-2016
-  status: not-started
-- event: Säkerhets-SM 2016
-  repo: https://github.com/Kodsport/sakerhetssm-2016
+  path: null
   status: not-started
 - event: Säkerhets-SM 2019
   repo: https://github.com/Kodsport/sakerhetssm-2019
+  path: null
   status: not-started
 - event: Säkerhets-SM 2020
   repo: https://github.com/Kodsport/sakerhetssm-2020
+  path: null
   status: not-started
 - event: Säkerhets-SM 2021 Kval
   repo: https://github.com/Kodsport/sakerhetssm-2021
+  path: null
   status: not-started
 - event: Säkerhets-SM 2021 Final
   repo: https://github.com/Kodsport/sakerhetssm-2021
+  path: null
   status: not-started
 - event: Säkerhets-SM 2022 Kval
   repo: https://github.com/Kodsport/sakerhetssm-2022
+  path: null
   status: not-started
 - event: Säkerhets-SM 2022 Final
   repo: https://github.com/Kodsport/sakerhetssm-2022
+  path: null
   status: not-started
 - event: Säkerhets-SM 2023 Kval
   repo: https://github.com/Kodsport/sakerhetssm-2023
+  path: null
   status: not-started
 - event: Säkerhets-SM 2023 Final
   repo: https://github.com/Kodsport/sakerhetssm-2023
+  path: null
   status: not-started
 - event: Säkerhets-SM 2024 Kval
   repo: https://github.com/Kodsport/sakerhetssm-problemskapning
+  path: null
   status: not-started
 - event: Säkerhets-SM 2024 Final
   repo: https://github.com/Kodsport/sakerhetssm-problemskapning
+  path: null
   status: not-started
 - event: Säkerhets-SM 2025 Kval
   repo: https://github.com/Kodsport/sakerhetssm-problemskapning
+  path: null
   status: not-started
 - event: Säkerhets-SM 2025 Final
   repo: https://github.com/Kodsport/sakerhetssm-problemskapning
+  path: null
   status: not-started
 - event: Säkerhets-SM 2026 Kval
   repo: https://github.com/Kodsport/sakerhetssm-problemskapning
+  path: null
   status: not-started
 - event: Säkerhets-SM 2026 Final
   repo: https://github.com/Kodsport/sakerhetssm-problemskapning
+  path: null
   status: not-started
 - event: SNHT ???
   repo: null
+  path: null
   status: not-started

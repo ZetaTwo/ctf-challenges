@@ -27,34 +27,50 @@ format. Helper scripts:
 
 ## Sources
 
-Tracked in `sources.yaml` (event name, source repo URL, import status).
-Update that file — filling in a `repo` URL or flipping `status` to
+Tracked in `sources.yaml` (event name, source repo URL, subdirectory `path`
+when several events share one repo, and import status). Update that file —
+filling in a `repo` URL, a `path` for shared repos, or flipping `status` to
 `in-progress`/`done` — then rerun `scripts/generate_index.py` to refresh
 this table.
 
 <!-- BEGIN SOURCES -->
-| Event | Repo | Status |
-|---|---|---|
-| Midnight Sun 2019 Quals | _unknown_ | not-started |
-| Midnight Sun 2019 Finals | _unknown_ | not-started |
-| Midnight Sun 2020 Quals | _unknown_ | not-started |
-| Midnight Sun 2020 Finals | _unknown_ | not-started |
-| Midnight Sun 2021 Quals | _unknown_ | not-started |
-| Midnight Sun 2021 Finals | _unknown_ | not-started |
-| Google CTF 2021 | _unknown_ | not-started |
-| Google CTF 2022 | _unknown_ | not-started |
-| Google CTF 2023 | _unknown_ | not-started |
-| Google CTF 2024 | _unknown_ | not-started |
-| LiveCTF 2022 Finals | _unknown_ | not-started |
-| LiveCTF 2023 Quals | _unknown_ | not-started |
-| LiveCTF 2023 Finals | _unknown_ | not-started |
-| LiveCTF 2024 Quals | _unknown_ | not-started |
-| LiveCTF 2024 Finals | _unknown_ | not-started |
-| LiveCTF 2025 Quals | _unknown_ | not-started |
-| LiveCTF 2025 Finals | _unknown_ | not-started |
-| LiveCTF 2026 Quals | _unknown_ | not-started |
-| Säkerhets-SM 2016-2026 | _unknown_ | not-started |
-| SNHT ??? | _unknown_ | not-started |
+| Event | Repo | Path | Status |
+|---|---|---|---|
+| Midnight Sun 2018 | [https://github.com/ZetaTwo/midnightsunctf-2018](https://github.com/ZetaTwo/midnightsunctf-2018) |  | not-started |
+| Midnight Sun 2019 Quals | [https://github.com/ZetaTwo/midnightsunctf-2019](https://github.com/ZetaTwo/midnightsunctf-2019) |  | not-started |
+| Midnight Sun 2019 Finals | [https://github.com/ZetaTwo/midnightsunctf-2019](https://github.com/ZetaTwo/midnightsunctf-2019) |  | not-started |
+| Midnight Sun 2020 Quals | [https://github.com/ZetaTwo/midnightsunctf-2020](https://github.com/ZetaTwo/midnightsunctf-2020) |  | not-started |
+| Midnight Sun 2020 Finals | [https://github.com/ZetaTwo/midnightsunctf-2020](https://github.com/ZetaTwo/midnightsunctf-2020) |  | not-started |
+| Midnight Sun 2021 Quals | [https://github.com/ZetaTwo/midnightsunctf-2021](https://github.com/ZetaTwo/midnightsunctf-2021) |  | not-started |
+| Midnight Sun 2021 Finals | [https://github.com/ZetaTwo/midnightsunctf-2021](https://github.com/ZetaTwo/midnightsunctf-2021) |  | not-started |
+| Google CTF 2021 | [https://github.com/google/google-ctf](https://github.com/google/google-ctf) |  | not-started |
+| Google CTF 2022 | [https://github.com/google/google-ctf](https://github.com/google/google-ctf) |  | not-started |
+| Google CTF 2023 | [https://github.com/google/google-ctf](https://github.com/google/google-ctf) |  | not-started |
+| Google CTF 2024 | [https://github.com/google/google-ctf](https://github.com/google/google-ctf) |  | not-started |
+| LiveCTF 2022 Finals | [https://github.com/Live-CTF/LiveCTF-DEFCON30](https://github.com/Live-CTF/LiveCTF-DEFCON30) |  | not-started |
+| LiveCTF 2023 Quals | [https://github.com/Live-CTF/LiveCTF-DEFCON31](https://github.com/Live-CTF/LiveCTF-DEFCON31) |  | not-started |
+| LiveCTF 2023 Finals | [https://github.com/Live-CTF/LiveCTF-DEFCON31](https://github.com/Live-CTF/LiveCTF-DEFCON31) |  | not-started |
+| LiveCTF 2024 Quals | [https://github.com/Live-CTF/LiveCTF-DEFCON32](https://github.com/Live-CTF/LiveCTF-DEFCON32) |  | not-started |
+| LiveCTF 2024 Finals | [https://github.com/Live-CTF/LiveCTF-DEFCON32](https://github.com/Live-CTF/LiveCTF-DEFCON32) |  | not-started |
+| LiveCTF 2025 Quals | [https://github.com/Live-CTF/LiveCTF-DEFCON33](https://github.com/Live-CTF/LiveCTF-DEFCON33) |  | not-started |
+| LiveCTF 2025 Finals | [https://github.com/Live-CTF/LiveCTF-DEFCON33](https://github.com/Live-CTF/LiveCTF-DEFCON33) |  | not-started |
+| LiveCTF 2026 Quals | [https://github.com/Live-CTF/LiveCTF-DEFCON34](https://github.com/Live-CTF/LiveCTF-DEFCON34) |  | not-started |
+| Säkerhets-SM 2016 | [https://github.com/Kodsport/sakerhetssm-2016](https://github.com/Kodsport/sakerhetssm-2016) |  | not-started |
+| Säkerhets-SM 2019 | [https://github.com/Kodsport/sakerhetssm-2019](https://github.com/Kodsport/sakerhetssm-2019) |  | not-started |
+| Säkerhets-SM 2020 | [https://github.com/Kodsport/sakerhetssm-2020](https://github.com/Kodsport/sakerhetssm-2020) |  | not-started |
+| Säkerhets-SM 2021 Kval | [https://github.com/Kodsport/sakerhetssm-2021](https://github.com/Kodsport/sakerhetssm-2021) |  | not-started |
+| Säkerhets-SM 2021 Final | [https://github.com/Kodsport/sakerhetssm-2021](https://github.com/Kodsport/sakerhetssm-2021) |  | not-started |
+| Säkerhets-SM 2022 Kval | [https://github.com/Kodsport/sakerhetssm-2022](https://github.com/Kodsport/sakerhetssm-2022) |  | not-started |
+| Säkerhets-SM 2022 Final | [https://github.com/Kodsport/sakerhetssm-2022](https://github.com/Kodsport/sakerhetssm-2022) |  | not-started |
+| Säkerhets-SM 2023 Kval | [https://github.com/Kodsport/sakerhetssm-2023](https://github.com/Kodsport/sakerhetssm-2023) |  | not-started |
+| Säkerhets-SM 2023 Final | [https://github.com/Kodsport/sakerhetssm-2023](https://github.com/Kodsport/sakerhetssm-2023) |  | not-started |
+| Säkerhets-SM 2024 Kval | [https://github.com/Kodsport/sakerhetssm-problemskapning](https://github.com/Kodsport/sakerhetssm-problemskapning) |  | not-started |
+| Säkerhets-SM 2024 Final | [https://github.com/Kodsport/sakerhetssm-problemskapning](https://github.com/Kodsport/sakerhetssm-problemskapning) |  | not-started |
+| Säkerhets-SM 2025 Kval | [https://github.com/Kodsport/sakerhetssm-problemskapning](https://github.com/Kodsport/sakerhetssm-problemskapning) |  | not-started |
+| Säkerhets-SM 2025 Final | [https://github.com/Kodsport/sakerhetssm-problemskapning](https://github.com/Kodsport/sakerhetssm-problemskapning) |  | not-started |
+| Säkerhets-SM 2026 Kval | [https://github.com/Kodsport/sakerhetssm-problemskapning](https://github.com/Kodsport/sakerhetssm-problemskapning) |  | not-started |
+| Säkerhets-SM 2026 Final | [https://github.com/Kodsport/sakerhetssm-problemskapning](https://github.com/Kodsport/sakerhetssm-problemskapning) |  | not-started |
+| SNHT ??? | _unknown_ |  | not-started |
 <!-- END SOURCES -->
 
 ## Index
