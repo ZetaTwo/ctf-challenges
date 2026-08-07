@@ -1,0 +1,23 @@
+---
+title: <Challenge Name>
+event: <Event Name>
+year: <YYYY>
+category: <pwn|web|crypto|rev|misc|...>
+difficulty: <easy|medium|hard|unknown>
+tags: [<tag1>, <tag2>]
+authors: [Calle Svensson]
+source_repo: <original repo URL>
+source_path: <path within original repo>
+---
+
+# <Challenge Name>
+
+Short description / flavor text (from the original challenge, if available).
+
+## Context
+
+Freeform notes: how/why it was written, interesting bugs, trivia.
+
+## Files
+
+Brief note on what's included (source, Dockerfile, handout, solution).
