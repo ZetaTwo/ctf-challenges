@@ -5,13 +5,14 @@ Two signals are combined and reported (no automatic copying happens here —
 this only surfaces candidates for a human/agent to confirm):
 
 1. In-repo metadata: greps all text files for author markers (name, email,
-   the "zetatwo" handle) and reports which files matched.
+   the "zetatwo" / "Zeta Two" handle) and reports which files matched.
 2. Git blame fallback: for directories one and two levels below the repo
    root, ranks commit authors by commit count on that path, for repos that
    don't carry explicit per-challenge author metadata.
 
 Usage: find_author_challenges.py <path-to-cloned-repo>
 """
+import re
 import subprocess
 import sys
 from pathlib import Path
@@ -19,7 +20,7 @@ from pathlib import Path
 AUTHOR_PATTERNS = [
     "Calle Svensson",
     "calle.svensson@zeta-two.com",
-    "zetatwo",
+    "zeta[ -]?two",
 ]
 
 
@@ -68,7 +69,7 @@ def git_blame_summary(repo: Path):
         for a in authors:
             counts[a] = counts.get(a, 0) + 1
         top_author, top_count = max(counts.items(), key=lambda kv: kv[1])
-        is_calle = any(p.lower() in top_author.lower() for p in AUTHOR_PATTERNS)
+        is_calle = any(re.search(p, top_author, re.IGNORECASE) for p in AUTHOR_PATTERNS)
         summary[str(rel)] = (top_author, top_count, len(authors), is_calle)
     return summary
 
