@@ -1,0 +1,28 @@
+title: Great Offers
+description: I got some really annoying spam SMS the other day. It seems to be coming from this service. Can you take a look and maybe get them to stop sending me stuff?
+authors:
+  - ZetaTwo
+categories:
+  - web
+  - misc
+
+flag_format_prefix: SSM{
+flags: 0rder_quickly_4nd_g3t_p0intz
+
+downloadable_files:
+  - src/app.py
+  - src/requirements.txt
+  - src/templates/index.html
+  - Dockerfile
+
+service:
+  type: website
+  image: .
+  internal_port: 80
+
+score: 300
+challenge_id: 667c697c-ece2-429c-b77f-2ab6a3b9e9c3
+spec: 0.0.1
+
+custom:
+  order: 14

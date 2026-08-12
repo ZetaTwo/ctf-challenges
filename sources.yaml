@@ -142,28 +142,34 @@
   note: Real per-challenge author metadata (authors field in challenge.yml). 3 challenges imported (web/krösus-sork, web/fixarfrasse, reversing/congratulations — the last co-authored with Jonathan Lööv).
 - event: Säkerhets-SM 2024 Kval
   repo: git@github.com:Kodsport/sakerhetssm-problemskapning.git
-  path: null
-  status: not-started
+  path: 2024-kval
+  status: done
+  note: Real per-challenge author metadata (authors field in challenge.yml). 2 challenges imported (reversing/flag-generator, reversing/snakepit).
 - event: Säkerhets-SM 2024 Final
   repo: git@github.com:Kodsport/sakerhetssm-problemskapning.git
-  path: null
-  status: not-started
+  path: 2024-final
+  status: done
+  note: Real per-challenge author metadata (authors field in challenge.yml). 4 challenges imported (reversing/xyz1, reversing/xyz2, reversing/eclipse, forensics/phoning-home).
 - event: Säkerhets-SM 2025 Kval
   repo: git@github.com:Kodsport/sakerhetssm-problemskapning.git
-  path: null
-  status: not-started
+  path: 2025-kval
+  status: done
+  note: Real per-challenge author metadata (authors field in challenge.yml). 4 challenges imported (pwn/history-lesson, rev/tricky-snake, rev/crackme1, web/great-offers).
 - event: Säkerhets-SM 2025 Final
   repo: git@github.com:Kodsport/sakerhetssm-problemskapning.git
-  path: null
-  status: not-started
+  path: 2025-final
+  status: done
+  note: Real per-challenge author metadata (authors field in challenge.yml). 2 challenges imported (pwn/premium-cryptor, rev/crackme2).
 - event: Säkerhets-SM 2026 Kval
   repo: git@github.com:Kodsport/sakerhetssm-problemskapning.git
-  path: null
-  status: not-started
+  path: 2026-kval
+  status: done
+  note: Real per-challenge author metadata (authors field in challenge.yml). 4 challenges imported (rev/stacked, rev/character-generator, rev/crystal-ball, rev/lottery).
 - event: Säkerhets-SM 2026 Final
   repo: git@github.com:Kodsport/sakerhetssm-problemskapning.git
-  path: null
-  status: not-started
+  path: 2026-final
+  status: done
+  note: Real per-challenge author metadata (authors field in challenge.yml). 3 challenges imported (rev/pro-gamer, rev/fragmented, crypto/cryptoflex).
 - event: SCSC 2025 Kval
   repo: git@github.com:Kodsport/sakerhetssm-wargame-problem.git
   path: SCSC/2025-kval

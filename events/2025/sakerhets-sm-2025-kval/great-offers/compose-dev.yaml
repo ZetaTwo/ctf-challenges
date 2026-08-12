@@ -1,0 +1,24 @@
+services:
+  challenge:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    ports:
+      - "5000:80"
+    environment:
+      SMS_API_BASE_URL: "http://sms"
+      SMS_API_USERNAME: ""
+      SMS_API_PASSWORD: ""
+      SMS_API_NUMBER: "+46700000002"
+      FLAG: "SSM{placeholder-flag}"
+      DB_PATH: "/var/run/challenge.sqlite"
+
+  sms:
+    build:
+      context: .
+      dockerfile: sms-client.Dockerfile
+    ports:
+      - "5001:80"
+    environment:
+      SMS_WEBHOOK_URL: "http://challenge/sms"
+      DB_PATH: "/var/run/challenge.sqlite"

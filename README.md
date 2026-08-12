@@ -69,12 +69,12 @@ this table.
 | Säkerhets-SM 2022 Final | [git@github.com:Kodsport/sakerhetssm-2022.git](git@github.com:Kodsport/sakerhetssm-2022.git) | final | done |
 | Säkerhets-SM 2023 Kval | [git@github.com:Kodsport/sakerhetssm-2023.git](git@github.com:Kodsport/sakerhetssm-2023.git) | kval | done |
 | Säkerhets-SM 2023 Final | [git@github.com:Kodsport/sakerhetssm-2023.git](git@github.com:Kodsport/sakerhetssm-2023.git) | final | done |
-| Säkerhets-SM 2024 Kval | [git@github.com:Kodsport/sakerhetssm-problemskapning.git](git@github.com:Kodsport/sakerhetssm-problemskapning.git) |  | not-started |
-| Säkerhets-SM 2024 Final | [git@github.com:Kodsport/sakerhetssm-problemskapning.git](git@github.com:Kodsport/sakerhetssm-problemskapning.git) |  | not-started |
-| Säkerhets-SM 2025 Kval | [git@github.com:Kodsport/sakerhetssm-problemskapning.git](git@github.com:Kodsport/sakerhetssm-problemskapning.git) |  | not-started |
-| Säkerhets-SM 2025 Final | [git@github.com:Kodsport/sakerhetssm-problemskapning.git](git@github.com:Kodsport/sakerhetssm-problemskapning.git) |  | not-started |
-| Säkerhets-SM 2026 Kval | [git@github.com:Kodsport/sakerhetssm-problemskapning.git](git@github.com:Kodsport/sakerhetssm-problemskapning.git) |  | not-started |
-| Säkerhets-SM 2026 Final | [git@github.com:Kodsport/sakerhetssm-problemskapning.git](git@github.com:Kodsport/sakerhetssm-problemskapning.git) |  | not-started |
+| Säkerhets-SM 2024 Kval | [git@github.com:Kodsport/sakerhetssm-problemskapning.git](git@github.com:Kodsport/sakerhetssm-problemskapning.git) | 2024-kval | done |
+| Säkerhets-SM 2024 Final | [git@github.com:Kodsport/sakerhetssm-problemskapning.git](git@github.com:Kodsport/sakerhetssm-problemskapning.git) | 2024-final | done |
+| Säkerhets-SM 2025 Kval | [git@github.com:Kodsport/sakerhetssm-problemskapning.git](git@github.com:Kodsport/sakerhetssm-problemskapning.git) | 2025-kval | done |
+| Säkerhets-SM 2025 Final | [git@github.com:Kodsport/sakerhetssm-problemskapning.git](git@github.com:Kodsport/sakerhetssm-problemskapning.git) | 2025-final | done |
+| Säkerhets-SM 2026 Kval | [git@github.com:Kodsport/sakerhetssm-problemskapning.git](git@github.com:Kodsport/sakerhetssm-problemskapning.git) | 2026-kval | done |
+| Säkerhets-SM 2026 Final | [git@github.com:Kodsport/sakerhetssm-problemskapning.git](git@github.com:Kodsport/sakerhetssm-problemskapning.git) | 2026-final | done |
 | SCSC 2025 Kval | [git@github.com:Kodsport/sakerhetssm-wargame-problem.git](git@github.com:Kodsport/sakerhetssm-wargame-problem.git) | SCSC/2025-kval | done |
 | SCSC 2025 Final | [git@github.com:Kodsport/sakerhetssm-wargame-problem.git](git@github.com:Kodsport/sakerhetssm-wargame-problem.git) | SCSC/2025-final | done |
 | SCSC 2026 Kval | [git@github.com:Kodsport/sakerhetssm-wargame-problem.git](git@github.com:Kodsport/sakerhetssm-wargame-problem.git) | SCSC/2026-kval | done |
@@ -145,12 +145,31 @@ this table.
 | 2024 | LiveCTF 2024 Finals | [Pwnamp](events/2024/livectf-2024-finals/pwnamp/README.md) | pwn | unknown |
 | 2024 | LiveCTF 2024 Finals | [Rather Susceptible Service](events/2024/livectf-2024-finals/rather-susceptible-service/README.md) | web | unknown |
 | 2024 | LiveCTF 2024 Finals | [Something Rotten](events/2024/livectf-2024-finals/something-rotten/README.md) | misc | unknown |
+| 2024 | Säkerhets-SM 2024 Final | [Eclipse](events/2024/sakerhets-sm-2024-final/eclipse/README.md) | rev | unknown |
+| 2024 | Säkerhets-SM 2024 Final | [Phoning Home](events/2024/sakerhets-sm-2024-final/phoning-home/README.md) | forensics | unknown |
+| 2024 | Säkerhets-SM 2024 Final | [XYZ: Part 1](events/2024/sakerhets-sm-2024-final/xyz1/README.md) | forensics | unknown |
+| 2024 | Säkerhets-SM 2024 Final | [XYZ: Part 2](events/2024/sakerhets-sm-2024-final/xyz2/README.md) | rev | unknown |
+| 2024 | Säkerhets-SM 2024 Kval | [Flag Generator](events/2024/sakerhets-sm-2024-kval/flag-generator/README.md) | rev | unknown |
+| 2024 | Säkerhets-SM 2024 Kval | [Snakepit](events/2024/sakerhets-sm-2024-kval/snakepit/README.md) | rev | unknown |
 | 2025 | LiveCTF 2025 Finals | [Obf the Shelf](events/2025/livectf-2025-finals/obf-the-shelf/README.md) | rev | unknown |
 | 2025 | LiveCTF 2025 Finals | [Share Me](events/2025/livectf-2025-finals/share-me/README.md) | rev | unknown |
 | 2025 | LiveCTF 2025 Finals | [Try Harder](events/2025/livectf-2025-finals/try-harder/README.md) | rev | unknown |
 | 2025 | SCSC 2025 Final | [JeanS](events/2025/scsc-2025-final/jeans/README.md) | rev | unknown |
 | 2025 | SCSC 2025 Final | [Optimys](events/2025/scsc-2025-final/optimys/README.md) | rev | unknown |
+| 2025 | Säkerhets-SM 2025 Final | [Crackme 2](events/2025/sakerhets-sm-2025-final/crackme2/README.md) | rev | easy |
+| 2025 | Säkerhets-SM 2025 Final | [Premium Cryptor](events/2025/sakerhets-sm-2025-final/premium-cryptor/README.md) | pwn | easy |
+| 2025 | Säkerhets-SM 2025 Kval | [Crackme 1](events/2025/sakerhets-sm-2025-kval/crackme1/README.md) | rev | unknown |
+| 2025 | Säkerhets-SM 2025 Kval | [Great Offers](events/2025/sakerhets-sm-2025-kval/great-offers/README.md) | web | unknown |
+| 2025 | Säkerhets-SM 2025 Kval | [History Lesson](events/2025/sakerhets-sm-2025-kval/history-lesson/README.md) | pwn | unknown |
+| 2025 | Säkerhets-SM 2025 Kval | [Tricky Snake](events/2025/sakerhets-sm-2025-kval/tricky-snake/README.md) | rev | unknown |
 | 2026 | SCSC 2026 Final | [Bark at the Moon](events/2026/scsc-2026-final/bark-at-the-moon/README.md) | rev | medium |
 | 2026 | SCSC 2026 Final | [Pro Gamer 2](events/2026/scsc-2026-final/pro-gamer-2/README.md) | rev | unknown |
 | 2026 | SCSC 2026 Final | [Split Brain](events/2026/scsc-2026-final/split-brain/README.md) | rev | unknown |
+| 2026 | Säkerhets-SM 2026 Final | [CryptoFlex 3000](events/2026/sakerhets-sm-2026-final/cryptoflex/README.md) | crypto | medium |
+| 2026 | Säkerhets-SM 2026 Final | [Fragmented](events/2026/sakerhets-sm-2026-final/fragmented/README.md) | rev | hard |
+| 2026 | Säkerhets-SM 2026 Final | [Pro Gamer](events/2026/sakerhets-sm-2026-final/pro-gamer/README.md) | rev | medium |
+| 2026 | Säkerhets-SM 2026 Kval | [Character Generator](events/2026/sakerhets-sm-2026-kval/character-generator/README.md) | rev | medium |
+| 2026 | Säkerhets-SM 2026 Kval | [Crystal Ball](events/2026/sakerhets-sm-2026-kval/crystal-ball/README.md) | rev | medium |
+| 2026 | Säkerhets-SM 2026 Kval | [Lottery](events/2026/sakerhets-sm-2026-kval/lottery/README.md) | rev | easy |
+| 2026 | Säkerhets-SM 2026 Kval | [Stacked](events/2026/sakerhets-sm-2026-kval/stacked/README.md) | rev | hard |
 <!-- END CHALLENGE INDEX -->
