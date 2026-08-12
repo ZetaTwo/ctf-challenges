@@ -60,22 +60,27 @@ this table.
 | LiveCTF 2025 Quals | [https://github.com/Live-CTF/LiveCTF-DEFCON33](https://github.com/Live-CTF/LiveCTF-DEFCON33) |  | not-started |
 | LiveCTF 2025 Finals | [https://github.com/Live-CTF/LiveCTF-DEFCON33](https://github.com/Live-CTF/LiveCTF-DEFCON33) |  | not-started |
 | LiveCTF 2026 Quals | [https://github.com/Live-CTF/LiveCTF-DEFCON34](https://github.com/Live-CTF/LiveCTF-DEFCON34) |  | not-started |
-| Säkerhets-SM 2016 | [https://github.com/Kodsport/sakerhetssm-2016](https://github.com/Kodsport/sakerhetssm-2016) |  | not-started |
-| Säkerhets-SM 2019 | [https://github.com/Kodsport/sakerhetssm-2019](https://github.com/Kodsport/sakerhetssm-2019) |  | not-started |
-| Säkerhets-SM 2020 | [https://github.com/Kodsport/sakerhetssm-2020](https://github.com/Kodsport/sakerhetssm-2020) |  | not-started |
-| Säkerhets-SM 2021 Kval | [https://github.com/Kodsport/sakerhetssm-2021](https://github.com/Kodsport/sakerhetssm-2021) |  | not-started |
-| Säkerhets-SM 2021 Final | [https://github.com/Kodsport/sakerhetssm-2021](https://github.com/Kodsport/sakerhetssm-2021) |  | not-started |
-| Säkerhets-SM 2022 Kval | [https://github.com/Kodsport/sakerhetssm-2022](https://github.com/Kodsport/sakerhetssm-2022) |  | not-started |
-| Säkerhets-SM 2022 Final | [https://github.com/Kodsport/sakerhetssm-2022](https://github.com/Kodsport/sakerhetssm-2022) |  | not-started |
-| Säkerhets-SM 2023 Kval | [https://github.com/Kodsport/sakerhetssm-2023](https://github.com/Kodsport/sakerhetssm-2023) |  | not-started |
-| Säkerhets-SM 2023 Final | [https://github.com/Kodsport/sakerhetssm-2023](https://github.com/Kodsport/sakerhetssm-2023) |  | not-started |
-| Säkerhets-SM 2024 Kval | [https://github.com/Kodsport/sakerhetssm-problemskapning](https://github.com/Kodsport/sakerhetssm-problemskapning) |  | not-started |
-| Säkerhets-SM 2024 Final | [https://github.com/Kodsport/sakerhetssm-problemskapning](https://github.com/Kodsport/sakerhetssm-problemskapning) |  | not-started |
-| Säkerhets-SM 2025 Kval | [https://github.com/Kodsport/sakerhetssm-problemskapning](https://github.com/Kodsport/sakerhetssm-problemskapning) |  | not-started |
-| Säkerhets-SM 2025 Final | [https://github.com/Kodsport/sakerhetssm-problemskapning](https://github.com/Kodsport/sakerhetssm-problemskapning) |  | not-started |
-| Säkerhets-SM 2026 Kval | [https://github.com/Kodsport/sakerhetssm-problemskapning](https://github.com/Kodsport/sakerhetssm-problemskapning) |  | not-started |
-| Säkerhets-SM 2026 Final | [https://github.com/Kodsport/sakerhetssm-problemskapning](https://github.com/Kodsport/sakerhetssm-problemskapning) |  | not-started |
-| SNHT ??? | _unknown_ |  | not-started |
+| Säkerhets-SM 2016 | [git@github.com:Kodsport/sakerhetssm-2016.git](git@github.com:Kodsport/sakerhetssm-2016.git) |  | not-started |
+| Säkerhets-SM 2019 | [git@github.com:Kodsport/sakerhetssm-2019.git](git@github.com:Kodsport/sakerhetssm-2019.git) |  | not-started |
+| Säkerhets-SM 2020 | [git@github.com:Kodsport/sakerhetssm-2020.git](git@github.com:Kodsport/sakerhetssm-2020.git) |  | not-started |
+| Säkerhets-SM 2021 Kval | [git@github.com:Kodsport/sakerhetssm-2021.git](git@github.com:Kodsport/sakerhetssm-2021.git) |  | not-started |
+| Säkerhets-SM 2021 Final | [git@github.com:Kodsport/sakerhetssm-2021.git](git@github.com:Kodsport/sakerhetssm-2021.git) |  | not-started |
+| Säkerhets-SM 2022 Kval | [git@github.com:Kodsport/sakerhetssm-2022.git](git@github.com:Kodsport/sakerhetssm-2022.git) |  | not-started |
+| Säkerhets-SM 2022 Final | [git@github.com:Kodsport/sakerhetssm-2022.git](git@github.com:Kodsport/sakerhetssm-2022.git) |  | not-started |
+| Säkerhets-SM 2023 Kval | [git@github.com:Kodsport/sakerhetssm-2023.git](git@github.com:Kodsport/sakerhetssm-2023.git) |  | not-started |
+| Säkerhets-SM 2023 Final | [git@github.com:Kodsport/sakerhetssm-2023.git](git@github.com:Kodsport/sakerhetssm-2023.git) |  | not-started |
+| Säkerhets-SM 2024 Kval | [git@github.com:Kodsport/sakerhetssm-problemskapning.git](git@github.com:Kodsport/sakerhetssm-problemskapning.git) |  | not-started |
+| Säkerhets-SM 2024 Final | [git@github.com:Kodsport/sakerhetssm-problemskapning.git](git@github.com:Kodsport/sakerhetssm-problemskapning.git) |  | not-started |
+| Säkerhets-SM 2025 Kval | [git@github.com:Kodsport/sakerhetssm-problemskapning.git](git@github.com:Kodsport/sakerhetssm-problemskapning.git) |  | not-started |
+| Säkerhets-SM 2025 Final | [git@github.com:Kodsport/sakerhetssm-problemskapning.git](git@github.com:Kodsport/sakerhetssm-problemskapning.git) |  | not-started |
+| Säkerhets-SM 2026 Kval | [git@github.com:Kodsport/sakerhetssm-problemskapning.git](git@github.com:Kodsport/sakerhetssm-problemskapning.git) |  | not-started |
+| Säkerhets-SM 2026 Final | [git@github.com:Kodsport/sakerhetssm-problemskapning.git](git@github.com:Kodsport/sakerhetssm-problemskapning.git) |  | not-started |
+| SCSC 2025 Kval | [git@github.com:Kodsport/sakerhetssm-wargame-problem.git](git@github.com:Kodsport/sakerhetssm-wargame-problem.git) |  | not-started |
+| SCSC 2025 Final | [git@github.com:Kodsport/sakerhetssm-wargame-problem.git](git@github.com:Kodsport/sakerhetssm-wargame-problem.git) |  | not-started |
+| SCSC 2026 Kval | [git@github.com:Kodsport/sakerhetssm-wargame-problem.git](git@github.com:Kodsport/sakerhetssm-wargame-problem.git) |  | not-started |
+| SCSC 2026 Final | [git@github.com:Kodsport/sakerhetssm-wargame-problem.git](git@github.com:Kodsport/sakerhetssm-wargame-problem.git) |  | not-started |
+| Knäck Koden Kval | [git@github.com:Kodsport/sakerhetssm-wargame-problem.git](git@github.com:Kodsport/sakerhetssm-wargame-problem.git) |  | not-started |
+| Knäck Koden Final | [git@github.com:Kodsport/sakerhetssm-wargame-problem.git](git@github.com:Kodsport/sakerhetssm-wargame-problem.git) |  | not-started |
 <!-- END SOURCES -->
 
 ## Index
@@ -102,4 +107,5 @@ this table.
 | 2020 | Midnight Sun 2020 Quals | [masterpiece](events/2020/midnight-sun-quals/masterpiece/README.md) | forensics | unknown |
 | 2020 | Midnight Sun 2020 Quals | [pysonIVY](events/2020/midnight-sun-quals/python-obfuscation/README.md) | rev | unknown |
 | 2021 | Midnight Sun 2021 Finals | [secret-diary](events/2021/midnight-sun-finals/secret-diary/README.md) | web | unknown |
+| 2023 | LiveCTF 2023 Finals | [The Way](events/2023/livectf-2023-finals/the-way/README.md) | rev | unknown |
 <!-- END CHALLENGE INDEX -->

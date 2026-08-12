@@ -86,66 +86,86 @@
   path: null
   status: not-started
 - event: Säkerhets-SM 2016
-  repo: https://github.com/Kodsport/sakerhetssm-2016
+  repo: git@github.com:Kodsport/sakerhetssm-2016.git
   path: null
   status: not-started
 - event: Säkerhets-SM 2019
-  repo: https://github.com/Kodsport/sakerhetssm-2019
+  repo: git@github.com:Kodsport/sakerhetssm-2019.git
   path: null
   status: not-started
 - event: Säkerhets-SM 2020
-  repo: https://github.com/Kodsport/sakerhetssm-2020
+  repo: git@github.com:Kodsport/sakerhetssm-2020.git
   path: null
   status: not-started
 - event: Säkerhets-SM 2021 Kval
-  repo: https://github.com/Kodsport/sakerhetssm-2021
+  repo: git@github.com:Kodsport/sakerhetssm-2021.git
   path: null
   status: not-started
 - event: Säkerhets-SM 2021 Final
-  repo: https://github.com/Kodsport/sakerhetssm-2021
+  repo: git@github.com:Kodsport/sakerhetssm-2021.git
   path: null
   status: not-started
 - event: Säkerhets-SM 2022 Kval
-  repo: https://github.com/Kodsport/sakerhetssm-2022
+  repo: git@github.com:Kodsport/sakerhetssm-2022.git
   path: null
   status: not-started
 - event: Säkerhets-SM 2022 Final
-  repo: https://github.com/Kodsport/sakerhetssm-2022
+  repo: git@github.com:Kodsport/sakerhetssm-2022.git
   path: null
   status: not-started
 - event: Säkerhets-SM 2023 Kval
-  repo: https://github.com/Kodsport/sakerhetssm-2023
+  repo: git@github.com:Kodsport/sakerhetssm-2023.git
   path: null
   status: not-started
 - event: Säkerhets-SM 2023 Final
-  repo: https://github.com/Kodsport/sakerhetssm-2023
+  repo: git@github.com:Kodsport/sakerhetssm-2023.git
   path: null
   status: not-started
 - event: Säkerhets-SM 2024 Kval
-  repo: https://github.com/Kodsport/sakerhetssm-problemskapning
+  repo: git@github.com:Kodsport/sakerhetssm-problemskapning.git
   path: null
   status: not-started
 - event: Säkerhets-SM 2024 Final
-  repo: https://github.com/Kodsport/sakerhetssm-problemskapning
+  repo: git@github.com:Kodsport/sakerhetssm-problemskapning.git
   path: null
   status: not-started
 - event: Säkerhets-SM 2025 Kval
-  repo: https://github.com/Kodsport/sakerhetssm-problemskapning
+  repo: git@github.com:Kodsport/sakerhetssm-problemskapning.git
   path: null
   status: not-started
 - event: Säkerhets-SM 2025 Final
-  repo: https://github.com/Kodsport/sakerhetssm-problemskapning
+  repo: git@github.com:Kodsport/sakerhetssm-problemskapning.git
   path: null
   status: not-started
 - event: Säkerhets-SM 2026 Kval
-  repo: https://github.com/Kodsport/sakerhetssm-problemskapning
+  repo: git@github.com:Kodsport/sakerhetssm-problemskapning.git
   path: null
   status: not-started
 - event: Säkerhets-SM 2026 Final
-  repo: https://github.com/Kodsport/sakerhetssm-problemskapning
+  repo: git@github.com:Kodsport/sakerhetssm-problemskapning.git
   path: null
   status: not-started
-- event: SNHT ???
-  repo: null
+- event: SCSC 2025 Kval
+  repo: git@github.com:Kodsport/sakerhetssm-wargame-problem.git
+  path: null
+  status: not-started
+- event: SCSC 2025 Final
+  repo: git@github.com:Kodsport/sakerhetssm-wargame-problem.git
+  path: null
+  status: not-started
+- event: SCSC 2026 Kval
+  repo: git@github.com:Kodsport/sakerhetssm-wargame-problem.git
+  path: null
+  status: not-started
+- event: SCSC 2026 Final
+  repo: git@github.com:Kodsport/sakerhetssm-wargame-problem.git
+  path: null
+  status: not-started
+- event: Knäck Koden Kval
+  repo: git@github.com:Kodsport/sakerhetssm-wargame-problem.git
+  path: null
+  status: not-started
+- event: Knäck Koden Final
+  repo: git@github.com:Kodsport/sakerhetssm-wargame-problem.git
   path: null
   status: not-started
