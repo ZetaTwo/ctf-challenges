@@ -53,8 +53,8 @@ this table.
 | Google CTF 2023 | [https://github.com/google/google-ctf](https://github.com/google/google-ctf) |  | not-started |
 | Google CTF 2024 | [https://github.com/google/google-ctf](https://github.com/google/google-ctf) |  | not-started |
 | LiveCTF 2022 Finals | [https://github.com/Live-CTF/LiveCTF-DEFCON30](https://github.com/Live-CTF/LiveCTF-DEFCON30) |  | done |
-| LiveCTF 2023 Quals | [https://github.com/Live-CTF/LiveCTF-DEFCON31](https://github.com/Live-CTF/LiveCTF-DEFCON31) |  | not-started |
-| LiveCTF 2023 Finals | [https://github.com/Live-CTF/LiveCTF-DEFCON31](https://github.com/Live-CTF/LiveCTF-DEFCON31) |  | not-started |
+| LiveCTF 2023 Quals | [https://github.com/Live-CTF/LiveCTF-DEFCON31](https://github.com/Live-CTF/LiveCTF-DEFCON31) |  | done |
+| LiveCTF 2023 Finals | [https://github.com/Live-CTF/LiveCTF-DEFCON31](https://github.com/Live-CTF/LiveCTF-DEFCON31) | finals/challenges/the-way | done |
 | LiveCTF 2024 Quals | [https://github.com/Live-CTF/LiveCTF-DEFCON32](https://github.com/Live-CTF/LiveCTF-DEFCON32) |  | not-started |
 | LiveCTF 2024 Finals | [https://github.com/Live-CTF/LiveCTF-DEFCON32](https://github.com/Live-CTF/LiveCTF-DEFCON32) |  | not-started |
 | LiveCTF 2025 Quals | [https://github.com/Live-CTF/LiveCTF-DEFCON33](https://github.com/Live-CTF/LiveCTF-DEFCON33) |  | not-started |

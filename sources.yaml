@@ -61,11 +61,13 @@
 - event: LiveCTF 2023 Quals
   repo: https://github.com/Live-CTF/LiveCTF-DEFCON31
   path: null
-  status: not-started
+  status: done
+  note: No author metadata in any qualifiers/challenges/*/metadata.toml (field absent, unlike finals) — no challenges by Calle Svensson identified, none imported.
 - event: LiveCTF 2023 Finals
   repo: https://github.com/Live-CTF/LiveCTF-DEFCON31
-  path: null
-  status: not-started
+  path: finals/challenges/the-way
+  status: done
+  note: Only "the-way" has author = "zetatwo" per metadata.toml. "noppenheimer" credits ZetaTwo for naming only (author = negasora) — excluded.
 - event: LiveCTF 2024 Quals
   repo: https://github.com/Live-CTF/LiveCTF-DEFCON32
   path: null
