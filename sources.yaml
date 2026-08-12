@@ -132,12 +132,14 @@
   note: Real per-challenge author metadata (authors field in challenge.yml). 4 challenges with author "ZetaTwo" imported (recursive, colours, xml-validator, megahash2).
 - event: Säkerhets-SM 2023 Kval
   repo: git@github.com:Kodsport/sakerhetssm-2023.git
-  path: null
-  status: not-started
+  path: kval
+  status: done
+  note: Real per-challenge author metadata (authors field in challenge.yml). 1 challenge with author "ZetaTwo" imported (reversing/congratulations).
 - event: Säkerhets-SM 2023 Final
   repo: git@github.com:Kodsport/sakerhetssm-2023.git
-  path: null
-  status: not-started
+  path: final
+  status: done
+  note: Real per-challenge author metadata (authors field in challenge.yml). 3 challenges imported (web/krösus-sork, web/fixarfrasse, reversing/congratulations — the last co-authored with Jonathan Lööv).
 - event: Säkerhets-SM 2024 Kval
   repo: git@github.com:Kodsport/sakerhetssm-problemskapning.git
   path: null
