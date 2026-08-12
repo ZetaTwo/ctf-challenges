@@ -39,24 +39,24 @@
   status: done
 - event: Google CTF 2021
   repo: https://github.com/google/google-ctf
-  path: null
-  status: in-progress
-  note: No author metadata anywhere in this repo (no author field in metadata.yaml, no credits list, squashed/shallow history). Waiting on user to mark their challenges in google-ctf-challenges.txt (repo root, gitignored/uncommitted scratch file).
+  path: 2021/quals/hw-comlink
+  status: done
+  note: No author metadata anywhere in this repo — user identified their own challenges by hand via google-ctf-challenges.txt (repo root, not committed). 1 challenge imported (Comlink).
 - event: Google CTF 2022
   repo: https://github.com/google/google-ctf
-  path: null
-  status: in-progress
-  note: Same as 2021 — see google-ctf-challenges.txt.
+  path: 2022/quals
+  status: done
+  note: Same as 2021 — see google-ctf-challenges.txt. 2 challenges imported (Segfault Labyrinth, Whitecube).
 - event: Google CTF 2023
   repo: https://github.com/google/google-ctf
-  path: null
-  status: in-progress
-  note: Same as 2021 — see google-ctf-challenges.txt.
+  path: 2023/quals/misc-mine-the-gap
+  status: done
+  note: Same as 2021 — see google-ctf-challenges.txt. 1 challenge imported (Mine The Gap).
 - event: Google CTF 2024
   repo: https://github.com/google/google-ctf
-  path: null
-  status: in-progress
-  note: Same as 2021 — see google-ctf-challenges.txt.
+  path: 2024/quals/rev-notobfuscated
+  status: done
+  note: Same as 2021 — see google-ctf-challenges.txt. 1 challenge imported (NotObfuscated).
 - event: LiveCTF 2022 Finals
   repo: https://github.com/Live-CTF/LiveCTF-DEFCON30
   path: null
