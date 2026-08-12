@@ -91,7 +91,8 @@
 - event: LiveCTF 2026 Quals
   repo: https://github.com/Live-CTF/LiveCTF-DEFCON34
   path: null
-  status: not-started
+  status: done
+  note: This year's format switched to a single shared "Bot Game" platform (no discrete per-competitor challenge directories). Credits list Calle Svensson (ZetaTwo) for "Infrastructure" and co-credits him for "Game Design" — platform-wide contributions, not an individually attributable challenge — so nothing imported, matching the established policy of excluding infra-only work from other people's/shared challenge dirs.
 - event: Säkerhets-SM 2016
   repo: git@github.com:Kodsport/sakerhetssm-2016.git
   path: null
