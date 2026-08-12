@@ -56,7 +56,8 @@
 - event: LiveCTF 2022 Finals
   repo: https://github.com/Live-CTF/LiveCTF-DEFCON30
   path: null
-  status: not-started
+  status: done
+  note: No per-challenge author metadata in this repo (single squashed-commit history, no author field in metadata.toml) and no Calle Svensson/zetatwo references found — no challenges by him identified, none imported.
 - event: LiveCTF 2023 Quals
   repo: https://github.com/Live-CTF/LiveCTF-DEFCON31
   path: null
