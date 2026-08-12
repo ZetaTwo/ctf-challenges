@@ -1,0 +1,7 @@
+src/challenge_*
+src/license.dat
+.vscode
+.gdb_history
+dist
+deploy
+zeta-cryptor-pro.tgz

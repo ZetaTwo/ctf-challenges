@@ -62,7 +62,7 @@ this table.
 | LiveCTF 2026 Quals | [https://github.com/Live-CTF/LiveCTF-DEFCON34](https://github.com/Live-CTF/LiveCTF-DEFCON34) |  | done |
 | Säkerhets-SM 2016 | [git@github.com:Kodsport/sakerhetssm-2016.git](git@github.com:Kodsport/sakerhetssm-2016.git) | problems | done |
 | Säkerhets-SM 2019 | [git@github.com:Kodsport/sakerhetssm-2019.git](git@github.com:Kodsport/sakerhetssm-2019.git) |  | done |
-| Säkerhets-SM 2020 | [git@github.com:Kodsport/sakerhetssm-2020.git](git@github.com:Kodsport/sakerhetssm-2020.git) |  | not-started |
+| Säkerhets-SM 2020 | [git@github.com:Kodsport/sakerhetssm-2020.git](git@github.com:Kodsport/sakerhetssm-2020.git) |  | done |
 | Säkerhets-SM 2021 Kval | [git@github.com:Kodsport/sakerhetssm-2021.git](git@github.com:Kodsport/sakerhetssm-2021.git) | kval | done |
 | Säkerhets-SM 2021 Final | [git@github.com:Kodsport/sakerhetssm-2021.git](git@github.com:Kodsport/sakerhetssm-2021.git) | final | done |
 | Säkerhets-SM 2022 Kval | [git@github.com:Kodsport/sakerhetssm-2022.git](git@github.com:Kodsport/sakerhetssm-2022.git) | kval | done |
@@ -116,6 +116,10 @@ this table.
 | 2020 | Midnight Sun 2020 Quals | [Verifier 2](events/2020/midnight-sun-quals/verifier2/README.md) | crypto | unknown |
 | 2020 | Midnight Sun 2020 Quals | [masterpiece](events/2020/midnight-sun-quals/masterpiece/README.md) | forensics | unknown |
 | 2020 | Midnight Sun 2020 Quals | [pysonIVY](events/2020/midnight-sun-quals/python-obfuscation/README.md) | rev | unknown |
+| 2020 | Säkerhets-SM 2020 | [Bit Snek](events/2020/sakerhets-sm-2020/bit-snek/README.md) | rev | unknown |
+| 2020 | Säkerhets-SM 2020 | [Copy Protection Challenge](events/2020/sakerhets-sm-2020/copy-protection/README.md) | rev | unknown |
+| 2020 | Säkerhets-SM 2020 | [Perfecto Desk](events/2020/sakerhets-sm-2020/perfecto-desk/README.md) | web | unknown |
+| 2020 | Säkerhets-SM 2020 | [The Colours and the Shapes](events/2020/sakerhets-sm-2020/colour-and-shape/README.md) | web | unknown |
 | 2021 | Google CTF 2021 Quals | [Comlink](events/2021/google-ctf-2021-quals/hw-comlink/README.md) | hardware | unknown |
 | 2021 | Midnight Sun 2021 Finals | [secret-diary](events/2021/midnight-sun-finals/secret-diary/README.md) | web | unknown |
 | 2021 | Säkerhets-SM 2021 Final | [Birthday Card](events/2021/sakerhets-sm-2021-final/pwn-birthday-card/README.md) | pwn | unknown |

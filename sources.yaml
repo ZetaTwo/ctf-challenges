@@ -110,7 +110,8 @@
 - event: Säkerhets-SM 2020
   repo: git@github.com:Kodsport/sakerhetssm-2020.git
   path: null
-  status: not-started
+  status: done
+  note: No per-challenge author metadata (README.md-based problem format, no author field) — identified via full (non-shallow) git blame per challenge directory, cross-checked against multiple distinct committer identities. 4 challenges created by Calle Svensson imported (reversing-bit-snek, reversing-copy-protection, web-colour-and-shape, web-perfecto-desk). The rest belong to Mattias Grenfeldt, Freddzor, Herman Karlsson, Aron Bergman, N00byEdge, Kelvin Szolnoky, Viktor Edström, or Alexander Stenlund.
 - event: Säkerhets-SM 2021 Kval
   repo: git@github.com:Kodsport/sakerhetssm-2021.git
   path: kval
