@@ -160,25 +160,31 @@
   status: not-started
 - event: SCSC 2025 Kval
   repo: git@github.com:Kodsport/sakerhetssm-wargame-problem.git
-  path: null
-  status: not-started
+  path: SCSC/2025-kval
+  status: done
+  note: Real per-challenge author metadata (authors field in challenge.yml) — no challenges attributed to ZetaTwo/Calle Svensson in this stage.
 - event: SCSC 2025 Final
   repo: git@github.com:Kodsport/sakerhetssm-wargame-problem.git
-  path: null
-  status: not-started
+  path: SCSC/2025-final
+  status: done
+  note: 2 challenges with author "ZetaTwo" imported (jeans, optimys), per challenge.yml authors field.
 - event: SCSC 2026 Kval
   repo: git@github.com:Kodsport/sakerhetssm-wargame-problem.git
-  path: null
-  status: not-started
+  path: SCSC/2026-kval
+  status: done
+  note: Real per-challenge author metadata (authors field in challenge.yml) — no challenges attributed to ZetaTwo/Calle Svensson in this stage.
 - event: SCSC 2026 Final
   repo: git@github.com:Kodsport/sakerhetssm-wargame-problem.git
-  path: null
-  status: not-started
+  path: SCSC/2026-final
+  status: done
+  note: 3 challenges with author "ZetaTwo" imported (bark-at-the-moon, pro-gamer-2, split-brain), per challenge.yml authors field.
 - event: Knäck Koden Kval
   repo: git@github.com:Kodsport/sakerhetssm-wargame-problem.git
-  path: null
-  status: not-started
+  path: knackkoden
+  status: done
+  note: Real per-challenge author metadata (authors field in challenge.yml) — no challenges attributed to ZetaTwo/Calle Svensson.
 - event: Knäck Koden Final
   repo: git@github.com:Kodsport/sakerhetssm-wargame-problem.git
-  path: null
-  status: not-started
+  path: knackkoden-final
+  status: done
+  note: Real per-challenge author metadata (authors field in challenge.yml) — no challenges attributed to ZetaTwo/Calle Svensson.

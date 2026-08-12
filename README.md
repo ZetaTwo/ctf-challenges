@@ -75,12 +75,12 @@ this table.
 | Säkerhets-SM 2025 Final | [git@github.com:Kodsport/sakerhetssm-problemskapning.git](git@github.com:Kodsport/sakerhetssm-problemskapning.git) |  | not-started |
 | Säkerhets-SM 2026 Kval | [git@github.com:Kodsport/sakerhetssm-problemskapning.git](git@github.com:Kodsport/sakerhetssm-problemskapning.git) |  | not-started |
 | Säkerhets-SM 2026 Final | [git@github.com:Kodsport/sakerhetssm-problemskapning.git](git@github.com:Kodsport/sakerhetssm-problemskapning.git) |  | not-started |
-| SCSC 2025 Kval | [git@github.com:Kodsport/sakerhetssm-wargame-problem.git](git@github.com:Kodsport/sakerhetssm-wargame-problem.git) |  | not-started |
-| SCSC 2025 Final | [git@github.com:Kodsport/sakerhetssm-wargame-problem.git](git@github.com:Kodsport/sakerhetssm-wargame-problem.git) |  | not-started |
-| SCSC 2026 Kval | [git@github.com:Kodsport/sakerhetssm-wargame-problem.git](git@github.com:Kodsport/sakerhetssm-wargame-problem.git) |  | not-started |
-| SCSC 2026 Final | [git@github.com:Kodsport/sakerhetssm-wargame-problem.git](git@github.com:Kodsport/sakerhetssm-wargame-problem.git) |  | not-started |
-| Knäck Koden Kval | [git@github.com:Kodsport/sakerhetssm-wargame-problem.git](git@github.com:Kodsport/sakerhetssm-wargame-problem.git) |  | not-started |
-| Knäck Koden Final | [git@github.com:Kodsport/sakerhetssm-wargame-problem.git](git@github.com:Kodsport/sakerhetssm-wargame-problem.git) |  | not-started |
+| SCSC 2025 Kval | [git@github.com:Kodsport/sakerhetssm-wargame-problem.git](git@github.com:Kodsport/sakerhetssm-wargame-problem.git) | SCSC/2025-kval | done |
+| SCSC 2025 Final | [git@github.com:Kodsport/sakerhetssm-wargame-problem.git](git@github.com:Kodsport/sakerhetssm-wargame-problem.git) | SCSC/2025-final | done |
+| SCSC 2026 Kval | [git@github.com:Kodsport/sakerhetssm-wargame-problem.git](git@github.com:Kodsport/sakerhetssm-wargame-problem.git) | SCSC/2026-kval | done |
+| SCSC 2026 Final | [git@github.com:Kodsport/sakerhetssm-wargame-problem.git](git@github.com:Kodsport/sakerhetssm-wargame-problem.git) | SCSC/2026-final | done |
+| Knäck Koden Kval | [git@github.com:Kodsport/sakerhetssm-wargame-problem.git](git@github.com:Kodsport/sakerhetssm-wargame-problem.git) | knackkoden | done |
+| Knäck Koden Final | [git@github.com:Kodsport/sakerhetssm-wargame-problem.git](git@github.com:Kodsport/sakerhetssm-wargame-problem.git) | knackkoden-final | done |
 <!-- END SOURCES -->
 
 ## Index
@@ -128,4 +128,9 @@ this table.
 | 2025 | LiveCTF 2025 Finals | [Obf the Shelf](events/2025/livectf-2025-finals/obf-the-shelf/README.md) | rev | unknown |
 | 2025 | LiveCTF 2025 Finals | [Share Me](events/2025/livectf-2025-finals/share-me/README.md) | rev | unknown |
 | 2025 | LiveCTF 2025 Finals | [Try Harder](events/2025/livectf-2025-finals/try-harder/README.md) | rev | unknown |
+| 2025 | SCSC 2025 Final | [JeanS](events/2025/scsc-2025-final/jeans/README.md) | rev | unknown |
+| 2025 | SCSC 2025 Final | [Optimys](events/2025/scsc-2025-final/optimys/README.md) | rev | unknown |
+| 2026 | SCSC 2026 Final | [Bark at the Moon](events/2026/scsc-2026-final/bark-at-the-moon/README.md) | rev | medium |
+| 2026 | SCSC 2026 Final | [Pro Gamer 2](events/2026/scsc-2026-final/pro-gamer-2/README.md) | rev | unknown |
+| 2026 | SCSC 2026 Final | [Split Brain](events/2026/scsc-2026-final/split-brain/README.md) | rev | unknown |
 <!-- END CHALLENGE INDEX -->
