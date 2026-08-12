@@ -48,10 +48,10 @@ this table.
 | Midnight Sun 2020 Finals | [git@github.com:ZetaTwo/midnightsunctf-2020.git](git@github.com:ZetaTwo/midnightsunctf-2020.git) | finals/zetatwo | done |
 | Midnight Sun 2021 Quals | [git@github.com:ZetaTwo/midnightsunctf-2021.git](git@github.com:ZetaTwo/midnightsunctf-2021.git) |  | done |
 | Midnight Sun 2021 Finals | [git@github.com:ZetaTwo/midnightsunctf-2021.git](git@github.com:ZetaTwo/midnightsunctf-2021.git) | finals/zetatwo | done |
-| Google CTF 2021 | [https://github.com/google/google-ctf](https://github.com/google/google-ctf) |  | not-started |
-| Google CTF 2022 | [https://github.com/google/google-ctf](https://github.com/google/google-ctf) |  | not-started |
-| Google CTF 2023 | [https://github.com/google/google-ctf](https://github.com/google/google-ctf) |  | not-started |
-| Google CTF 2024 | [https://github.com/google/google-ctf](https://github.com/google/google-ctf) |  | not-started |
+| Google CTF 2021 | [https://github.com/google/google-ctf](https://github.com/google/google-ctf) |  | in-progress |
+| Google CTF 2022 | [https://github.com/google/google-ctf](https://github.com/google/google-ctf) |  | in-progress |
+| Google CTF 2023 | [https://github.com/google/google-ctf](https://github.com/google/google-ctf) |  | in-progress |
+| Google CTF 2024 | [https://github.com/google/google-ctf](https://github.com/google/google-ctf) |  | in-progress |
 | LiveCTF 2022 Finals | [https://github.com/Live-CTF/LiveCTF-DEFCON30](https://github.com/Live-CTF/LiveCTF-DEFCON30) |  | done |
 | LiveCTF 2023 Quals | [https://github.com/Live-CTF/LiveCTF-DEFCON31](https://github.com/Live-CTF/LiveCTF-DEFCON31) |  | done |
 | LiveCTF 2023 Finals | [https://github.com/Live-CTF/LiveCTF-DEFCON31](https://github.com/Live-CTF/LiveCTF-DEFCON31) | finals/challenges/the-way | done |
