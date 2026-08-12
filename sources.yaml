@@ -71,11 +71,13 @@
 - event: LiveCTF 2024 Quals
   repo: https://github.com/Live-CTF/LiveCTF-DEFCON32
   path: null
-  status: not-started
+  status: done
+  note: No author metadata in any qualifiers/challenges/*/metadata.toml except qrackme (author = jordan) — no challenges by Calle Svensson identified, none imported.
 - event: LiveCTF 2024 Finals
   repo: https://github.com/Live-CTF/LiveCTF-DEFCON32
-  path: null
-  status: not-started
+  path: finals/challenges
+  status: done
+  note: 5 challenges with author = "zetatwo" imported (lost-on-the-ocean, pwnamp, something-rotten, hercules, rather-susceptible-service).
 - event: LiveCTF 2025 Quals
   repo: https://github.com/Live-CTF/LiveCTF-DEFCON33
   path: null
