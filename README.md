@@ -61,7 +61,7 @@ this table.
 | LiveCTF 2025 Finals | [https://github.com/Live-CTF/LiveCTF-DEFCON33](https://github.com/Live-CTF/LiveCTF-DEFCON33) | finals/challenges | done |
 | LiveCTF 2026 Quals | [https://github.com/Live-CTF/LiveCTF-DEFCON34](https://github.com/Live-CTF/LiveCTF-DEFCON34) |  | done |
 | Säkerhets-SM 2016 | [git@github.com:Kodsport/sakerhetssm-2016.git](git@github.com:Kodsport/sakerhetssm-2016.git) | problems | done |
-| Säkerhets-SM 2019 | [git@github.com:Kodsport/sakerhetssm-2019.git](git@github.com:Kodsport/sakerhetssm-2019.git) |  | not-started |
+| Säkerhets-SM 2019 | [git@github.com:Kodsport/sakerhetssm-2019.git](git@github.com:Kodsport/sakerhetssm-2019.git) |  | done |
 | Säkerhets-SM 2020 | [git@github.com:Kodsport/sakerhetssm-2020.git](git@github.com:Kodsport/sakerhetssm-2020.git) |  | not-started |
 | Säkerhets-SM 2021 Kval | [git@github.com:Kodsport/sakerhetssm-2021.git](git@github.com:Kodsport/sakerhetssm-2021.git) | kval | done |
 | Säkerhets-SM 2021 Final | [git@github.com:Kodsport/sakerhetssm-2021.git](git@github.com:Kodsport/sakerhetssm-2021.git) | final | done |
@@ -105,6 +105,9 @@ this table.
 | 2019 | Midnight Sun 2019 Finals | [Essay V2](events/2019/midnight-sun-finals/essay2/README.md) | pwn | unknown |
 | 2019 | Midnight Sun 2019 Quals | [Dr. Evil](events/2019/midnight-sun-quals/dr-evil/README.md) | forensics | unknown |
 | 2019 | Midnight Sun 2019 Quals | [polyshell](events/2019/midnight-sun-quals/polyshell/README.md) | misc | unknown |
+| 2019 | Säkerhets-SM 2019 | [Bish Bash Bosh](events/2019/sakerhets-sm-2019/bish-bash-bosh/README.md) | rev | unknown |
+| 2019 | Säkerhets-SM 2019 | [Code Cemetery](events/2019/sakerhets-sm-2019/cemetery/README.md) | rev | unknown |
+| 2019 | Säkerhets-SM 2019 | [Ded snek](events/2019/sakerhets-sm-2019/ded-snek/README.md) | rev | unknown |
 | 2020 | Midnight Sun 2020 Finals | [Ocean's Shell](events/2020/midnight-sun-finals/oceans-shell/README.md) | crypto | unknown |
 | 2020 | Midnight Sun 2020 Finals | [Pwn Maze](events/2020/midnight-sun-finals/pwn-maze/README.md) | pwn | unknown |
 | 2020 | Midnight Sun 2020 Quals | [MIDI Mania](events/2020/midnight-sun-quals/midimaker/README.md) | pwn | unknown |
