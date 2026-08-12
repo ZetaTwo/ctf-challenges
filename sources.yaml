@@ -112,12 +112,14 @@
   status: not-started
 - event: Säkerhets-SM 2021 Kval
   repo: git@github.com:Kodsport/sakerhetssm-2021.git
-  path: null
-  status: not-started
+  path: kval
+  status: done
+  note: Real per-challenge author metadata (authors field in challenge.yml). 7 challenges with author "zetatwo" imported (rev-isengard, forensics-mosad, pwn-gissa-talet, rev-kodlas, misc-spy-game, rev-barad-dur, rev-durins-dorrar).
 - event: Säkerhets-SM 2021 Final
   repo: git@github.com:Kodsport/sakerhetssm-2021.git
-  path: null
-  status: not-started
+  path: final
+  status: done
+  note: Real per-challenge author metadata (authors field in challenge.yml). 2 challenges with author "zetatwo" imported (pwn-birthday-card, crypto-whitebox).
 - event: Säkerhets-SM 2022 Kval
   repo: git@github.com:Kodsport/sakerhetssm-2022.git
   path: null

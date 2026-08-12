@@ -63,8 +63,8 @@ this table.
 | Säkerhets-SM 2016 | [git@github.com:Kodsport/sakerhetssm-2016.git](git@github.com:Kodsport/sakerhetssm-2016.git) | problems | done |
 | Säkerhets-SM 2019 | [git@github.com:Kodsport/sakerhetssm-2019.git](git@github.com:Kodsport/sakerhetssm-2019.git) |  | not-started |
 | Säkerhets-SM 2020 | [git@github.com:Kodsport/sakerhetssm-2020.git](git@github.com:Kodsport/sakerhetssm-2020.git) |  | not-started |
-| Säkerhets-SM 2021 Kval | [git@github.com:Kodsport/sakerhetssm-2021.git](git@github.com:Kodsport/sakerhetssm-2021.git) |  | not-started |
-| Säkerhets-SM 2021 Final | [git@github.com:Kodsport/sakerhetssm-2021.git](git@github.com:Kodsport/sakerhetssm-2021.git) |  | not-started |
+| Säkerhets-SM 2021 Kval | [git@github.com:Kodsport/sakerhetssm-2021.git](git@github.com:Kodsport/sakerhetssm-2021.git) | kval | done |
+| Säkerhets-SM 2021 Final | [git@github.com:Kodsport/sakerhetssm-2021.git](git@github.com:Kodsport/sakerhetssm-2021.git) | final | done |
 | Säkerhets-SM 2022 Kval | [git@github.com:Kodsport/sakerhetssm-2022.git](git@github.com:Kodsport/sakerhetssm-2022.git) |  | not-started |
 | Säkerhets-SM 2022 Final | [git@github.com:Kodsport/sakerhetssm-2022.git](git@github.com:Kodsport/sakerhetssm-2022.git) |  | not-started |
 | Säkerhets-SM 2023 Kval | [git@github.com:Kodsport/sakerhetssm-2023.git](git@github.com:Kodsport/sakerhetssm-2023.git) |  | not-started |
@@ -115,6 +115,15 @@ this table.
 | 2020 | Midnight Sun 2020 Quals | [pysonIVY](events/2020/midnight-sun-quals/python-obfuscation/README.md) | rev | unknown |
 | 2021 | Google CTF 2021 Quals | [Comlink](events/2021/google-ctf-2021-quals/hw-comlink/README.md) | hardware | unknown |
 | 2021 | Midnight Sun 2021 Finals | [secret-diary](events/2021/midnight-sun-finals/secret-diary/README.md) | web | unknown |
+| 2021 | Säkerhets-SM 2021 Final | [Birthday Card](events/2021/sakerhets-sm-2021-final/pwn-birthday-card/README.md) | pwn | unknown |
+| 2021 | Säkerhets-SM 2021 Final | [The Big Bad Tables](events/2021/sakerhets-sm-2021-final/crypto-whitebox/README.md) | crypto | unknown |
+| 2021 | Säkerhets-SM 2021 Kval | [Barad-dûr](events/2021/sakerhets-sm-2021-kval/rev-barad-dur/README.md) | rev | unknown |
+| 2021 | Säkerhets-SM 2021 Kval | [Durins Dörrar](events/2021/sakerhets-sm-2021-kval/rev-durins-dorrar/README.md) | rev | unknown |
+| 2021 | Säkerhets-SM 2021 Kval | [Gissa Talet](events/2021/sakerhets-sm-2021-kval/pwn-gissa-talet/README.md) | pwn | unknown |
+| 2021 | Säkerhets-SM 2021 Kval | [Isengård](events/2021/sakerhets-sm-2021-kval/rev-isengard/README.md) | rev | unknown |
+| 2021 | Säkerhets-SM 2021 Kval | [Kodlås](events/2021/sakerhets-sm-2021-kval/rev-kodlas/README.md) | rev | unknown |
+| 2021 | Säkerhets-SM 2021 Kval | [Mosad bild](events/2021/sakerhets-sm-2021-kval/forensics-mosad/README.md) | forensics | unknown |
+| 2021 | Säkerhets-SM 2021 Kval | [Spy Game](events/2021/sakerhets-sm-2021-kval/misc-spy-game/README.md) | misc | unknown |
 | 2022 | Google CTF 2022 Quals | [Segfault Labyrinth](events/2022/google-ctf-2022-quals/misc-segfault-labyrinth/README.md) | misc | unknown |
 | 2022 | Google CTF 2022 Quals | [Whitecube](events/2022/google-ctf-2022-quals/rev-whitecube/README.md) | rev | unknown |
 | 2023 | Google CTF 2023 Quals | [Mine The Gap](events/2023/google-ctf-2023-quals/misc-mine-the-gap/README.md) | misc | unknown |
