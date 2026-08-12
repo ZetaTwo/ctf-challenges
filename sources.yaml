@@ -99,8 +99,9 @@
   note: This year's format switched to a single shared "Bot Game" platform (no discrete per-competitor challenge directories). Credits list Calle Svensson (ZetaTwo) for "Infrastructure" and co-credits him for "Game Design" — platform-wide contributions, not an individually attributable challenge — so nothing imported, matching the established policy of excluding infra-only work from other people's/shared challenge dirs.
 - event: Säkerhets-SM 2016
   repo: git@github.com:Kodsport/sakerhetssm-2016.git
-  path: null
-  status: not-started
+  path: problems
+  status: done
+  note: No per-problem author metadata (problem.json has no author field) — identified via full (non-shallow) git blame per problem directory, cross-checked against multiple distinct committer identities (not a squashed/imported history). 7 problems solely committed by Calle Svensson imported (cookie, grep, sqli, ssh, substitution, useragent, zip); the rest belong to Ludvig Janiuk, Ludwik, Johan Sannemo, or Simon Lindholm.
 - event: Säkerhets-SM 2019
   repo: git@github.com:Kodsport/sakerhetssm-2019.git
   path: null

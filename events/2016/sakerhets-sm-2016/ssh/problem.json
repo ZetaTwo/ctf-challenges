@@ -1,0 +1,7 @@
+{
+  "name": "SSH för dummies",
+  "score": 1,
+  "flag": "kolla_mamma_ssh",
+  "category": "unix",
+  "depends": []
+}

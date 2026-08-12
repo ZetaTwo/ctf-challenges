@@ -1,0 +1,7 @@
+{
+  "name": "Unix för dummies",
+  "score": 20,
+  "flag": "super_hemligt_losenord_1991",
+  "category": "unix",
+  "depends": ["ssh"]
+}

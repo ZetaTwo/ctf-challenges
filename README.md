@@ -60,7 +60,7 @@ this table.
 | LiveCTF 2025 Quals | [https://github.com/Live-CTF/LiveCTF-DEFCON33](https://github.com/Live-CTF/LiveCTF-DEFCON33) |  | done |
 | LiveCTF 2025 Finals | [https://github.com/Live-CTF/LiveCTF-DEFCON33](https://github.com/Live-CTF/LiveCTF-DEFCON33) | finals/challenges | done |
 | LiveCTF 2026 Quals | [https://github.com/Live-CTF/LiveCTF-DEFCON34](https://github.com/Live-CTF/LiveCTF-DEFCON34) |  | done |
-| Säkerhets-SM 2016 | [git@github.com:Kodsport/sakerhetssm-2016.git](git@github.com:Kodsport/sakerhetssm-2016.git) |  | not-started |
+| Säkerhets-SM 2016 | [git@github.com:Kodsport/sakerhetssm-2016.git](git@github.com:Kodsport/sakerhetssm-2016.git) | problems | done |
 | Säkerhets-SM 2019 | [git@github.com:Kodsport/sakerhetssm-2019.git](git@github.com:Kodsport/sakerhetssm-2019.git) |  | not-started |
 | Säkerhets-SM 2020 | [git@github.com:Kodsport/sakerhetssm-2020.git](git@github.com:Kodsport/sakerhetssm-2020.git) |  | not-started |
 | Säkerhets-SM 2021 Kval | [git@github.com:Kodsport/sakerhetssm-2021.git](git@github.com:Kodsport/sakerhetssm-2021.git) |  | not-started |
@@ -88,6 +88,13 @@ this table.
 <!-- BEGIN CHALLENGE INDEX -->
 | Year | Event | Challenge | Category | Difficulty |
 |---|---|---|---|---|
+| 2016 | Säkerhets-SM 2016 | [Huvud, axlar, knä & tå](events/2016/sakerhets-sm-2016/zip/README.md) | forensics | easy |
+| 2016 | Säkerhets-SM 2016 | [Mupparna](events/2016/sakerhets-sm-2016/cookie/README.md) | web | easy |
+| 2016 | Säkerhets-SM 2016 | [Rock till Roll](events/2016/sakerhets-sm-2016/substitution/README.md) | crypto | easy |
+| 2016 | Säkerhets-SM 2016 | [SSH för dummies](events/2016/sakerhets-sm-2016/ssh/README.md) | misc | easy |
+| 2016 | Säkerhets-SM 2016 | [Spion mot Spion](events/2016/sakerhets-sm-2016/useragent/README.md) | web | easy |
+| 2016 | Säkerhets-SM 2016 | [Superhemliga klubben](events/2016/sakerhets-sm-2016/sqli/README.md) | web | easy |
+| 2016 | Säkerhets-SM 2016 | [Unix för dummies](events/2016/sakerhets-sm-2016/grep/README.md) | misc | easy |
 | 2018 | Midnight Sun 2018 Finals | [Blinder Pwn](events/2018/midnight-sun-finals/blinderpwn/README.md) | pwn | hard |
 | 2018 | Midnight Sun 2018 Finals | [Crawling Code Creature](events/2018/midnight-sun-finals/creature/README.md) | rev | hard |
 | 2018 | Midnight Sun 2018 Finals | [Encrypted ESPionage Equipment](events/2018/midnight-sun-finals/wifi-dga/README.md) | rev | hard |
