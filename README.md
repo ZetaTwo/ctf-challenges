@@ -57,8 +57,8 @@ this table.
 | LiveCTF 2023 Finals | [https://github.com/Live-CTF/LiveCTF-DEFCON31](https://github.com/Live-CTF/LiveCTF-DEFCON31) | finals/challenges/the-way | done |
 | LiveCTF 2024 Quals | [https://github.com/Live-CTF/LiveCTF-DEFCON32](https://github.com/Live-CTF/LiveCTF-DEFCON32) |  | done |
 | LiveCTF 2024 Finals | [https://github.com/Live-CTF/LiveCTF-DEFCON32](https://github.com/Live-CTF/LiveCTF-DEFCON32) | finals/challenges | done |
-| LiveCTF 2025 Quals | [https://github.com/Live-CTF/LiveCTF-DEFCON33](https://github.com/Live-CTF/LiveCTF-DEFCON33) |  | not-started |
-| LiveCTF 2025 Finals | [https://github.com/Live-CTF/LiveCTF-DEFCON33](https://github.com/Live-CTF/LiveCTF-DEFCON33) |  | not-started |
+| LiveCTF 2025 Quals | [https://github.com/Live-CTF/LiveCTF-DEFCON33](https://github.com/Live-CTF/LiveCTF-DEFCON33) |  | done |
+| LiveCTF 2025 Finals | [https://github.com/Live-CTF/LiveCTF-DEFCON33](https://github.com/Live-CTF/LiveCTF-DEFCON33) | finals/challenges | done |
 | LiveCTF 2026 Quals | [https://github.com/Live-CTF/LiveCTF-DEFCON34](https://github.com/Live-CTF/LiveCTF-DEFCON34) |  | not-started |
 | Säkerhets-SM 2016 | [git@github.com:Kodsport/sakerhetssm-2016.git](git@github.com:Kodsport/sakerhetssm-2016.git) |  | not-started |
 | Säkerhets-SM 2019 | [git@github.com:Kodsport/sakerhetssm-2019.git](git@github.com:Kodsport/sakerhetssm-2019.git) |  | not-started |
@@ -113,4 +113,7 @@ this table.
 | 2024 | LiveCTF 2024 Finals | [Pwnamp](events/2024/livectf-2024-finals/pwnamp/README.md) | pwn | unknown |
 | 2024 | LiveCTF 2024 Finals | [Rather Susceptible Service](events/2024/livectf-2024-finals/rather-susceptible-service/README.md) | web | unknown |
 | 2024 | LiveCTF 2024 Finals | [Something Rotten](events/2024/livectf-2024-finals/something-rotten/README.md) | misc | unknown |
+| 2025 | LiveCTF 2025 Finals | [Obf the Shelf](events/2025/livectf-2025-finals/obf-the-shelf/README.md) | rev | unknown |
+| 2025 | LiveCTF 2025 Finals | [Share Me](events/2025/livectf-2025-finals/share-me/README.md) | rev | unknown |
+| 2025 | LiveCTF 2025 Finals | [Try Harder](events/2025/livectf-2025-finals/try-harder/README.md) | rev | unknown |
 <!-- END CHALLENGE INDEX -->

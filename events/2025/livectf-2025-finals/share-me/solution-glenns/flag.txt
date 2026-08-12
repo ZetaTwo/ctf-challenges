@@ -1,0 +1,1 @@
+the flag was LiveCTF{a_pr1m3_t00_far}

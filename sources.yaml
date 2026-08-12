@@ -81,11 +81,13 @@
 - event: LiveCTF 2025 Quals
   repo: https://github.com/Live-CTF/LiveCTF-DEFCON33
   path: null
-  status: not-started
+  status: done
+  note: No author field in any qualifiers/challenges/*/metadata.toml — no challenges by Calle Svensson identified, none imported.
 - event: LiveCTF 2025 Finals
   repo: https://github.com/Live-CTF/LiveCTF-DEFCON33
-  path: null
-  status: not-started
+  path: finals/challenges
+  status: done
+  note: 3 challenges with author = "ZetaTwo" imported (try-harder, share-me, obf-the-shelf). hodl and minimizing-risk have author = "TODO" (unattributed) — excluded per default policy.
 - event: LiveCTF 2026 Quals
   repo: https://github.com/Live-CTF/LiveCTF-DEFCON34
   path: null
