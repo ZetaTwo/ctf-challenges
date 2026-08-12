@@ -1,0 +1,154 @@
+# Google CTF challenges 2021-2024, from https://github.com/google/google-ctf
+#
+# No author metadata exists anywhere in this repo (no author field in
+# metadata.yaml, no credits list for quals, shallow/squashed history so git
+# blame is useless) — mark the ones you wrote below (e.g. put an "x" at the
+# start of the line) and send this back.
+#
+# Note: "hackceler8" (the finals speed-hacking game platform, one per year)
+# isn't included below — it's shared platform/game code, not discrete
+# per-competitor challenges, same situation as LiveCTF's 2026 bot-game.
+
+## 2021 quals
+2021/quals/crypto-H1
+2021/quals/crypto-pythia
+2021/quals/crypto-story
+2021/quals/crypto-tiramisu
+2021/quals/crypto-tonality
+x 2021/quals/hw-comlink
+2021/quals/hw-parking
+2021/quals/hw-pcivault
+2021/quals/hw-pcivault2
+2021/quals/misc-filestore
+2021/quals/misc-raid
+2021/quals/misc-shellcode
+2021/quals/misc-steps
+2021/quals/misc-zippi
+2021/quals/pwn-atheris
+2021/quals/pwn-compression
+2021/quals/pwn-ebpf
+2021/quals/pwn-fullchain
+2021/quals/pwn-memsafety
+2021/quals/pwn-tridroid
+2021/quals/rev-adspam
+2021/quals/rev-cpp
+2021/quals/rev-hexagon
+2021/quals/rev-polymorph
+2021/quals/rev-weather
+2021/quals/web-empty-ls
+2021/quals/web-empty-ls-admin
+2021/quals/web-empty-ls-xss-bot
+2021/quals/web-letschatmessages
+2021/quals/web-letschatserver
+2021/quals/web-security-driven
+
+## 2022 quals
+2022/quals/crypto-custom-protocol
+2022/quals/crypto-cycling
+2022/quals/crypto-electric-mayhem-cls
+2022/quals/crypto-electric-mayhem-pqc
+2022/quals/crypto-enigma
+2022/quals/crypto-maybe-someday
+2022/quals/hardware-engraver
+2022/quals/hardware-iliketrains
+2022/quals/hardware-weather
+2022/quals/misc-appnote
+2022/quals/misc-legit
+2022/quals/misc-ml-steal
+2022/quals/misc-ocr
+x 2022/quals/misc-segfault-labyrinth
+2022/quals/pwn-d8
+2022/quals/pwn-fixedaslr
+2022/quals/pwn-madcore
+2022/quals/rev-eldar
+2022/quals/rev-js-safe-4
+2022/quals/rev-mixed
+2022/quals/rev-rewinden
+x 2022/quals/rev-whitecube
+2022/quals/sandbox-ipcz
+2022/quals/sandbox-s2
+2022/quals/sandbox-sendbox
+2022/quals/sandbox-treebox
+2022/quals/web-gpushop
+2022/quals/web-horkos
+2022/quals/web-log4j
+2022/quals/web-postviewer
+2022/quals/web-postviewer-bot
+
+## 2022 beginners
+2022/beginners/episode5
+
+## 2023 quals
+2023/quals/crypto-cursved
+2023/quals/crypto-lcg
+2023/quals/crypto-mhk2
+2023/quals/crypto-mytls
+2023/quals/crypto-primes
+2023/quals/crypto-ziphard
+x 2023/quals/misc-mine-the-gap
+2023/quals/misc-npc
+2023/quals/misc-papapapa
+2023/quals/misc-symatrix
+2023/quals/misc-totallynotbruteforce
+2023/quals/pwn-gradebook
+2023/quals/pwn-kconcat
+2023/quals/pwn-storygen
+2023/quals/pwn-ubf
+2023/quals/pwn-watthewasm
+2023/quals/pwn-write-flag-where
+2023/quals/pwn-write-flag-where2
+2023/quals/pwn-write-flag-where3
+2023/quals/rev-auxin
+2023/quals/rev-flangton
+2023/quals/rev-jxl
+2023/quals/rev-oldschool
+2023/quals/rev-png2
+2023/quals/rev-turtle
+2023/quals/rev-zermatt
+2023/quals/sandbox-fastbox
+2023/quals/sandbox-gvisor
+2023/quals/sandbox-lightbox
+2023/quals/sandbox-v8box
+2023/quals/web-biohazard
+2023/quals/web-noteninja
+2023/quals/web-postviewer2
+2023/quals/web-under-construction
+2023/quals/web-under-construction-php
+2023/quals/web-vegsoda
+
+## 2024 quals
+2024/quals/crypto-blinders
+2024/quals/crypto-desfunctional
+2024/quals/crypto-idea
+2024/quals/crypto-mceliece
+2024/quals/crypto-otp
+2024/quals/crypto-zkpok
+2024/quals/misc-auxin2
+2024/quals/misc-h8-teaser
+2024/quals/misc-h8-teaser-2
+2024/quals/misc-hwsim
+2024/quals/misc-onlyecho
+2024/quals/misc-py-storage
+2024/quals/misc-pycalc
+2024/quals/pwn-encrypted-runner
+2024/quals/pwn-fasterbox
+2024/quals/pwn-heat
+2024/quals/pwn-knife
+2024/quals/pwn-unicornel
+2024/quals/rev-arcade
+2024/quals/rev-bomberman
+2024/quals/rev-ieee
+2024/quals/rev-ilovecrackmes
+x 2024/quals/rev-notobfuscated
+2024/quals/rev-rustyschool
+2024/quals/rev-x86perm
+2024/quals/web-game-arcade
+2024/quals/web-game-arcade-bot
+2024/quals/web-grandprixheaven
+2024/quals/web-grandprixheaven-bot
+2024/quals/web-in-the-shadows
+2024/quals/web-in-the-shadows-bot
+2024/quals/web-postviewer3
+2024/quals/web-postviewer3-bot
+2024/quals/web-sappy
+2024/quals/web-sappy-bot
