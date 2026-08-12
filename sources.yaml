@@ -122,12 +122,14 @@
   note: Real per-challenge author metadata (authors field in challenge.yml). 2 challenges with author "zetatwo" imported (pwn-birthday-card, crypto-whitebox).
 - event: Säkerhets-SM 2022 Kval
   repo: git@github.com:Kodsport/sakerhetssm-2022.git
-  path: null
-  status: not-started
+  path: kval
+  status: done
+  note: Real per-challenge author metadata (authors field in challenge.yml). 3 challenges imported (megahash, patience, svinstian — svinstian co-authored with Aron Bergman).
 - event: Säkerhets-SM 2022 Final
   repo: git@github.com:Kodsport/sakerhetssm-2022.git
-  path: null
-  status: not-started
+  path: final
+  status: done
+  note: Real per-challenge author metadata (authors field in challenge.yml). 4 challenges with author "ZetaTwo" imported (recursive, colours, xml-validator, megahash2).
 - event: Säkerhets-SM 2023 Kval
   repo: git@github.com:Kodsport/sakerhetssm-2023.git
   path: null
