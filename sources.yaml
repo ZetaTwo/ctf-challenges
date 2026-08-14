@@ -64,17 +64,17 @@
   note: Author metadata was added upstream since the first pass (previously absent repo-wide). 4 challenges with author = "zetatwo" imported (loopy-brain, seek-and-destroy, no-roplem, nvulns — nvulns' own metadata.toml is unfilled template text but author field is real).
 - event: LiveCTF 2023 Quals
   repo: https://github.com/Live-CTF/LiveCTF-DEFCON31
-  path: qualifiers/challenges/cheese-and-crackers
+  path: qualifiers/challenges
   status: done
   note: Author metadata was added upstream since the first pass (previously absent repo-wide, field absent unlike finals). 1 challenge with author = "zetatwo" imported (cheese-and-crackers).
 - event: LiveCTF 2023 Finals
   repo: https://github.com/Live-CTF/LiveCTF-DEFCON31
-  path: finals/challenges/the-way
+  path: finals/challenges
   status: done
   note: Only "the-way" has author = "zetatwo" per metadata.toml. "noppenheimer" credits ZetaTwo for naming only (author = negasora) — excluded.
 - event: LiveCTF 2024 Quals
   repo: https://github.com/Live-CTF/LiveCTF-DEFCON32
-  path: qualifiers/challenges/durnk
+  path: qualifiers/challenges
   status: done
   note: Author metadata was added upstream since the first pass (previously absent except qrackme = jordan). 1 co-authored challenge imported (durnk, author = ["zetatwo", "glenns"]).
 - event: LiveCTF 2024 Finals
@@ -84,7 +84,7 @@
   note: 5 challenges with author = "zetatwo" imported (lost-on-the-ocean, pwnamp, something-rotten, hercules, rather-susceptible-service).
 - event: LiveCTF 2025 Quals
   repo: https://github.com/Live-CTF/LiveCTF-DEFCON33
-  path: qualifiers/challenges/ropably
+  path: qualifiers/challenges
   status: done
   note: Author metadata was added upstream since the first pass (previously absent repo-wide). 1 challenge with author = "zetatwo" imported (ropably).
 - event: LiveCTF 2025 Finals
