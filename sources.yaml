@@ -59,9 +59,9 @@
   note: Same as 2021 — see google-ctf-challenges.txt. 1 challenge imported (NotObfuscated).
 - event: LiveCTF 2022 Finals
   repo: https://github.com/Live-CTF/LiveCTF-DEFCON30
-  path: null
+  path: challenges
   status: done
-  note: No per-challenge author metadata in this repo (single squashed-commit history, no author field in metadata.toml) and no Calle Svensson/zetatwo references found — no challenges by him identified, none imported.
+  note: Author metadata was added upstream since the first pass (previously absent repo-wide). 4 challenges with author = "zetatwo" imported (loopy-brain, seek-and-destroy, no-roplem, nvulns — nvulns' own metadata.toml is unfilled template text but author field is real).
 - event: LiveCTF 2023 Quals
   repo: https://github.com/Live-CTF/LiveCTF-DEFCON31
   path: null

@@ -52,7 +52,7 @@ this table.
 | Google CTF 2022 | [https://github.com/google/google-ctf](https://github.com/google/google-ctf) | 2022/quals | done |
 | Google CTF 2023 | [https://github.com/google/google-ctf](https://github.com/google/google-ctf) | 2023/quals/misc-mine-the-gap | done |
 | Google CTF 2024 | [https://github.com/google/google-ctf](https://github.com/google/google-ctf) | 2024/quals/rev-notobfuscated | done |
-| LiveCTF 2022 Finals | [https://github.com/Live-CTF/LiveCTF-DEFCON30](https://github.com/Live-CTF/LiveCTF-DEFCON30) |  | done |
+| LiveCTF 2022 Finals | [https://github.com/Live-CTF/LiveCTF-DEFCON30](https://github.com/Live-CTF/LiveCTF-DEFCON30) | challenges | done |
 | LiveCTF 2023 Quals | [https://github.com/Live-CTF/LiveCTF-DEFCON31](https://github.com/Live-CTF/LiveCTF-DEFCON31) |  | done |
 | LiveCTF 2023 Finals | [https://github.com/Live-CTF/LiveCTF-DEFCON31](https://github.com/Live-CTF/LiveCTF-DEFCON31) | finals/challenges/the-way | done |
 | LiveCTF 2024 Quals | [https://github.com/Live-CTF/LiveCTF-DEFCON32](https://github.com/Live-CTF/LiveCTF-DEFCON32) |  | done |
@@ -133,6 +133,10 @@ this table.
 | 2021 | Säkerhets-SM 2021 Kval | [Spy Game](events/2021/sakerhets-sm-2021-kval/misc-spy-game/README.md) | misc | unknown |
 | 2022 | Google CTF 2022 Quals | [Segfault Labyrinth](events/2022/google-ctf-2022-quals/misc-segfault-labyrinth/README.md) | misc | unknown |
 | 2022 | Google CTF 2022 Quals | [Whitecube](events/2022/google-ctf-2022-quals/rev-whitecube/README.md) | rev | unknown |
+| 2022 | LiveCTF 2022 Finals | [Loopy Brain](events/2022/livectf-2022-finals/loopy-brain/README.md) | pwn | unknown |
+| 2022 | LiveCTF 2022 Finals | [No ROPlem](events/2022/livectf-2022-finals/no-roplem/README.md) | pwn | unknown |
+| 2022 | LiveCTF 2022 Finals | [Seek and Destroy](events/2022/livectf-2022-finals/seek-and-destroy/README.md) | pwn | unknown |
+| 2022 | LiveCTF 2022 Finals | [nvulns](events/2022/livectf-2022-finals/nvulns/README.md) | pwn | unknown |
 | 2022 | Säkerhets-SM 2022 Final | [Colours](events/2022/sakerhets-sm-2022-final/colours/README.md) | forensics | unknown |
 | 2022 | Säkerhets-SM 2022 Final | [Megahash2](events/2022/sakerhets-sm-2022-final/megahash2/README.md) | rev | unknown |
 | 2022 | Säkerhets-SM 2022 Final | [Rekursiv](events/2022/sakerhets-sm-2022-final/recursive/README.md) | rev | unknown |
@@ -142,6 +146,7 @@ this table.
 | 2022 | Säkerhets-SM 2022 Kval | [Svinstian - Affischproblemet](events/2022/sakerhets-sm-2022-kval/svinstian/README.md) | crypto | easy |
 | 2023 | Google CTF 2023 Quals | [Mine The Gap](events/2023/google-ctf-2023-quals/misc-mine-the-gap/README.md) | misc | unknown |
 | 2023 | LiveCTF 2023 Finals | [The Way](events/2023/livectf-2023-finals/the-way/README.md) | rev | unknown |
+| 2023 | LiveCTF 2023 Quals | [Cheese and Crackers](events/2023/livectf-2023-quals/cheese-and-crackers/README.md) | rev | unknown |
 | 2023 | Säkerhets-SM 2023 Final | [Condolences](events/2023/sakerhets-sm-2023-final/congratulations/README.md) | rev | unknown |
 | 2023 | Säkerhets-SM 2023 Final | [Fixar-Frasse](events/2023/sakerhets-sm-2023-final/fixarfrasse/README.md) | web | unknown |
 | 2023 | Säkerhets-SM 2023 Final | [Krösus Sork](events/2023/sakerhets-sm-2023-final/krosus-sork/README.md) | web | unknown |
@@ -152,15 +157,18 @@ this table.
 | 2024 | LiveCTF 2024 Finals | [Pwnamp](events/2024/livectf-2024-finals/pwnamp/README.md) | pwn | unknown |
 | 2024 | LiveCTF 2024 Finals | [Rather Susceptible Service](events/2024/livectf-2024-finals/rather-susceptible-service/README.md) | web | unknown |
 | 2024 | LiveCTF 2024 Finals | [Something Rotten](events/2024/livectf-2024-finals/something-rotten/README.md) | misc | unknown |
+| 2024 | LiveCTF 2024 Quals | [Durnk](events/2024/livectf-2024-quals/durnk/README.md) | pwn | unknown |
 | 2024 | Säkerhets-SM 2024 Final | [Eclipse](events/2024/sakerhets-sm-2024-final/eclipse/README.md) | rev | unknown |
 | 2024 | Säkerhets-SM 2024 Final | [Phoning Home](events/2024/sakerhets-sm-2024-final/phoning-home/README.md) | forensics | unknown |
 | 2024 | Säkerhets-SM 2024 Final | [XYZ: Part 1](events/2024/sakerhets-sm-2024-final/xyz1/README.md) | forensics | unknown |
 | 2024 | Säkerhets-SM 2024 Final | [XYZ: Part 2](events/2024/sakerhets-sm-2024-final/xyz2/README.md) | rev | unknown |
 | 2024 | Säkerhets-SM 2024 Kval | [Flag Generator](events/2024/sakerhets-sm-2024-kval/flag-generator/README.md) | rev | unknown |
 | 2024 | Säkerhets-SM 2024 Kval | [Snakepit](events/2024/sakerhets-sm-2024-kval/snakepit/README.md) | rev | unknown |
+| 2025 | LiveCTF 2025 Finals | [Hodl](events/2025/livectf-2025-finals/hodl/README.md) | rev | unknown |
 | 2025 | LiveCTF 2025 Finals | [Obf the Shelf](events/2025/livectf-2025-finals/obf-the-shelf/README.md) | rev | unknown |
 | 2025 | LiveCTF 2025 Finals | [Share Me](events/2025/livectf-2025-finals/share-me/README.md) | rev | unknown |
 | 2025 | LiveCTF 2025 Finals | [Try Harder](events/2025/livectf-2025-finals/try-harder/README.md) | rev | unknown |
+| 2025 | LiveCTF 2025 Quals | [ropably](events/2025/livectf-2025-quals/ropably/README.md) | rev | unknown |
 | 2025 | SCSC 2025 Final | [JeanS](events/2025/scsc-2025-final/jeans/README.md) | rev | unknown |
 | 2025 | SCSC 2025 Final | [Optimys](events/2025/scsc-2025-final/optimys/README.md) | rev | unknown |
 | 2025 | Säkerhets-SM 2025 Final | [Crackme 2](events/2025/sakerhets-sm-2025-final/crackme2/README.md) | rev | easy |
