@@ -84,14 +84,14 @@
   note: 5 challenges with author = "zetatwo" imported (lost-on-the-ocean, pwnamp, something-rotten, hercules, rather-susceptible-service).
 - event: LiveCTF 2025 Quals
   repo: https://github.com/Live-CTF/LiveCTF-DEFCON33
-  path: null
+  path: qualifiers/challenges/ropably
   status: done
-  note: No author field in any qualifiers/challenges/*/metadata.toml — no challenges by Calle Svensson identified, none imported.
+  note: Author metadata was added upstream since the first pass (previously absent repo-wide). 1 challenge with author = "zetatwo" imported (ropably).
 - event: LiveCTF 2025 Finals
   repo: https://github.com/Live-CTF/LiveCTF-DEFCON33
   path: finals/challenges
   status: done
-  note: 3 challenges with author = "ZetaTwo" imported (try-harder, share-me, obf-the-shelf). hodl and minimizing-risk have author = "TODO" (unattributed) — excluded per default policy.
+  note: 4 challenges with author = "zetatwo"/"ZetaTwo" imported (try-harder, share-me, obf-the-shelf, hodl — hodl was previously "TODO"/unattributed, resolved upstream since the first pass). minimizing-risk was also previously "TODO"; now resolved to author = "rusty" — correctly excluded (not Calle's).
 - event: LiveCTF 2026 Quals
   repo: https://github.com/Live-CTF/LiveCTF-DEFCON34
   path: null
