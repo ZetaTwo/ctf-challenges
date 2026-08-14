@@ -64,9 +64,9 @@
   note: Author metadata was added upstream since the first pass (previously absent repo-wide). 4 challenges with author = "zetatwo" imported (loopy-brain, seek-and-destroy, no-roplem, nvulns — nvulns' own metadata.toml is unfilled template text but author field is real).
 - event: LiveCTF 2023 Quals
   repo: https://github.com/Live-CTF/LiveCTF-DEFCON31
-  path: null
+  path: qualifiers/challenges/cheese-and-crackers
   status: done
-  note: No author metadata in any qualifiers/challenges/*/metadata.toml (field absent, unlike finals) — no challenges by Calle Svensson identified, none imported.
+  note: Author metadata was added upstream since the first pass (previously absent repo-wide, field absent unlike finals). 1 challenge with author = "zetatwo" imported (cheese-and-crackers).
 - event: LiveCTF 2023 Finals
   repo: https://github.com/Live-CTF/LiveCTF-DEFCON31
   path: finals/challenges/the-way
