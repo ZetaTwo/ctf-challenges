@@ -1,0 +1,34 @@
+status = "verify"
+archetype = "service"
+flag = "LiveCTF{ci_test_flag}"
+
+[flag_options]
+# server.py prints os.environ["FLAG"] after 20 solved rounds
+inject = "env:FLAG"
+
+[build]
+context = "challenge"
+
+[service]
+port = 31337
+protocol = "tcp"
+privileged = true
+
+[handout]
+container_files = ["/handout.tar.gz"]
+
+[[solvers]]
+name = "default"
+status = "verify"
+dir = "solution"
+image = "solution/Dockerfile"
+entrypoint = ["python3", "solve.py"]
+timeout = 1200
+
+[[solvers]]
+name = "glenns"
+status = "manual"
+reason = "solver Dockerfile COPYs handout.tar.gz, which is not in the repo"
+dir = "solution-glenns"
+image = "solution-glenns/Dockerfile"
+entrypoint = ["python3", "solve.py", "{host}:{port}"]

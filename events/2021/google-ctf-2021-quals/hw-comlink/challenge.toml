@@ -1,0 +1,23 @@
+status = "verify"
+archetype = "service"
+flag = "CTF{HAVE_YOU_EVER_SEEN_A_Z80_CPU_WITH_AN_AES_PERIPHERAL}"
+
+[build]
+context = "challenge"
+
+[service]
+port = 1337
+protocol = "tcp"
+privileged = true
+# kCTF mounts the PoW config at deploy time; difficulty 0 = disabled, which
+# still prints the "== proof-of-work: disabled ==" line the healthcheck expects.
+files = { "/kctf/pow/pow.conf" = "0\n" }
+
+[[solvers]]
+name = "healthcheck"
+status = "verify"
+reason = "kCTF healthcheck: asserts a known transmission, does not recover the flag"
+dir = "healthcheck"
+image = "healthcheck/Dockerfile"
+entrypoint = ["python3", "healthcheck.py", "{host}", "{port}"]
+success = "exit"

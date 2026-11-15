@@ -1,0 +1,16 @@
+status = "verify"
+archetype = "service"
+flag = "midnight{number_used_once_or_twice_or_more}"
+
+[build]
+context = "docker"
+
+[service]
+port = 1337
+protocol = "tcp"
+
+[[solvers]]
+name = "exploit"
+status = "verify"
+dir = "exploit"
+entrypoint = ["python3", "exploit.py", "{host}", "{port}"]

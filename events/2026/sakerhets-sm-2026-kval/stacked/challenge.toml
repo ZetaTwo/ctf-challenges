@@ -1,0 +1,13 @@
+status = "verify"
+archetype = "offline"
+flag = "SSM{stack_em_h1gh}"
+
+[handout]
+files = ["challenge"]
+
+[[solvers]]
+name = "validate"
+status = "verify"
+dir = "."
+entrypoint = ["sh", "validate.sh"]
+expect = "Correct!"

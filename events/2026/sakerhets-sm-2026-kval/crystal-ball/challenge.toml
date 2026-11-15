@@ -1,0 +1,13 @@
+status = "verify"
+archetype = "offline"
+flag = "SSM{I_see_3ndless_gl0ry}"
+
+[handout]
+files = ["crystal-ball"]
+
+[[solvers]]
+name = "validate"
+status = "verify"
+dir = "."
+entrypoint = ["sh", "validate.sh"]
+expect = "Yes! That's it!"

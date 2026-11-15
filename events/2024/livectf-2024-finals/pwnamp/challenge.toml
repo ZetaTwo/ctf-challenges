@@ -1,0 +1,21 @@
+status = "verify"
+archetype = "service"
+flag = "LiveCTF{ci_test_flag}"
+
+[flag_options]
+livectf = true
+
+[build]
+context = "challenge"
+
+[service]
+port = 31337
+protocol = "tcp"
+privileged = true
+
+[[solvers]]
+name = "default"
+status = "verify"
+dir = "solution"
+entrypoint = ["python3", "solve.py", "{host}", "{port}"]
+stdin = "./submitter\nexit\n"

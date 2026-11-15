@@ -1,0 +1,13 @@
+status = "verify"
+archetype = "offline"
+flag = "SCSC{Lua_is_v3ry_e4sy_t0_Emb3d}"
+
+[handout]
+files = ["challenge"]
+
+[[solvers]]
+name = "validate"
+status = "verify"
+dir = "."
+entrypoint = ["sh", "validate.sh"]
+expect = "correct..."

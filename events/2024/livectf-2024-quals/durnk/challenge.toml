@@ -1,0 +1,24 @@
+status = "build"
+reason = "solver ROP chain hardcodes Wine msvcrt addresses; current livectf/livectf:quals-socat ships a newer Wine"
+archetype = "service"
+flag = "LiveCTF{ci_test_flag}"
+
+[flag_options]
+livectf = true
+
+[build]
+context = "challenge"
+
+[service]
+port = 31337
+protocol = "tcp"
+
+[handout]
+container_files = ["/handout.tar.gz"]
+
+[[solvers]]
+name = "default"
+status = "manual"
+reason = "hardcoded Wine msvcrt gadget addresses no longer match; runs end-to-end otherwise (shared solver image)"
+dir = "solution"
+entrypoint = ["python3", "solve.py", "--network", "{host}:{port}"]

@@ -1,0 +1,25 @@
+status = "verify"
+archetype = "service"
+flag = "midnight{smh_bitten_by_salamanders_in_my_siv}"
+
+
+# protector is the target; victim runs alongside as a sidecar
+[build]
+context = "."
+dockerfile = "docker/protector/Dockerfile"
+
+[service]
+port = 1337
+protocol = "tcp"
+
+[[services]]
+name = "victim"
+port = 1337
+context = "."
+dockerfile = "docker/victim/Dockerfile"
+
+[[solvers]]
+name = "default"
+status = "verify"
+dir = "solution"
+entrypoint = ["python3", "solve.py", "{host}", "{port}", "victim", "1337"]

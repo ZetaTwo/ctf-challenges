@@ -1,0 +1,27 @@
+status = "verify"
+archetype = "service"
+flag = "SSM{what_1s_a_funct1on_dom4in}"
+
+[build]
+context = "container"
+
+[service]
+port = 1337
+protocol = "tcp"
+privileged = true
+
+[handout]
+files = ["container/chall", "challenge.c"]
+
+[[solvers]]
+name = "ntomsic"
+status = "verify"
+dir = "."
+entrypoint = ["python3", "solve-ntomsic.py", "{host}", "{port}"]
+
+[[solvers]]
+name = "zetatwo"
+status = "manual"
+reason = "runs the binary locally with process()"
+dir = "."
+entrypoint = ["python3", "solve-zetatwo.py"]

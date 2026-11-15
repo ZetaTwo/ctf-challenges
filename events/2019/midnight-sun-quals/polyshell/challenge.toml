@@ -1,0 +1,17 @@
+status = "verify"
+archetype = "service"
+flag = "midnight{Its_shellz_all_the_w4y_d0wn}"
+
+[build]
+context = "."
+
+[service]
+port = 30000
+protocol = "tcp"
+
+[[solvers]]
+name = "exploit"
+status = "verify"
+dir = "exploit"
+# exploit-ci.py: Python 3 port of the original (Python 2) exploit.py
+entrypoint = ["python3", "exploit-ci.py", "{host}:{port}"]

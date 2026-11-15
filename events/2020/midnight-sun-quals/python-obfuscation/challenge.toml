@@ -1,0 +1,16 @@
+status = "manual"
+reason = "solve.py only recovers stage 2 (key plc_42); the override-code step is not automated"
+archetype = "offline"
+flag = "midnight{you_m1gh7_want_t0_ch3ck_dat_d3compilati0n}"
+
+[[solvers]]
+name = "solve"
+status = "manual"
+reason = "runs the decrypted stage 2, which then prompts for the override code"
+dir = "."
+# The payload is a marshalled Python 3.7 code object (5-field code header,
+# LOAD_METHOD opcodes).
+base_image = "python:3.7-slim"
+# Garbage candidates can make marshal.loads allocate huge objects; cap the
+# address space so that raises MemoryError (caught) instead of OOM-killing.
+entrypoint = ["sh", "-c", "ulimit -v 4000000 && python3 solve.py"]

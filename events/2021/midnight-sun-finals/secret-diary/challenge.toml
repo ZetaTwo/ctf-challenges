@@ -1,0 +1,16 @@
+status = "verify"
+archetype = "service"
+flag = "midnight{scopes_where_we_are_going_we_dont_need_scopes}"
+
+[build]
+context = "."
+
+[service]
+port = 5000
+protocol = "http"
+
+[[solvers]]
+name = "dev"
+status = "verify"
+dir = "dev"
+entrypoint = ["python3", "solution.py", "{url}"]

@@ -1,0 +1,30 @@
+status = "verify"
+archetype = "service"
+flag = "CTF{c0ngratulat1ons_oN_m4k1nG_1t_thr0uGh_th3_l4Byr1nth}"
+
+[build]
+context = "challenge"
+
+[service]
+port = 1337
+protocol = "tcp"
+privileged = true
+# kCTF mounts the PoW config at deploy time; difficulty 0 = disabled, which
+# still prints the "== proof-of-work: disabled ==" line the healthcheck expects.
+files = { "/kctf/pow/pow.conf" = "0\n" }
+
+[[solvers]]
+name = "healthcheck"
+status = "verify"
+dir = "healthcheck"
+image = "healthcheck/Dockerfile"
+entrypoint = ["python3", "healthcheck.py", "{host}", "{port}"]
+# exits 0 only if the recovered flag matches ^CTF{.+}$ (it never prints it)
+success = "exit"
+
+[[solvers]]
+name = "default"
+status = "manual"
+reason = "runs ../attachments/challenge locally with process()"
+dir = "solution"
+entrypoint = ["python3", "solve.py"]

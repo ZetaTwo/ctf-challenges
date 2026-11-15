@@ -1,0 +1,26 @@
+status = "verify"
+archetype = "service"
+flag = "SSM{s0_fleX1bl3_1t_b3nds_ar0und_4nd_br3aks}"
+
+[build]
+context = "."
+
+[service]
+port = 1337
+protocol = "tcp"
+privileged = true
+
+[handout]
+files = ["src/server.py"]
+
+[[solvers]]
+name = "zetatwo"
+status = "verify"
+dir = "."
+entrypoint = ["python3", "solve.py", "{host}", "{port}"]
+
+[[solvers]]
+name = "elmer"
+status = "verify"
+dir = "."
+entrypoint = ["python3", "elmer_solve.py", "{host}", "{port}"]

@@ -1,0 +1,24 @@
+status = "verify"
+archetype = "service"
+flag = "LiveCTF{ci_test_flag}"
+
+[flag_options]
+livectf = true
+
+[build]
+context = "challenge"
+
+[service]
+port = 31337
+protocol = "tcp"
+privileged = true
+
+[handout]
+container_files = ["/handout.tar.gz"]
+
+[[solvers]]
+name = "glenns"
+status = "verify"
+dir = "solution-glenns"
+entrypoint = ["python3", "solve.py", "--network", "{host}:{port}"]
+stdin = "./submitter\nexit\n"
