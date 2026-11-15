@@ -1,0 +1,13 @@
+[modules.python-sdk]
+source = "dagger.io/sdk/python"
+
+[sdks.python]
+module = "python-sdk"
+
+[modules.ci]
+main = true
+source = "ci"
+
+[sdks.python.scopes.ci]
+is-module = true
+name = "ci"

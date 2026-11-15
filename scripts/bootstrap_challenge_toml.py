@@ -96,7 +96,7 @@ class Draft:
         self.slug = chall_dir.name
         self.notes: list[str] = []
         self.flag: str | None = None
-        self.flag_submitter: str | None = None
+        self.flag_livectf = False
         self.port: int | None = None
         self.prod_port: int | None = None
         self.protocol: str | None = None
@@ -174,8 +174,7 @@ class Draft:
             print(f"warning: {path}: {e}", file=sys.stderr)
             cfg = {}
         self.flag = LIVECTF_TEST_FLAG
-        self.flag_submitter = "/home/livectf/submitter"
-        self.notes.append("LiveCTF: flag comes from ./submitter; verify the submitter path in the image")
+        self.flag_livectf = True
         if self.port is None:
             self.port = 31337
         dockerfile = self.dir / "challenge" / "Dockerfile"
@@ -279,8 +278,8 @@ class Draft:
         else:
             out.append('# flag = ""  # TODO: no flag found in metadata')
 
-        if self.flag_submitter:
-            out += ["", "[flag_options]", f"submitter = {toml_str(self.flag_submitter)}"]
+        if self.flag_livectf:
+            out += ["", "[flag_options]", "livectf = true"]
 
         if self.build:
             out += ["", "[build]", f"context = {toml_str(self.build['context'])}"]

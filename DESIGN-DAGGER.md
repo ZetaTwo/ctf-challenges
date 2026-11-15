@@ -574,3 +574,11 @@ Verified against Dagger CLI **v1.0.0-beta.27** with Python SDK module `dagger.io
 **Smoke test results**
 * `events/2020/midnight-sun-quals/verifier`: built from `docker/`, served on 1337, unmodified `exploit/exploit.py localhost` reached it via an in-solver `socat` forward `localhost:31337 → target:1337`, flag asserted. First run ~2.5 min, cached rerun <1 s.
 * `events/2026/sakerhets-sm-2026-final/cryptoflex`: privileged nsjail service started and served its menu through `nsjail`.
+
+**Learned during implementation**
+* Selection: repeating one dimension flag ORs values (`--ci-build=a --ci-build=b`); different dimensions AND; several positional links with different filters are rejected ("require a union of workspace views"). `scripts/ci.sh` therefore runs one `dagger check` per collection.
+* Collection items are callable as `dagger api call builds get --key=<path> <function>` (e.g. the `exec` debug helper, or `verifications get --key=<path> solve --solver=<name>`).
+* Module exceptions surface only at `-vvv --progress=plain`; the module condenses engine errors (`_readable`) to the failing command and its stderr tail. Service (target) logs are not shown at all — reproduce with the `exec` helper instead.
+* Docker Hub `livectf/livectf:finals-*` were last pushed 2023-08 (Ubuntu 22.04); `quals-*` 2025-04. 2025 finals challenges therefore build `FROM livectf/livectf:quals-nsjail`.
+* The LiveCTF submitter reads `.config.toml` from its cwd; in qualifiers mode it just prints `Flag: <flag>`, so CI writes a qualifiers config (`flag_options.livectf`) instead of stubbing the binary.
+* kCTF healthchecks need `/kctf/pow/pow.conf` (`service.files`), otherwise `kctf_pow` prints no PoW banner and the healthcheck blocks.

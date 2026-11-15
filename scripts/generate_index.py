@@ -11,6 +11,7 @@ Two tables are kept in sync:
 """
 import re
 import sys
+import tomllib
 from pathlib import Path
 
 import yaml
@@ -38,6 +39,9 @@ def load_challenges():
             continue
         meta = yaml.safe_load(match.group(1)) or {}
         meta["_path"] = readme.parent.relative_to(ROOT)
+        manifest = readme.parent / "challenge.toml"
+        if manifest.exists():
+            meta["_ci"] = tomllib.loads(manifest.read_text()).get("status", "")
         challenges.append(meta)
     return challenges
 
@@ -50,15 +54,15 @@ def render_challenge_table(challenges):
         return (str(c.get("year", "")), str(c.get("event", "")), str(c.get("title", "")))
 
     rows = [
-        "| Year | Event | Challenge | Category | Difficulty |",
-        "|---|---|---|---|---|",
+        "| Year | Event | Challenge | Category | Difficulty | CI |",
+        "|---|---|---|---|---|---|",
     ]
     for c in sorted(challenges, key=sort_key):
         title = c.get("title", c["_path"].name)
         link = f"[{title}]({c['_path']}/README.md)"
         rows.append(
             f"| {c.get('year', '')} | {c.get('event', '')} | {link} "
-            f"| {c.get('category', '')} | {c.get('difficulty', '')} |"
+            f"| {c.get('category', '')} | {c.get('difficulty', '')} | {c.get('_ci', '')} |"
         )
     return "\n".join(rows)
 

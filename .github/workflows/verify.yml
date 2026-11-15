@@ -1,0 +1,35 @@
+name: Verify challenges
+on:
+  pull_request:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+env:
+  DAGGER_VERSION: v1.0.0-beta.27
+  DAGGER_NO_NAG: "1"
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Install Dagger CLI
+        run: |
+          curl -fsSL https://dl.dagger.io/dagger/install.sh \
+            | DAGGER_VERSION="$DAGGER_VERSION" BIN_DIR="$HOME/.local/bin" sh
+          echo "$HOME/.local/bin" >> "$GITHUB_PATH"
+
+      # PRs: only the challenges touched by the PR (everything if CI code changed).
+      - name: Check changed challenges
+        if: github.event_name == 'pull_request'
+        run: scripts/ci.sh "origin/${{ github.base_ref }}" -- --progress=plain
+
+      # main / manual runs: the whole archive.
+      - name: Check everything
+        if: github.event_name != 'pull_request'
+        run: dagger check --progress=plain

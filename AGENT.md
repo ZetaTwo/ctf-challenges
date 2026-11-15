@@ -91,6 +91,8 @@ unknown — ask the user).
    `Write` tool will refuse and error if you try to overwrite without
    reading first — that's your tripwire.)
 7. Write the cover-page `README.md` per the template.
+   Then generate the CI manifest: `scripts/bootstrap_challenge_toml.py --write <dir>`,
+   review it, and wire up solvers where feasible (see "Build & CI" below).
 8. Update `sources.yaml` (`path`, `status: done`), run
    `scripts/generate_index.py`.
 9. **Before `git add`**: grep the new files for secrets/PII (private keys,
@@ -106,6 +108,32 @@ unknown — ask the user).
 11. Commit — one commit per source repo, message lists only what was
     imported (not what was skipped/excluded; that detail lives in the
     commit body if worth keeping, not the summary).
+
+## Build & CI (Dagger)
+
+Design and verified API notes: `DESIGN-DAGGER.md` (§9 supersedes the
+reference code). Dagger CLI v1.0.0-beta.27, module in `ci/` (Python SDK).
+
+- Each challenge has a `challenge.toml` (CI settings only; title/event/
+  category come from the README front-matter). `status`:
+  `verify` (build + run solvers + assert flag), `build`, `manual`,
+  `unsupported` (always give a `reason`). Schema: `ci/src/ci/models.py`.
+- `dagger check` runs everything; `dagger check -l --all` lists per-challenge
+  checks; `dagger check --ci-build=<path>` / `--ci-verification=<path>`
+  select one; `scripts/ci.sh` runs only what changed vs `main`.
+  Failure details only show with `dagger -vvv --progress=plain check ...`.
+- `dagger api call report` prints a status table;
+  `dagger api call verifications challenge --path=<p> solve --solver=<name>`
+  runs one solver.
+- After changing any function signature in `ci/src/ci/`, run
+  `dagger -y generate` (regenerates `ci/sdk/entrypoint/types.dang`).
+- Edit policy: never change the challenge concept. Build/deploy files
+  (Dockerfiles, base images, compose, jail configs) may be modernised in
+  place. Solvers may get host/port→argv edits in place; anything bigger goes
+  in a separate `solve-ci.py`. Solvers should not hardcode libc offsets.
+- LiveCTF: `flag_options.livectf = true` overwrites `.config.toml` with a
+  qualifiers-mode config, so the image's real `./submitter` prints the CI
+  test flag. Solvers ending in `interactive()` get `stdin = "./submitter\n"`.
 
 ## Gotchas learned the hard way (read before repeating work)
 
