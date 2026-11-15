@@ -16,6 +16,7 @@
 
 # Author: Carl Svensson
 
+import sys
 import pwnlib
 import pwnlib.tubes
 import pwnlib.asm
@@ -35,7 +36,7 @@ def handle_pow(io):
     r.sendline(solution)
     print(r.recvuntil(b'Correct\n'))
 
-io = pwnlib.tubes.remote.remote('127.0.0.1', 1337)
+io = pwnlib.tubes.remote.remote(sys.argv[1] if len(sys.argv) > 1 else '127.0.0.1', int(sys.argv[2]) if len(sys.argv) > 2 else 1337)
 io.recvuntil(b'== proof-of-work: ')
 if io.recvline().decode().strip().startswith('enabled'):
     handle_pow(io)

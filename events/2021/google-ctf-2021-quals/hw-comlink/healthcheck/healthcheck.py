@@ -14,6 +14,7 @@
 # See the License for the specific language governing permissions and
 # limitations under the License.
 
+import sys
 import pwnlib
 
 def handle_pow(r):
@@ -25,7 +26,7 @@ def handle_pow(r):
     r.sendline(solution)
     print(r.recvuntil(b'Correct\n'))
 
-r = pwnlib.tubes.remote.remote('127.0.0.1', 1337)
+r = pwnlib.tubes.remote.remote(sys.argv[1] if len(sys.argv) > 1 else '127.0.0.1', int(sys.argv[2]) if len(sys.argv) > 2 else 1337)
 print(r.recvuntil('== proof-of-work: '))
 if r.recvline().startswith(b'enabled'):
     handle_pow(r)

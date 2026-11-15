@@ -14,7 +14,7 @@ if False:
 TURBO = True
 
 if True:
-    io = remote('localhost', 31337)
+    io = remote(sys.argv[1] if len(sys.argv) > 1 else 'localhost', int(sys.argv[2]) if len(sys.argv) > 2 else 31337)
 
 def menu(io, choice):
     io.recvline_contains(b'Pwnamp 1.0 Menu')

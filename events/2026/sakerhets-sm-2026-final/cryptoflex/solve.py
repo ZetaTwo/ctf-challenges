@@ -6,8 +6,8 @@ from typing import Tuple
 from Crypto.Cipher import PKCS1_OAEP
 from Crypto.PublicKey import RSA
 
-HOST = 'localhost'
-PORT = 50000
+HOST = sys.argv[1] if len(sys.argv) > 1 else 'localhost'
+PORT = int(sys.argv[2]) if len(sys.argv) > 2 else 50000
 
 #io = process(["python3", "src/server.py"])
 io = remote(HOST, PORT)

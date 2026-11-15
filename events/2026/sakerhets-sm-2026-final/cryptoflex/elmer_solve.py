@@ -4,7 +4,7 @@ from Crypto.PublicKey import RSA
 from Crypto.Util.number import *
 from pwn import *
 
-io = remote("localhost", 50000)
+io = remote(sys.argv[1] if len(sys.argv) > 1 else "localhost", int(sys.argv[2]) if len(sys.argv) > 2 else 50000)
 
 io.recvuntil(b"N: ")
 N = int(io.recvline().strip())
