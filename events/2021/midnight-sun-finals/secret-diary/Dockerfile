@@ -1,4 +1,5 @@
-FROM python:alpine
+# Pinned: app.py uses the crypt module, removed in Python 3.13
+FROM python:3.12-alpine
 
 COPY src/ /
 RUN pip3 install -r requirements.txt

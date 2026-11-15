@@ -1,5 +1,5 @@
-FROM livectf_base:nsjail as base
-# Alternatively: FROM livectf_base:socat as base
+FROM livectf/livectf:finals-nsjail as base
+# Alternatively: FROM livectf/livectf:finals-socat as base
 
 FROM base as build
 
@@ -8,7 +8,7 @@ ARG REQUIRED_PACKAGES="build-essential"
 
 ENV DEBIAN_FRONTEND=noninteractive
 
-RUN apt-get install -y --no-install-recommends \
+RUN apt-get update && apt-get install -y --no-install-recommends \
     ${REQUIRED_PACKAGES} \
     && rm -rf /var/lib/apt/lists/*
 

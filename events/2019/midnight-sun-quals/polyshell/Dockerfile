@@ -1,9 +1,5 @@
-FROM ubuntu:latest
-ENV DEBIAN_FRONTEND noninteractive
-
-RUN apt-get update && apt-get update --fix-missing && apt-get -y upgrade
-RUN apt-get install -y python3 python3-pip
-RUN pip3 install unicorn
+FROM python:3.12-slim-bookworm
+RUN pip3 install --no-cache-dir unicorn
 
 ADD 1000words.txt server.py /app/
 WORKDIR /app

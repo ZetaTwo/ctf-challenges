@@ -8,7 +8,9 @@ RUN groupadd -r ctf && useradd -r -g ctf ctf
 ADD docker/ctf.xinetd /etc/xinetd.d/ctf
 ADD docker/files/ /home/ctf/
 ADD flag.txt /home/ctf/
-ADD maze /home/ctf/chall
+# The compiled binary is gitignored; use the one shipped in the handout.
+ADD maze.tgz /tmp/handout/
+RUN cp /tmp/handout/dist/maze /home/ctf/chall && rm -rf /tmp/handout
 
 RUN chmod 440 /home/ctf/*
 RUN chown -R root:ctf /home/ctf

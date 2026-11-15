@@ -1,4 +1,6 @@
-FROM livectf/livectf:finals-nsjail as base
+# The 2025 finals base was never published; quals-nsjail (2025-04) is the
+# same image with the qualifiers run.sh.
+FROM livectf/livectf:quals-nsjail as base
 # Alternatively: FROM livectf/livectf:finals-socat as base
 
 FROM base as build

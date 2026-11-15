@@ -3,22 +3,21 @@ FROM nginx:alpine
 # set up php-fpm
 RUN apk update
 RUN apk --update add \
-        php7 \
-        php7-bcmath \
-        php7-dom \
-        php7-fpm \
-        php7-intl \
-        php7-json \
-        php7-mbstring \
-        php7-opcache \
-        php7-openssl \
-        php7-posix \
-        php7-session \
+        php83 \
+        php83-bcmath \
+        php83-dom \
+        php83-fpm \
+        php83-intl \
+        php83-mbstring \
+        php83-opcache \
+        php83-openssl \
+        php83-posix \
+        php83-session \
     && rm -rf /var/cache/apk/*
 
 COPY ./config/flag.txt /flag.txt
-COPY ./config/php.ini /etc/php7/conf.d/50-setting.ini
-COPY ./config/php-fpm.conf /etc/php7/php-fpm.conf
+COPY ./config/php.ini /etc/php83/conf.d/50-setting.ini
+COPY ./config/php-fpm.conf /etc/php83/php-fpm.conf
 COPY ./php /var/www/php
 
 COPY ./config/nginx.conf /etc/nginx/nginx.conf

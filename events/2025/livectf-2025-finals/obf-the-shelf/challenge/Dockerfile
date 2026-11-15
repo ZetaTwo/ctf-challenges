@@ -1,4 +1,6 @@
-FROM livectf/livectf:finals-nsjail AS base
+# The 2025 finals base was never published; quals-nsjail (2025-04) is the
+# same image with the qualifiers run.sh.
+FROM livectf/livectf:quals-nsjail AS base
 
 FROM base AS build
 
@@ -16,7 +18,9 @@ RUN dpkg --add-architecture i386 && \
 RUN wget https://download.savannah.gnu.org/releases/tinycc/tcc-0.9.27-win32-bin.zip \
     && unzip tcc-0.9.27-win32-bin.zip -d /
 
-RUN git clone https://github.com/DosX-dev/obfus.h /obfus.h
+# Pinned: upstream master has moved on since DEF CON 33 (2025-08)
+RUN git clone https://github.com/DosX-dev/obfus.h /obfus.h \
+    && git -C /obfus.h checkout a67cb0ef1f5eb4649858a1baed8e358c638298da
 
 COPY build.sh /build.sh
 COPY src/ /src/

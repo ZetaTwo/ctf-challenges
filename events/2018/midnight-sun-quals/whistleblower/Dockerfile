@@ -1,11 +1,4 @@
-FROM alpine:latest
-
-RUN apk add --no-cache python python-dev gcc g++ make libffi-dev openssl-dev && \
-    python -m ensurepip && \
-    rm -r /usr/lib/python*/ensurepip && \
-    pip install --upgrade pip setuptools && \
-    rm -r /root/.cache
-
+FROM python:3.12-alpine
 
 COPY src/requirements.txt /tmp/requirements.txt
 RUN pip install -r /tmp/requirements.txt

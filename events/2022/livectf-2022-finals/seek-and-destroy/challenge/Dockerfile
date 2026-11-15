@@ -1,4 +1,4 @@
-FROM livectf_base:nsjail as base
+FROM livectf/livectf:finals-nsjail as base
 
 FROM base as build
 
