@@ -10,5 +10,6 @@ name = "flag"
 status = "verify"
 dir = "."
 entrypoint = ["python3", "solve-ci.py"]
+privileged = true  # libdebug needs ptrace to recover the folded check
 # The binary prints the flag lowercase (ctf{); submit with CTF{ (see README).
 expect = "ctf{I_pr0mize_its_jUsT_mAtriCeS}"
