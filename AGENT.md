@@ -141,6 +141,10 @@ reference code). Dagger CLI v1.0.0-beta.27, module in `ci/` (Python SDK).
   image files, archives unpacked in place, e.g. LiveCTF
   `/handout/handout/challenge`); `handout_path` also places it where an
   unedited solver expects it. Read offsets/symbols from it, not constants.
+- Running a handout binary straight off the `/handout` mount can give
+  intermittent wrong results under Dagger (seen on 2025 SCSC `jeans`: same
+  bytes, passed every time under plain `docker run`, flaky under Dagger).
+  Copy it to a local path (`shutil.copy` + `chmod +x`) and run that.
 - A `build` status only proves the image builds: when moving a challenge to
   a newer runtime (e.g. Python 2 → 3), verify it actually serves.
 
