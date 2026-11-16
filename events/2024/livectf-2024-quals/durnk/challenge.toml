@@ -1,5 +1,5 @@
 status = "build"
-reason = "solver ROP chain hardcodes Wine msvcrt addresses; current livectf/livectf:quals-socat ships a newer Wine"
+reason = "exploit needs the newer Wine's stack address pinned down; see solve-ci.py"
 archetype = "service"
 flag = "LiveCTF{ci_test_flag}"
 
@@ -19,6 +19,14 @@ container_files = ["/handout.tar.gz"]
 [[solvers]]
 name = "default"
 status = "manual"
-reason = "hardcoded Wine msvcrt gadget addresses no longer match; runs end-to-end otherwise (shared solver image)"
+reason = "original exploit hardcodes the old Wine's msvcrt base and gadget offsets"
 dir = "solution"
 entrypoint = ["python3", "solve.py", "--network", "{host}:{port}"]
+
+[[solvers]]
+name = "ci"
+status = "manual"
+reason = "WIP: derives the msvcrt gadgets from the handout dll and leaks the base at runtime; the ROP reaches control flow but the gets() target (main's return slot) still needs pinning for the current Wine, and the per-connection xvfb+wine service is flaky"
+dir = "solution"
+entrypoint = ["python3", "solve-ci.py", "{host}", "{port}"]
+timeout = 600
