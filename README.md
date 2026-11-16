@@ -156,7 +156,7 @@ this table.
 | 2023 | Säkerhets-SM 2023 Final | [Fixar-Frasse](events/2023/sakerhets-sm-2023-final/fixarfrasse/README.md) | web | unknown | verify |
 | 2023 | Säkerhets-SM 2023 Final | [Krösus Sork](events/2023/sakerhets-sm-2023-final/krosus-sork/README.md) | web | unknown | unsupported |
 | 2023 | Säkerhets-SM 2023 Kval | [Congratulations](events/2023/sakerhets-sm-2023-kval/congratulations/README.md) | rev | easy | build |
-| 2024 | Google CTF 2024 Quals | [NotObfuscated](events/2024/google-ctf-2024-quals/rev-notobfuscated/README.md) | rev | unknown | manual |
+| 2024 | Google CTF 2024 Quals | [NotObfuscated](events/2024/google-ctf-2024-quals/rev-notobfuscated/README.md) | rev | unknown | verify |
 | 2024 | LiveCTF 2024 Finals | [Hercules](events/2024/livectf-2024-finals/hercules/README.md) | rev | unknown | verify |
 | 2024 | LiveCTF 2024 Finals | [Lost on the Ocean](events/2024/livectf-2024-finals/lost-on-the-ocean/README.md) | rev | unknown | verify |
 | 2024 | LiveCTF 2024 Finals | [Pwnamp](events/2024/livectf-2024-finals/pwnamp/README.md) | pwn | unknown | verify |
@@ -167,7 +167,7 @@ this table.
 | 2024 | Säkerhets-SM 2024 Final | [Phoning Home](events/2024/sakerhets-sm-2024-final/phoning-home/README.md) | forensics | unknown | unsupported |
 | 2024 | Säkerhets-SM 2024 Final | [XYZ: Part 1](events/2024/sakerhets-sm-2024-final/xyz1/README.md) | forensics | unknown | unsupported |
 | 2024 | Säkerhets-SM 2024 Final | [XYZ: Part 2](events/2024/sakerhets-sm-2024-final/xyz2/README.md) | rev | unknown | unsupported |
-| 2024 | Säkerhets-SM 2024 Kval | [Flag Generator](events/2024/sakerhets-sm-2024-kval/flag-generator/README.md) | rev | unknown | manual |
+| 2024 | Säkerhets-SM 2024 Kval | [Flag Generator](events/2024/sakerhets-sm-2024-kval/flag-generator/README.md) | rev | unknown | verify |
 | 2024 | Säkerhets-SM 2024 Kval | [Snakepit](events/2024/sakerhets-sm-2024-kval/snakepit/README.md) | rev | unknown | verify |
 | 2025 | LiveCTF 2025 Finals | [Hodl](events/2025/livectf-2025-finals/hodl/README.md) | rev | unknown | verify |
 | 2025 | LiveCTF 2025 Finals | [Obf the Shelf](events/2025/livectf-2025-finals/obf-the-shelf/README.md) | rev | unknown | build |
