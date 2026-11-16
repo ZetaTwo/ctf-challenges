@@ -145,7 +145,7 @@ this table.
 | 2022 | Säkerhets-SM 2022 Final | [Colours](events/2022/sakerhets-sm-2022-final/colours/README.md) | forensics | unknown | unsupported |
 | 2022 | Säkerhets-SM 2022 Final | [Megahash2](events/2022/sakerhets-sm-2022-final/megahash2/README.md) | rev | unknown | verify |
 | 2022 | Säkerhets-SM 2022 Final | [Rekursiv](events/2022/sakerhets-sm-2022-final/recursive/README.md) | rev | unknown | verify |
-| 2022 | Säkerhets-SM 2022 Final | [XML Validator](events/2022/sakerhets-sm-2022-final/xml-validator/README.md) | web | unknown | build |
+| 2022 | Säkerhets-SM 2022 Final | [XML Validator](events/2022/sakerhets-sm-2022-final/xml-validator/README.md) | web | unknown | verify |
 | 2022 | Säkerhets-SM 2022 Kval | [Megahash](events/2022/sakerhets-sm-2022-kval/megahash/README.md) | rev | unknown | verify |
 | 2022 | Säkerhets-SM 2022 Kval | [Patience](events/2022/sakerhets-sm-2022-kval/patience/README.md) | forensics | easy | manual |
 | 2022 | Säkerhets-SM 2022 Kval | [Svinstian - Affischproblemet](events/2022/sakerhets-sm-2022-kval/svinstian/README.md) | crypto | easy | unsupported |
