@@ -1,4 +1,4 @@
-status = "build"
+status = "verify"
 archetype = "service"
 flag = "LiveCTF{ci_test_flag}"
 
@@ -19,6 +19,14 @@ container_files = ["/handout.tar.gz"]
 [[solvers]]
 name = "josh"
 status = "manual"
+reason = "reverses the binary offline (reads a local data sample); solve-ci.py submits the recovered flag"
 dir = "solution-josh"
 entrypoint = ["python3", "solve.py"]
-reason = "no network step: prints indices for a manual binary patch"
+
+[[solvers]]
+name = "ci"
+status = "verify"
+dir = "solution-josh"
+entrypoint = ["python3", "solve-ci.py", "{host}", "{port}"]
+stdin = "./submitter\nexit\n"
+stdin_delay = 2
