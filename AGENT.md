@@ -41,7 +41,8 @@ Root files:
   back to a git-blame-by-directory summary. **Surfaces candidates only —
   never trust it blindly, see gotchas below.**
 - `scripts/generate_index.py` — rebuilds both README tables from
-  `sources.yaml` and every challenge's front-matter. Run after any import.
+  `sources.yaml` and every challenge's front-matter. Run after any import;
+  `--check` (run by `scripts/ci.sh` and CI) fails if README.md is stale.
 
 ## Current state (as of the 2021 import)
 

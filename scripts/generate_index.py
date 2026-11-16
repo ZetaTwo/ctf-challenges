@@ -8,6 +8,8 @@ Two tables are kept in sync:
   the CHALLENGE INDEX markers.
 - Sources: reads sources.yaml (event name / source repo / import status)
   and writes a table between the SOURCES markers.
+
+With --check, nothing is written; exits 1 if README.md is out of date.
 """
 import re
 import sys
@@ -31,7 +33,7 @@ FRONT_MATTER_RE = re.compile(r"^---\n(.*?\n)---\n", re.DOTALL)
 
 def load_challenges():
     challenges = []
-    for readme in sorted(EVENTS_DIR.rglob("README.md")):
+    for readme in sorted(EVENTS_DIR.glob("*/*/*/README.md")):
         text = readme.read_text()
         match = FRONT_MATTER_RE.match(text)
         if not match:
@@ -109,6 +111,12 @@ def main():
     text = replace_between_markers(
         text, SOURCES_BEGIN, SOURCES_END, render_sources_table(sources)
     )
+
+    if "--check" in sys.argv[1:]:
+        if text != ROOT_README.read_text():
+            raise SystemExit("README.md is out of date: run scripts/generate_index.py")
+        print("README.md is up to date")
+        return
 
     ROOT_README.write_text(text)
     print(f"indexed {len(challenges)} challenge(s), {len(sources)} source(s)")
