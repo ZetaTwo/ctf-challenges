@@ -94,12 +94,12 @@ this table.
 | Year | Event | Challenge | Category | Difficulty | CI |
 |---|---|---|---|---|---|
 | 2016 | Säkerhets-SM 2016 | [Huvud, axlar, knä & tå](events/2016/sakerhets-sm-2016/zip/README.md) | forensics | easy | verify |
-| 2016 | Säkerhets-SM 2016 | [Mupparna](events/2016/sakerhets-sm-2016/cookie/README.md) | web | easy | manual |
+| 2016 | Säkerhets-SM 2016 | [Mupparna](events/2016/sakerhets-sm-2016/cookie/README.md) | web | easy | verify |
 | 2016 | Säkerhets-SM 2016 | [Rock till Roll](events/2016/sakerhets-sm-2016/substitution/README.md) | crypto | easy | unsupported |
 | 2016 | Säkerhets-SM 2016 | [SSH för dummies](events/2016/sakerhets-sm-2016/ssh/README.md) | misc | easy | manual |
-| 2016 | Säkerhets-SM 2016 | [Spion mot Spion](events/2016/sakerhets-sm-2016/useragent/README.md) | web | easy | manual |
-| 2016 | Säkerhets-SM 2016 | [Superhemliga klubben](events/2016/sakerhets-sm-2016/sqli/README.md) | web | easy | manual |
-| 2016 | Säkerhets-SM 2016 | [Unix för dummies](events/2016/sakerhets-sm-2016/grep/README.md) | misc | easy | manual |
+| 2016 | Säkerhets-SM 2016 | [Spion mot Spion](events/2016/sakerhets-sm-2016/useragent/README.md) | web | easy | verify |
+| 2016 | Säkerhets-SM 2016 | [Superhemliga klubben](events/2016/sakerhets-sm-2016/sqli/README.md) | web | easy | verify |
+| 2016 | Säkerhets-SM 2016 | [Unix för dummies](events/2016/sakerhets-sm-2016/grep/README.md) | misc | easy | verify |
 | 2018 | Midnight Sun 2018 Finals | [Blinder Pwn](events/2018/midnight-sun-finals/blinderpwn/README.md) | pwn | hard | verify |
 | 2018 | Midnight Sun 2018 Finals | [Crawling Code Creature](events/2018/midnight-sun-finals/creature/README.md) | rev | hard | verify |
 | 2018 | Midnight Sun 2018 Finals | [Encrypted ESPionage Equipment](events/2018/midnight-sun-finals/wifi-dga/README.md) | rev | hard | unsupported |
