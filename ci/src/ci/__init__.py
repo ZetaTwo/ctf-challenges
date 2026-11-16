@@ -257,7 +257,14 @@ class Runner:
         for k, v in sorted(solver.env.items()):
             ctr = ctr.with_env_variable(k, v)
 
-        script = shlex.join(a.format(**values) for a in solver.entrypoint)
+        def template(arg: str) -> str:
+            # Replace only {host}/{port}/{url}; leave other braces (e.g. a flag
+            # like SSM{...} passed as an argv argument) untouched.
+            for k, v in values.items():
+                arg = arg.replace("{" + k + "}", v)
+            return arg
+
+        script = shlex.join(template(a) for a in solver.entrypoint)
         if solver.stdin:
             feed = f"printf %s {shlex.quote(solver.stdin)}; sleep {solver.stdin_hold}"
             if solver.stdin_delay:
