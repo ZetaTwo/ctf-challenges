@@ -15,8 +15,10 @@ from __future__ import annotations
 
 import asyncio
 import json
+import posixpath
 import re
 import shlex
+import time
 
 import dagger
 
@@ -39,6 +41,18 @@ SOLVER_BASE = "ci/images/solver"
 CHALLENGE_MOUNT = "/work"
 TARGET_HOST = "target"
 LIVECTF_CONFIG = "/home/livectf/.config.toml"
+HANDOUT_MOUNT = "/handout"
+UNPACK_IMAGE = "alpine:3.22"
+ARCHIVE_SUFFIXES = (".tar.gz", ".tgz", ".tar.xz", ".tar", ".zip")
+UNPACK_SCRIPT = r"""
+find . -type f | while read -r f; do
+  d=$(dirname "$f")
+  case "$f" in
+    *.tar.gz|*.tgz|*.tar.xz|*.tar) tar -xf "$f" -C "$d" ;;
+    *.zip) unzip -qo "$f" -d "$d" ;;
+  esac
+done
+"""
 
 
 async def load_spec(root: Directory, path: str) -> ChallengeSpec:
@@ -156,6 +170,40 @@ class Runner:
             return core().container().from_(solver.base_image)
         return self.root.directory(SOLVER_BASE).docker_build()
 
+    async def handout(self) -> Directory:
+        """The files players get: handout.files plus files from the image."""
+        spec = self.spec
+        out = core().directory()
+        for f in spec.handout.files:
+            f = f.rstrip("/")
+            if await self.source.exists(f, expected_type=ExistsType.DIRECTORY_TYPE):
+                out = out.with_directory(f, self.source.directory(f))
+            else:
+                out = out.with_file(f, self.source.file(f))
+        if spec.build is not None:
+            image = self.image()
+            if spec.handout.container_path:
+                out = out.with_directory(".", image.directory(spec.handout.container_path))
+            for f in spec.handout.container_files:
+                out = out.with_file(f.rsplit("/", 1)[-1], image.file(f))
+        return out
+
+    async def solver_handout(self) -> Directory:
+        """The handout with any archives unpacked next to them, as a player would."""
+        handout = await self.handout()
+        names = await handout.glob("**/*")
+        if not any(n.endswith(ARCHIVE_SUFFIXES) for n in names):
+            return handout
+        return (
+            core()
+            .container()
+            .from_(UNPACK_IMAGE)
+            .with_directory("/h", handout)
+            .with_workdir("/h")
+            .with_exec(["sh", "-c", UNPACK_SCRIPT])
+            .directory("/h")
+        )
+
     # --- verification -----------------------------------------------------
 
     def _template(self, solver: SolverConfig) -> dict[str, str]:
@@ -167,25 +215,40 @@ class Runner:
         return {"host": host, "port": port, "url": f"{scheme}://{host}:{port}"}
 
     async def run_solver(self, solver: SolverConfig) -> str:
-        """Run one solver; return its combined output. Raises on missing flag."""
+        """Run one solver; return its combined output. Raises on missing flag.
+
+        The first attempt may be a cache hit. A failed attempt is retried
+        with a fresh nonce (new target instance, no cache), so a flaky or
+        cached failure is never the final word.
+        """
+        nonce = ""
+        for attempt in range(solver.retries + 1):
+            try:
+                return await self._attempt(solver, nonce)
+            except AssertionError:
+                if attempt == solver.retries:
+                    raise
+                nonce = str(time.time_ns())
+        raise AssertionError("unreachable")
+
+    async def _attempt(self, solver: SolverConfig, nonce: str) -> str:
         spec = self.spec
         values = self._template(solver)
-        ctr = (
-            self.solver_image(solver)
-            .with_directory(CHALLENGE_MOUNT, self.source)
-            .with_workdir(f"{CHALLENGE_MOUNT}/{solver.dir}".rstrip("/."))
-        )
+        workdir = posixpath.normpath(f"{CHALLENGE_MOUNT}/{solver.dir}")
+        ctr = self.solver_image(solver).with_directory(CHALLENGE_MOUNT, self.source).with_workdir(workdir)
+        if nonce:
+            ctr = ctr.with_env_variable("CI_ATTEMPT", nonce)
         if spec.archetype == "service":
-            instance = f"{spec.path}#{solver.name}"
+            instance = f"{spec.path}#{solver.name}#{nonce}"
             ctr = ctr.with_service_binding(TARGET_HOST, self.target_service(instance))
             for name, svc in self.sidecars(instance).items():
                 ctr = ctr.with_service_binding(name, svc)
             for k, v in values.items():
                 ctr = ctr.with_env_variable(k.upper(), v)
-        if spec.handout.container_path and spec.build is not None:
-            ctr = ctr.with_directory(
-                f"{CHALLENGE_MOUNT}/handout", self.image().directory(spec.handout.container_path)
-            )
+        handout = await self.solver_handout()
+        ctr = ctr.with_directory(HANDOUT_MOUNT, handout)
+        if solver.handout_path:
+            ctr = ctr.with_directory(posixpath.normpath(posixpath.join(workdir, solver.handout_path)), handout)
         ctr = (
             ctr.with_env_variable("PYTHONUNBUFFERED", "1")
             .with_env_variable("PWNLIB_NOTERM", "1")
@@ -196,7 +259,10 @@ class Runner:
 
         script = shlex.join(a.format(**values) for a in solver.entrypoint)
         if solver.stdin:
-            script = f"(printf %s {shlex.quote(solver.stdin)}; sleep {solver.stdin_hold}) | {script}"
+            feed = f"printf %s {shlex.quote(solver.stdin)}; sleep {solver.stdin_hold}"
+            if solver.stdin_delay:
+                feed = f"sleep {solver.stdin_delay}; {feed}"
+            script = f"({feed}) | {script}"
         if solver.localhost_port and spec.service is not None:
             fwd = f"socat TCP-LISTEN:{solver.localhost_port},fork,reuseaddr TCP:{TARGET_HOST}:{spec.service.port} & sleep 1; "
             script = fwd + script
@@ -379,20 +445,6 @@ class Ci:
         for item in await load_all(self.root):
             if isinstance(item, ManifestError) or item.status not in ("build", "verify"):
                 continue
-            runner = Runner(self.root, item)
-            dest = item.path.removeprefix("events/")
-            if item.handout.files:
-                for f in item.handout.files:
-                    f = f.rstrip("/")
-                    src = runner.source
-                    if await src.exists(f, expected_type=ExistsType.DIRECTORY_TYPE):
-                        out = out.with_directory(f"{dest}/{f}", src.directory(f))
-                    else:
-                        out = out.with_file(f"{dest}/{f}", src.file(f))
-            if item.build is not None:
-                image = runner.image()
-                if item.handout.container_path:
-                    out = out.with_directory(dest, image.directory(item.handout.container_path))
-                for f in item.handout.container_files:
-                    out = out.with_file(f"{dest}/{f.rsplit('/', 1)[-1]}", image.file(f))
+            handout = await Runner(self.root, item).handout()
+            out = out.with_directory(item.path.removeprefix("events/"), handout)
         return out

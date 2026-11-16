@@ -134,7 +134,15 @@ reference code). Dagger CLI v1.0.0-beta.27, module in `ci/` (Python SDK).
   in a separate `solve-ci.py`. Solvers should not hardcode libc offsets.
 - LiveCTF: `flag_options.livectf = true` overwrites `.config.toml` with a
   qualifiers-mode config, so the image's real `./submitter` prints the CI
-  test flag. Solvers ending in `interactive()` get `stdin = "./submitter\n"`.
+  test flag. Solvers ending in `interactive()` get `stdin = "./submitter\n"`
+  (add `stdin_delay` when a Python server would swallow it before the shell
+  starts).
+- Solvers always get the player handout at `/handout` (handout.files plus
+  image files, archives unpacked in place, e.g. LiveCTF
+  `/handout/handout/challenge`); `handout_path` also places it where an
+  unedited solver expects it. Read offsets/symbols from it, not constants.
+- A `build` status only proves the image builds: when moving a challenge to
+  a newer runtime (e.g. Python 2 → 3), verify it actually serves.
 
 ## Gotchas learned the hard way (read before repeating work)
 

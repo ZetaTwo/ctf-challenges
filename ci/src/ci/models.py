@@ -86,8 +86,11 @@ class SolverConfig:
     privileged: bool = False
     env: dict[str, str] = field(default_factory=dict)
     # Lines fed to the solver's stdin (e.g. "./submitter" for solvers that end
-    # in an interactive shell); stdin is held open stdin_hold seconds after.
+    # in an interactive shell), stdin_delay seconds after start (so a server
+    # can't swallow them before the shell is up); stdin is held open
+    # stdin_hold seconds after.
     stdin: str = ""
+    stdin_delay: int = 0
     stdin_hold: int = 10
     # Success marker to look for in the output; defaults to the flag. Use
     # for checkers that take the flag as input and print e.g. "Correct!".
@@ -95,6 +98,11 @@ class SolverConfig:
     # "output": pass when the expect string / flag is in the output.
     # "exit": pass on exit code 0 (healthchecks that assert internally).
     success: str = "output"
+    # The handout is always mounted at /handout; this also places it where a
+    # solver expects it (relative to the solver dir, or absolute).
+    handout_path: str = ""
+    # Extra uncached attempts after a failure (flaky exploits, load).
+    retries: int = 1
 
 
 @dataclass(frozen=True)
@@ -244,9 +252,12 @@ def parse_challenge(manifest: str, readme: str, path: str) -> ChallengeSpec:
             privileged=bool(raw.get("privileged", False)),
             env=_str_map(raw.get("env", {}), f"{where}: solvers.{name}.env"),
             stdin=str(raw.get("stdin", "")),
+            stdin_delay=int(raw.get("stdin_delay", 0)),
             stdin_hold=int(raw.get("stdin_hold", 10)),
             expect=str(raw.get("expect", "")),
             success=_choice(str(raw.get("success", "output")), ("output", "exit"), f"{where}: solvers.{name}.success"),
+            handout_path=str(raw.get("handout_path", "")),
+            retries=int(raw.get("retries", 1)),
         )
         if solver.image and solver.base_image:
             raise ManifestError(f"{where}: solver {name}: set image or base_image, not both")
