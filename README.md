@@ -123,8 +123,8 @@ this table.
 | 2020 | Midnight Sun 2020 Quals | [pysonIVY](events/2020/midnight-sun-quals/python-obfuscation/README.md) | rev | unknown | manual |
 | 2020 | Säkerhets-SM 2020 | [Bit Snek](events/2020/sakerhets-sm-2020/bit-snek/README.md) | rev | unknown | verify |
 | 2020 | Säkerhets-SM 2020 | [Copy Protection Challenge](events/2020/sakerhets-sm-2020/copy-protection/README.md) | rev | unknown | build |
-| 2020 | Säkerhets-SM 2020 | [Perfecto Desk](events/2020/sakerhets-sm-2020/perfecto-desk/README.md) | web | unknown | build |
-| 2020 | Säkerhets-SM 2020 | [The Colours and the Shapes](events/2020/sakerhets-sm-2020/colour-and-shape/README.md) | web | unknown | build |
+| 2020 | Säkerhets-SM 2020 | [Perfecto Desk](events/2020/sakerhets-sm-2020/perfecto-desk/README.md) | web | unknown | verify |
+| 2020 | Säkerhets-SM 2020 | [The Colours and the Shapes](events/2020/sakerhets-sm-2020/colour-and-shape/README.md) | web | unknown | verify |
 | 2021 | Google CTF 2021 Quals | [Comlink](events/2021/google-ctf-2021-quals/hw-comlink/README.md) | hardware | unknown | verify |
 | 2021 | Midnight Sun 2021 Finals | [secret-diary](events/2021/midnight-sun-finals/secret-diary/README.md) | web | unknown | verify |
 | 2021 | Säkerhets-SM 2021 Final | [Birthday Card](events/2021/sakerhets-sm-2021-final/pwn-birthday-card/README.md) | pwn | unknown | verify |
@@ -152,10 +152,10 @@ this table.
 | 2023 | Google CTF 2023 Quals | [Mine The Gap](events/2023/google-ctf-2023-quals/misc-mine-the-gap/README.md) | misc | unknown | manual |
 | 2023 | LiveCTF 2023 Finals | [The Way](events/2023/livectf-2023-finals/the-way/README.md) | rev | unknown | verify |
 | 2023 | LiveCTF 2023 Quals | [Cheese and Crackers](events/2023/livectf-2023-quals/cheese-and-crackers/README.md) | rev | unknown | manual |
-| 2023 | Säkerhets-SM 2023 Final | [Condolences](events/2023/sakerhets-sm-2023-final/congratulations/README.md) | rev | unknown | build |
+| 2023 | Säkerhets-SM 2023 Final | [Condolences](events/2023/sakerhets-sm-2023-final/congratulations/README.md) | rev | unknown | verify |
 | 2023 | Säkerhets-SM 2023 Final | [Fixar-Frasse](events/2023/sakerhets-sm-2023-final/fixarfrasse/README.md) | web | unknown | verify |
 | 2023 | Säkerhets-SM 2023 Final | [Krösus Sork](events/2023/sakerhets-sm-2023-final/krosus-sork/README.md) | web | unknown | unsupported |
-| 2023 | Säkerhets-SM 2023 Kval | [Congratulations](events/2023/sakerhets-sm-2023-kval/congratulations/README.md) | rev | easy | build |
+| 2023 | Säkerhets-SM 2023 Kval | [Congratulations](events/2023/sakerhets-sm-2023-kval/congratulations/README.md) | rev | easy | verify |
 | 2024 | Google CTF 2024 Quals | [NotObfuscated](events/2024/google-ctf-2024-quals/rev-notobfuscated/README.md) | rev | unknown | verify |
 | 2024 | LiveCTF 2024 Finals | [Hercules](events/2024/livectf-2024-finals/hercules/README.md) | rev | unknown | verify |
 | 2024 | LiveCTF 2024 Finals | [Lost on the Ocean](events/2024/livectf-2024-finals/lost-on-the-ocean/README.md) | rev | unknown | verify |
@@ -170,7 +170,7 @@ this table.
 | 2024 | Säkerhets-SM 2024 Kval | [Flag Generator](events/2024/sakerhets-sm-2024-kval/flag-generator/README.md) | rev | unknown | verify |
 | 2024 | Säkerhets-SM 2024 Kval | [Snakepit](events/2024/sakerhets-sm-2024-kval/snakepit/README.md) | rev | unknown | verify |
 | 2025 | LiveCTF 2025 Finals | [Hodl](events/2025/livectf-2025-finals/hodl/README.md) | rev | unknown | verify |
-| 2025 | LiveCTF 2025 Finals | [Obf the Shelf](events/2025/livectf-2025-finals/obf-the-shelf/README.md) | rev | unknown | build |
+| 2025 | LiveCTF 2025 Finals | [Obf the Shelf](events/2025/livectf-2025-finals/obf-the-shelf/README.md) | rev | unknown | verify |
 | 2025 | LiveCTF 2025 Finals | [Share Me](events/2025/livectf-2025-finals/share-me/README.md) | rev | unknown | build |
 | 2025 | LiveCTF 2025 Finals | [Try Harder](events/2025/livectf-2025-finals/try-harder/README.md) | rev | unknown | verify |
 | 2025 | LiveCTF 2025 Quals | [ropably](events/2025/livectf-2025-quals/ropably/README.md) | rev | unknown | verify |
@@ -190,6 +190,6 @@ this table.
 | 2026 | Säkerhets-SM 2026 Final | [Pro Gamer](events/2026/sakerhets-sm-2026-final/pro-gamer/README.md) | rev | medium | unsupported |
 | 2026 | Säkerhets-SM 2026 Kval | [Character Generator](events/2026/sakerhets-sm-2026-kval/character-generator/README.md) | rev | medium | verify |
 | 2026 | Säkerhets-SM 2026 Kval | [Crystal Ball](events/2026/sakerhets-sm-2026-kval/crystal-ball/README.md) | rev | medium | verify |
-| 2026 | Säkerhets-SM 2026 Kval | [Lottery](events/2026/sakerhets-sm-2026-kval/lottery/README.md) | rev | easy | build |
+| 2026 | Säkerhets-SM 2026 Kval | [Lottery](events/2026/sakerhets-sm-2026-kval/lottery/README.md) | rev | easy | verify |
 | 2026 | Säkerhets-SM 2026 Kval | [Stacked](events/2026/sakerhets-sm-2026-kval/stacked/README.md) | rev | hard | verify |
 <!-- END CHALLENGE INDEX -->
