@@ -1,48 +1,26 @@
-FROM ubuntu:latest
+# Serves the prebuilt 32-bit PIE `chall` under nsjail against the exact i386
+# glibc 2.27 the challenge shipped (src/libc.so.6), so the solver can resolve
+# a ret2libc from that same file. i386/ubuntu:18.04 supplies the matching
+# loader and a 32-bit /bin/sh for the final shell. Deploy-only change; the
+# challenge binary is unchanged. Built from the challenge root for src/.
+FROM i386/ubuntu:18.04 AS chroot
 
-ENV DEBIAN_FRONTEND noninteractive
+RUN groupadd -g 1337 ctf && useradd -r -u 1337 -g ctf ctf
+RUN mkdir -p /home/ctf
+COPY docker/chall /home/ctf/chall
+COPY docker/flag /home/ctf/flag
+COPY src/libc.so.6 /lib/i386-linux-gnu/libc.so.6
+RUN chmod 755 /home/ctf/chall && chown root:ctf /home/ctf/flag && chmod 440 /home/ctf/flag
 
-#update
-RUN apt-get update --fix-missing && apt-get -y upgrade
+FROM ghcr.io/google/nsjail/nsjail:latest
 
-#system deps
-RUN apt-get install -y lib32z1 libseccomp-dev xinetd
+ARG DEBIAN_FRONTEND=noninteractive
+RUN apt-get update && apt-get install -y netcat-traditional && rm -rf /var/lib/apt/lists/*
 
-#create ctf-user
-RUN groupadd -r ctf && useradd -r -g ctf ctf
+COPY --from=chroot / /chroot
 
-### IF CHROOT
-#RUN cp -R /lib* /home/ctf
-#RUN cp -R /usr/lib* /home/ctf
-#RUN mkdir /home/ctf/dev
-#RUN mknod /home/ctf/dev/null c 1 3
-#RUN mknod /home/ctf/dev/zero c 1 5
-#RUN mknod /home/ctf/dev/random c 1 8
-#RUN mknod /home/ctf/dev/urandom c 1 9
-#RUN chmod 666 /home/ctf/dev/*
-#RUN mkdir /home/ctf/bin
-#RUN cp /bin/sh /home/ctf/bin
-#RUN cp /bin/ls /home/ctf/bin
-#RUN cp /bin/cat /home/ctf/bin
-### IF CHROOT
+ENTRYPOINT ["nsjail", "--port", "31337", "--chroot", "/chroot/", \
+            "--user", "1337", "--group", "1337", "--cwd", "/home/ctf/", \
+            "--tmpfsmount", "/tmp", "/home/ctf/chall"]
 
-#add chall items
-ADD ctf.xinetd /etc/xinetd.d/ctf
-ADD chall_init.sh /etc/chall_init.sh
-ADD flag /home/ctf/flag
-ADD chall /home/ctf/chall
-ADD redir.sh /home/ctf/redir.sh
-
-#set some proper permissions
-RUN chown -R root:ctf /home/ctf
-RUN chmod 750 /home/ctf/chall
-RUN chmod 750 /home/ctf/redir.sh
-RUN chmod 440 /home/ctf/flag
-RUN chmod 700 /etc/chall_init.sh
-
-RUN service xinetd restart
-
-### IF NETWORK-DEBUG
-#RUN apt-get -y install netcat
-#RUN apt-get -y install net-tools
-### IF NETWORK-DEBUG
+HEALTHCHECK --start-period=20s --start-interval=1s CMD nc -zv 127.0.0.1 31337 || exit 1
