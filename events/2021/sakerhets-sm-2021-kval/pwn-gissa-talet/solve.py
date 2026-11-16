@@ -27,7 +27,10 @@ def find_seed(start_time, target):
 
 
 start_time = int(time.time() * 1000)
-r = process(['python3', 'server.py'], level='info')
+if len(sys.argv) > 2:
+    r = remote(sys.argv[1], int(sys.argv[2]), level='info')
+else:
+    r = process(['python3', 'server.py'], level='info')
 
 answers = []
 

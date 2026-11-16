@@ -1,2 +1,7 @@
-flask
-pycryptodome
+flask<2
+werkzeug<2
+jinja2<3
+markupsafe<2
+itsdangerous<2
+click<8
+pycryptodome<3.21

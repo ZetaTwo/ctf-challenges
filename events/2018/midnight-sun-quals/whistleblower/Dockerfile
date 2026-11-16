@@ -1,10 +1,11 @@
-FROM python:3.12-alpine
+# keystore.py is Python 2 code.
+FROM python:2.7-slim
 
 COPY src/requirements.txt /tmp/requirements.txt
-RUN pip install -r /tmp/requirements.txt
+RUN pip install --no-cache-dir -r /tmp/requirements.txt
 
 #create ctf-user
-RUN addgroup -S ctf && adduser -S -G ctf ctf
+RUN groupadd -r ctf && useradd -r -g ctf ctf
 
 #add chall items
 ADD src/keystore.py /home/ctf/keystore.py
