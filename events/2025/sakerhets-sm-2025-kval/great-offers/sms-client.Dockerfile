@@ -10,6 +10,6 @@ COPY sms-client/templates ./templates
 ENV DB_PATH="/var/run/sms-client.sqlite3"
 ENV SMS_WEBHOOK_URL=""
 
-EXPOSE 8000
+EXPOSE 80
 
 CMD ["gunicorn", "-w", "4", "-b", "0.0.0.0:80", "app:app"]

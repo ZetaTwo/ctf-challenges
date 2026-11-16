@@ -34,6 +34,9 @@ class BuildConfig:
 
 @dataclass(frozen=True)
 class ServiceConfig:
+    # Session-wide hostname other services use to reach the primary. The solver
+    # always reaches it as TARGET_HOST ("target") too.
+    name: str = "target"
     port: int = 1337
     protocol: str = "tcp"
     privileged: bool = False
@@ -198,6 +201,7 @@ def parse_challenge(manifest: str, readme: str, path: str) -> ChallengeSpec:
     if archetype == "service":
         svc = _table(data, "service", where)
         service = ServiceConfig(
+            name=str(svc.get("name", "target")),
             port=int(svc.get("port", 1337)),
             protocol=_choice(str(svc.get("protocol", "tcp")), PROTOCOLS, f"{where}: service.protocol"),
             privileged=bool(svc.get("privileged", False)),

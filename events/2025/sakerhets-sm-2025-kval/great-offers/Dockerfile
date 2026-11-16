@@ -14,6 +14,6 @@ ENV SMS_API_PASSWORD=""
 ENV SMS_API_NUMBER="+46700000002"
 ENV FLAG="SSM{placeholder-flag}"
 
-EXPOSE 8000
+EXPOSE 80
 
 CMD ["gunicorn", "-w", "4", "-b", "0.0.0.0:80", "app:app"]

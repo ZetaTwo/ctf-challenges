@@ -146,9 +146,14 @@ class Runner:
         for sidecar in self.sidecars(instance).items():
             ctr = ctr.with_service_binding(*sidecar)
         ctr = ctr.with_exposed_port(svc.port)
+        # A session-wide hostname so sidecars can call back to the primary
+        # (the solver still reaches it as TARGET_HOST). Binding the primary into
+        # a sidecar would form a dependency cycle, which Dagger forbids.
         if svc.command:
-            return ctr.as_service(args=svc.command, insecure_root_capabilities=svc.privileged)
-        return ctr.as_service(use_entrypoint=True, insecure_root_capabilities=svc.privileged)
+            s = ctr.as_service(args=svc.command, insecure_root_capabilities=svc.privileged)
+        else:
+            s = ctr.as_service(use_entrypoint=True, insecure_root_capabilities=svc.privileged)
+        return s.with_hostname(svc.name)
 
     def sidecars(self, instance: str) -> dict[str, Service]:
         out = {}
@@ -156,9 +161,12 @@ class Runner:
             ctr = self._docker_build(sc.build).with_env_variable("CI_INSTANCE", instance)
             for k, v in sorted(sc.env.items()):
                 ctr = ctr.with_env_variable(k, v)
-            out[sc.name] = ctr.with_exposed_port(sc.port).as_service(
+            svc = ctr.with_exposed_port(sc.port).as_service(
                 use_entrypoint=True, insecure_root_capabilities=sc.privileged
             )
+            # Same session-wide hostname so other services (and the primary) can
+            # reach this sidecar by name, not only the solver's binding.
+            out[sc.name] = svc.with_hostname(sc.name)
         return out
 
     def solver_image(self, solver: SolverConfig) -> Container:

@@ -41,6 +41,15 @@ ALLOWED_SMS_IPS = [
     ipaddress.ip_network("192.168.0.0/16"),
 ]
 
+# Extra allowed sender ranges for deployment networks that differ from the
+# Docker defaults above (e.g. the CI runner's service network). Comma-separated
+# CIDRs; empty by default, so the shipped allow-list is unchanged.
+ALLOWED_SMS_IPS += [
+    ipaddress.ip_network(cidr.strip())
+    for cidr in os.environ.get("SMS_EXTRA_ALLOWED_IPS", "").split(",")
+    if cidr.strip()
+]
+
 OFFERS = [
     ("MEGA DEAL! 100% off Ghidra 11.2.1!", 0),
     ("WOW DEAL! 50% off Binary Ninja! (Only for residents of Vatican City)", 0),

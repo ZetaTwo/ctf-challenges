@@ -7,11 +7,28 @@ inject = "env:FLAG"
 
 [build]
 context = "."
-dockerfile = "ci.Dockerfile"
+dockerfile = "Dockerfile"
 
 [service]
+name = "challenge"
 port = 80
 protocol = "http"
+
+[service.env]
+SMS_API_BASE_URL = "http://sms"
+SMS_API_USERNAME = ""
+SMS_API_PASSWORD = ""
+SMS_API_NUMBER = "+46700000002"
+SMS_EXTRA_ALLOWED_IPS = "10.0.0.0/8"
+
+[[services]]
+name = "sms"
+port = 80
+context = "."
+dockerfile = "sms-client.Dockerfile"
+
+[services.env]
+SMS_WEBHOOK_URL = "http://challenge/sms"
 
 [handout]
 files = ["src/app.py", "src/requirements.txt", "src/templates/index.html", "Dockerfile"]
@@ -34,4 +51,4 @@ entrypoint = ["python3", "solve-zetatwo.py"]
 name = "ci"
 status = "verify"
 dir = "."
-entrypoint = ["python3", "solve-ci.py", "{url}"]
+entrypoint = ["python3", "solve-ci.py"]
