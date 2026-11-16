@@ -119,6 +119,17 @@ reference code). Dagger CLI v1.0.0-beta.27, module in `ci/` (Python SDK).
   category come from the README front-matter). `status`:
   `verify` (build + run solvers + assert flag), `build`, `manual`,
   `unsupported` (always give a `reason`). Schema: `ci/src/ci/models.py`.
+- Multi-container deploys: the primary `[service]` plus any `[[services]]`
+  sidecars all get a session-wide `with_hostname` (the sidecar's `name`, or
+  `[service].name`, default "target"), so services reach each other by name —
+  including a sidecar calling back to the primary. Do NOT try to bind the
+  primary into a sidecar: Dagger's content-addressed graph forbids the cycle.
+  The solver reaches the primary as `target` and each sidecar by its `name`.
+  Dagger health-checks every port the image EXPOSEs, so a stale `EXPOSE` that
+  doesn't match the serving port fails startup — fix the Dockerfile. Inter-
+  service traffic comes from Dagger's own 10.x network, not Docker's 172.x, so
+  an app IP allow-list may need a deploy-only widening (prefer an env knob that
+  defaults to the shipped list, like great-offers' `SMS_EXTRA_ALLOWED_IPS`).
 - `dagger check` runs everything; `dagger check -l --all` lists per-challenge
   checks; `dagger check --ci-build=<path>` / `--ci-verification=<path>`
   select one; `scripts/ci.sh` runs only what changed vs `main`.
