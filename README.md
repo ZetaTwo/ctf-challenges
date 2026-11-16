@@ -129,7 +129,7 @@ this table.
 | 2021 | Midnight Sun 2021 Finals | [secret-diary](events/2021/midnight-sun-finals/secret-diary/README.md) | web | unknown | verify |
 | 2021 | Säkerhets-SM 2021 Final | [Birthday Card](events/2021/sakerhets-sm-2021-final/pwn-birthday-card/README.md) | pwn | unknown | build |
 | 2021 | Säkerhets-SM 2021 Final | [The Big Bad Tables](events/2021/sakerhets-sm-2021-final/crypto-whitebox/README.md) | crypto | unknown | manual |
-| 2021 | Säkerhets-SM 2021 Kval | [Barad-dûr](events/2021/sakerhets-sm-2021-kval/rev-barad-dur/README.md) | rev | unknown | manual |
+| 2021 | Säkerhets-SM 2021 Kval | [Barad-dûr](events/2021/sakerhets-sm-2021-kval/rev-barad-dur/README.md) | rev | unknown | verify |
 | 2021 | Säkerhets-SM 2021 Kval | [Durins Dörrar](events/2021/sakerhets-sm-2021-kval/rev-durins-dorrar/README.md) | rev | unknown | manual |
 | 2021 | Säkerhets-SM 2021 Kval | [Gissa Talet](events/2021/sakerhets-sm-2021-kval/pwn-gissa-talet/README.md) | pwn | unknown | verify |
 | 2021 | Säkerhets-SM 2021 Kval | [Isengård](events/2021/sakerhets-sm-2021-kval/rev-isengard/README.md) | rev | unknown | manual |
@@ -168,27 +168,27 @@ this table.
 | 2024 | Säkerhets-SM 2024 Final | [XYZ: Part 1](events/2024/sakerhets-sm-2024-final/xyz1/README.md) | forensics | unknown | unsupported |
 | 2024 | Säkerhets-SM 2024 Final | [XYZ: Part 2](events/2024/sakerhets-sm-2024-final/xyz2/README.md) | rev | unknown | unsupported |
 | 2024 | Säkerhets-SM 2024 Kval | [Flag Generator](events/2024/sakerhets-sm-2024-kval/flag-generator/README.md) | rev | unknown | manual |
-| 2024 | Säkerhets-SM 2024 Kval | [Snakepit](events/2024/sakerhets-sm-2024-kval/snakepit/README.md) | rev | unknown | manual |
+| 2024 | Säkerhets-SM 2024 Kval | [Snakepit](events/2024/sakerhets-sm-2024-kval/snakepit/README.md) | rev | unknown | verify |
 | 2025 | LiveCTF 2025 Finals | [Hodl](events/2025/livectf-2025-finals/hodl/README.md) | rev | unknown | build |
 | 2025 | LiveCTF 2025 Finals | [Obf the Shelf](events/2025/livectf-2025-finals/obf-the-shelf/README.md) | rev | unknown | build |
 | 2025 | LiveCTF 2025 Finals | [Share Me](events/2025/livectf-2025-finals/share-me/README.md) | rev | unknown | build |
 | 2025 | LiveCTF 2025 Finals | [Try Harder](events/2025/livectf-2025-finals/try-harder/README.md) | rev | unknown | build |
 | 2025 | LiveCTF 2025 Quals | [ropably](events/2025/livectf-2025-quals/ropably/README.md) | rev | unknown | verify |
 | 2025 | SCSC 2025 Final | [JeanS](events/2025/scsc-2025-final/jeans/README.md) | rev | unknown | manual |
-| 2025 | SCSC 2025 Final | [Optimys](events/2025/scsc-2025-final/optimys/README.md) | rev | unknown | manual |
-| 2025 | Säkerhets-SM 2025 Final | [Crackme 2](events/2025/sakerhets-sm-2025-final/crackme2/README.md) | rev | easy | manual |
+| 2025 | SCSC 2025 Final | [Optimys](events/2025/scsc-2025-final/optimys/README.md) | rev | unknown | verify |
+| 2025 | Säkerhets-SM 2025 Final | [Crackme 2](events/2025/sakerhets-sm-2025-final/crackme2/README.md) | rev | easy | verify |
 | 2025 | Säkerhets-SM 2025 Final | [Premium Cryptor](events/2025/sakerhets-sm-2025-final/premium-cryptor/README.md) | pwn | easy | verify |
 | 2025 | Säkerhets-SM 2025 Kval | [Crackme 1](events/2025/sakerhets-sm-2025-kval/crackme1/README.md) | rev | unknown | manual |
 | 2025 | Säkerhets-SM 2025 Kval | [Great Offers](events/2025/sakerhets-sm-2025-kval/great-offers/README.md) | web | unknown | build |
 | 2025 | Säkerhets-SM 2025 Kval | [History Lesson](events/2025/sakerhets-sm-2025-kval/history-lesson/README.md) | pwn | unknown | build |
-| 2025 | Säkerhets-SM 2025 Kval | [Tricky Snake](events/2025/sakerhets-sm-2025-kval/tricky-snake/README.md) | rev | unknown | manual |
+| 2025 | Säkerhets-SM 2025 Kval | [Tricky Snake](events/2025/sakerhets-sm-2025-kval/tricky-snake/README.md) | rev | unknown | verify |
 | 2026 | SCSC 2026 Final | [Bark at the Moon](events/2026/scsc-2026-final/bark-at-the-moon/README.md) | rev | medium | verify |
 | 2026 | SCSC 2026 Final | [Pro Gamer 2](events/2026/scsc-2026-final/pro-gamer-2/README.md) | rev | unknown | unsupported |
 | 2026 | SCSC 2026 Final | [Split Brain](events/2026/scsc-2026-final/split-brain/README.md) | rev | unknown | manual |
 | 2026 | Säkerhets-SM 2026 Final | [CryptoFlex 3000](events/2026/sakerhets-sm-2026-final/cryptoflex/README.md) | crypto | medium | verify |
-| 2026 | Säkerhets-SM 2026 Final | [Fragmented](events/2026/sakerhets-sm-2026-final/fragmented/README.md) | rev | hard | manual |
+| 2026 | Säkerhets-SM 2026 Final | [Fragmented](events/2026/sakerhets-sm-2026-final/fragmented/README.md) | rev | hard | verify |
 | 2026 | Säkerhets-SM 2026 Final | [Pro Gamer](events/2026/sakerhets-sm-2026-final/pro-gamer/README.md) | rev | medium | unsupported |
-| 2026 | Säkerhets-SM 2026 Kval | [Character Generator](events/2026/sakerhets-sm-2026-kval/character-generator/README.md) | rev | medium | manual |
+| 2026 | Säkerhets-SM 2026 Kval | [Character Generator](events/2026/sakerhets-sm-2026-kval/character-generator/README.md) | rev | medium | verify |
 | 2026 | Säkerhets-SM 2026 Kval | [Crystal Ball](events/2026/sakerhets-sm-2026-kval/crystal-ball/README.md) | rev | medium | verify |
 | 2026 | Säkerhets-SM 2026 Kval | [Lottery](events/2026/sakerhets-sm-2026-kval/lottery/README.md) | rev | easy | build |
 | 2026 | Säkerhets-SM 2026 Kval | [Stacked](events/2026/sakerhets-sm-2026-kval/stacked/README.md) | rev | hard | verify |
