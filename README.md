@@ -101,10 +101,10 @@ this table.
 | 2016 | Säkerhets-SM 2016 | [Superhemliga klubben](events/2016/sakerhets-sm-2016/sqli/README.md) | web | easy | manual |
 | 2016 | Säkerhets-SM 2016 | [Unix för dummies](events/2016/sakerhets-sm-2016/grep/README.md) | misc | easy | manual |
 | 2018 | Midnight Sun 2018 Finals | [Blinder Pwn](events/2018/midnight-sun-finals/blinderpwn/README.md) | pwn | hard | verify |
-| 2018 | Midnight Sun 2018 Finals | [Crawling Code Creature](events/2018/midnight-sun-finals/creature/README.md) | rev | hard | manual |
+| 2018 | Midnight Sun 2018 Finals | [Crawling Code Creature](events/2018/midnight-sun-finals/creature/README.md) | rev | hard | verify |
 | 2018 | Midnight Sun 2018 Finals | [Encrypted ESPionage Equipment](events/2018/midnight-sun-finals/wifi-dga/README.md) | rev | hard | unsupported |
 | 2018 | Midnight Sun 2018 Quals | [blindpwn](events/2018/midnight-sun-quals/blindpwn/README.md) | pwn | easy | verify |
-| 2018 | Midnight Sun 2018 Quals | [diary](events/2018/midnight-sun-quals/diary/README.md) | forensics | easy | manual |
+| 2018 | Midnight Sun 2018 Quals | [diary](events/2018/midnight-sun-quals/diary/README.md) | forensics | easy | verify |
 | 2018 | Midnight Sun 2018 Quals | [whistleblower](events/2018/midnight-sun-quals/whistleblower/README.md) | crypto | medium | verify |
 | 2019 | Midnight Sun 2019 Finals | [Essay](events/2019/midnight-sun-finals/essay/README.md) | pwn | unknown | build |
 | 2019 | Midnight Sun 2019 Finals | [Essay V2](events/2019/midnight-sun-finals/essay2/README.md) | pwn | unknown | build |
