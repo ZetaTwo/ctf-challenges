@@ -163,7 +163,7 @@ this table.
 | 2024 | LiveCTF 2024 Finals | [Rather Susceptible Service](events/2024/livectf-2024-finals/rather-susceptible-service/README.md) | web | unknown | unsupported |
 | 2024 | LiveCTF 2024 Finals | [Something Rotten](events/2024/livectf-2024-finals/something-rotten/README.md) | misc | unknown | verify |
 | 2024 | LiveCTF 2024 Quals | [Durnk](events/2024/livectf-2024-quals/durnk/README.md) | pwn | unknown | build |
-| 2024 | Säkerhets-SM 2024 Final | [Eclipse](events/2024/sakerhets-sm-2024-final/eclipse/README.md) | rev | unknown | manual |
+| 2024 | Säkerhets-SM 2024 Final | [Eclipse](events/2024/sakerhets-sm-2024-final/eclipse/README.md) | rev | unknown | verify |
 | 2024 | Säkerhets-SM 2024 Final | [Phoning Home](events/2024/sakerhets-sm-2024-final/phoning-home/README.md) | forensics | unknown | unsupported |
 | 2024 | Säkerhets-SM 2024 Final | [XYZ: Part 1](events/2024/sakerhets-sm-2024-final/xyz1/README.md) | forensics | unknown | unsupported |
 | 2024 | Säkerhets-SM 2024 Final | [XYZ: Part 2](events/2024/sakerhets-sm-2024-final/xyz2/README.md) | rev | unknown | unsupported |
@@ -172,9 +172,9 @@ this table.
 | 2025 | LiveCTF 2025 Finals | [Hodl](events/2025/livectf-2025-finals/hodl/README.md) | rev | unknown | verify |
 | 2025 | LiveCTF 2025 Finals | [Obf the Shelf](events/2025/livectf-2025-finals/obf-the-shelf/README.md) | rev | unknown | build |
 | 2025 | LiveCTF 2025 Finals | [Share Me](events/2025/livectf-2025-finals/share-me/README.md) | rev | unknown | build |
-| 2025 | LiveCTF 2025 Finals | [Try Harder](events/2025/livectf-2025-finals/try-harder/README.md) | rev | unknown | build |
+| 2025 | LiveCTF 2025 Finals | [Try Harder](events/2025/livectf-2025-finals/try-harder/README.md) | rev | unknown | verify |
 | 2025 | LiveCTF 2025 Quals | [ropably](events/2025/livectf-2025-quals/ropably/README.md) | rev | unknown | verify |
-| 2025 | SCSC 2025 Final | [JeanS](events/2025/scsc-2025-final/jeans/README.md) | rev | unknown | manual |
+| 2025 | SCSC 2025 Final | [JeanS](events/2025/scsc-2025-final/jeans/README.md) | rev | unknown | verify |
 | 2025 | SCSC 2025 Final | [Optimys](events/2025/scsc-2025-final/optimys/README.md) | rev | unknown | verify |
 | 2025 | Säkerhets-SM 2025 Final | [Crackme 2](events/2025/sakerhets-sm-2025-final/crackme2/README.md) | rev | easy | verify |
 | 2025 | Säkerhets-SM 2025 Final | [Premium Cryptor](events/2025/sakerhets-sm-2025-final/premium-cryptor/README.md) | pwn | easy | verify |
