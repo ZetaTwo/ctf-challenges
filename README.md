@@ -93,7 +93,7 @@ this table.
 <!-- BEGIN CHALLENGE INDEX -->
 | Year | Event | Challenge | Category | Difficulty | CI |
 |---|---|---|---|---|---|
-| 2016 | Säkerhets-SM 2016 | [Huvud, axlar, knä & tå](events/2016/sakerhets-sm-2016/zip/README.md) | forensics | easy | manual |
+| 2016 | Säkerhets-SM 2016 | [Huvud, axlar, knä & tå](events/2016/sakerhets-sm-2016/zip/README.md) | forensics | easy | verify |
 | 2016 | Säkerhets-SM 2016 | [Mupparna](events/2016/sakerhets-sm-2016/cookie/README.md) | web | easy | manual |
 | 2016 | Säkerhets-SM 2016 | [Rock till Roll](events/2016/sakerhets-sm-2016/substitution/README.md) | crypto | easy | unsupported |
 | 2016 | Säkerhets-SM 2016 | [SSH för dummies](events/2016/sakerhets-sm-2016/ssh/README.md) | misc | easy | manual |
@@ -184,7 +184,7 @@ this table.
 | 2025 | Säkerhets-SM 2025 Kval | [Tricky Snake](events/2025/sakerhets-sm-2025-kval/tricky-snake/README.md) | rev | unknown | verify |
 | 2026 | SCSC 2026 Final | [Bark at the Moon](events/2026/scsc-2026-final/bark-at-the-moon/README.md) | rev | medium | verify |
 | 2026 | SCSC 2026 Final | [Pro Gamer 2](events/2026/scsc-2026-final/pro-gamer-2/README.md) | rev | unknown | unsupported |
-| 2026 | SCSC 2026 Final | [Split Brain](events/2026/scsc-2026-final/split-brain/README.md) | rev | unknown | manual |
+| 2026 | SCSC 2026 Final | [Split Brain](events/2026/scsc-2026-final/split-brain/README.md) | rev | unknown | verify |
 | 2026 | Säkerhets-SM 2026 Final | [CryptoFlex 3000](events/2026/sakerhets-sm-2026-final/cryptoflex/README.md) | crypto | medium | verify |
 | 2026 | Säkerhets-SM 2026 Final | [Fragmented](events/2026/sakerhets-sm-2026-final/fragmented/README.md) | rev | hard | verify |
 | 2026 | Säkerhets-SM 2026 Final | [Pro Gamer](events/2026/sakerhets-sm-2026-final/pro-gamer/README.md) | rev | medium | unsupported |
