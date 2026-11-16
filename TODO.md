@@ -3,3 +3,4 @@
 * Clean up binaries where applicable
 * Write history and context
 * Check for more events to include
+* Create build and test system
