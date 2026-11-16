@@ -1,5 +1,4 @@
-status = "build"
-reason = "solve-zetatwo.py is a local ASLR-off exploration script with hardcoded addresses, not a working remote exploit"
+status = "verify"
 archetype = "service"
 flag = "SSM{BirthdayBall00nsAndBirthd4yFlagz}"
 
@@ -16,5 +15,12 @@ files = ["container/birthday-card"]
 [[solvers]]
 name = "zetatwo"
 status = "manual"
+reason = "local ASLR-off exploration with a hardcoded PIE base"
 dir = "."
 entrypoint = ["python3", "solve-zetatwo.py"]
+
+[[solvers]]
+name = "ci"
+status = "verify"
+dir = "."
+entrypoint = ["python3", "solve-ci.py", "{host}", "{port}"]
