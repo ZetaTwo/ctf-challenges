@@ -156,6 +156,18 @@ reference code). Dagger CLI v1.0.0-beta.27, module in `ci/` (Python SDK).
   `./binary` checks), `".."` at the challenge root for a subdir solver
   reading `../src/...`. If the handout is generated (e.g. dr-evil's pcap),
   build it in a Dockerfile and use `handout.container_files`.
+- Build outputs (binaries, handout archives, generated scripts/images) are
+  not committed: the Dockerfile builds them and `handout.container_files`
+  exposes them (a service image keeps its handout under e.g. `/dist`, or
+  `/chroot/...` for nsjail images). Before deleting a committed output,
+  check the source really rebuilds it (rev-durins-dorrar's source does
+  not match its shipped binary) and that the solver does not hardcode
+  per-build values (eclipse's path and jeans' script order come from
+  unseeded randomness, so those stay committed). Pin toolchains and
+  upstream clones to what built the original (rustc nightly date from the
+  binary's strings, Zig from its LLD version, GitHub commits before the
+  event). A `manual`/`unsupported` challenge whose handout is buildable
+  gets `status = "build"` so CI builds it.
 - Solvers always get the player handout at `/handout` (handout.files plus
   image files, archives unpacked in place, e.g. LiveCTF
   `/handout/handout/challenge`); `handout_path` also places it where an
