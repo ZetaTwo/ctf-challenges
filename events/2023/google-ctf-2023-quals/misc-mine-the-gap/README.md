@@ -37,6 +37,7 @@ the wire structure and reverse-engineering the circuit.
 ## Files
 
 - `src/` — challenge source: circuit generator, Minesweeper client
-  (`minesweeper.py`), the generated board (`gameboard.txt`), and circuit
-  data files.
+  (`minesweeper.py`), and circuit data files. The `Dockerfile` generates the
+  board `gameboard.txt` handed out with `minesweeper.py` (CI builds it; not
+  committed; rebuilds byte-identical to the original).
 - `solution/` — author's writeup (`README.md`) and solve scripts.

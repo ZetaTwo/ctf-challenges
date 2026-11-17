@@ -24,4 +24,6 @@ original StarCraft (1.16.1) client via a custom map / EUD trigger.
 ## Files
 
 Original challenge source/handout files as committed to the organizer repo.
+The handout `starcraft1-dist.tgz` is packaged by `build-dist.sh` via the
+`Dockerfile` (CI builds it; not committed).
 See `INSTRUCTIONS.md` for the original challenge-setup notes.

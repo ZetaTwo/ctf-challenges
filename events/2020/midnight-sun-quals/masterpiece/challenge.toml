@@ -1,7 +1,13 @@
-status = "manual"
-reason = "solve.py extracts an image from a SNES savestate; the flag is read off the picture"
+status = "build"
+reason = "only the handout is built: solve.py extracts an image from a SNES savestate and the flag is read off the picture"
 archetype = "offline"
 flag = "midnight{ITS_A_ME_FLAG_IN_THE_A_GAME}"
+
+[build]
+context = "."
+
+[handout]
+container_files = ["/build/masterpiece-dist.tgz"]
 
 [[solvers]]
 name = "solve"

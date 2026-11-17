@@ -23,3 +23,6 @@ Midnight Sun CTF 2020 Quals. Handout: `masterpiece-dist.tgz`.
 ## Files
 
 Original challenge source/handout files as committed to the organizer repo.
+The handout `masterpiece-dist.tgz` is built by the `Dockerfile` with
+`build.sh` (CI builds it; not committed; the savestate rebuilds identical
+to the original).

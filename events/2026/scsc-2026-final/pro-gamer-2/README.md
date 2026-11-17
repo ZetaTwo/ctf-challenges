@@ -25,8 +25,10 @@ like mGBA.
 ## Files
 
 - `src/`, `include/` — challenge source (built with GBDK).
-- `challenge.gb` — the compiled ROM handed to contestants.
-- `gen_flag.py` — flag/data generation script.
+- `gen_flag.py` — generates the flag tables in `include/` (`make gen`).
+- `Dockerfile` — builds the ROM `challenge.gb` handed to contestants with
+  GBDK-2020 4.5.0 (CI builds it; not committed; rebuilds byte-identical to
+  the original).
 - `solve-aali.lua` — a tester's solve script (Lua, likely an mGBA script).
 - `ORIGINAL_README.md` — author's original dev notes (GBDK/mGBA download
   links), preserved as-is.

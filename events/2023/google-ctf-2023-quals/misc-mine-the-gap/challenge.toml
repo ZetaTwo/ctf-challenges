@@ -1,7 +1,14 @@
-status = "manual"
-reason = "solver writes a board file; flag needs the minesweeper validator run on it"
+status = "build"
+reason = "only the handout is built; the solver writes a board file; flag needs the minesweeper validator run on it"
 archetype = "offline"
 flag = "CTF{d8675fca837faa20bc0f3a7ad10e9d2682fa0c35c40872938f1d45e5ed97ab27}"
+
+[build]
+context = "."
+
+[handout]
+files = ["src/minesweeper.py"]
+container_files = ["/build/gameboard.txt"]
 
 [[solvers]]
 # NOTE: other scripts: bits.py, dumb.py, solve3.py, solvez3.py

@@ -1,0 +1,6 @@
+challenge.gb
+*.map
+*.noi
+include/flag_data.h
+include/enc_flag_data.h
+include/wram_template.h

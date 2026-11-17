@@ -116,10 +116,10 @@ this table.
 | 2020 | Midnight Sun 2020 Finals | [Ocean's Shell](events/2020/midnight-sun-finals/oceans-shell/README.md) | crypto | unknown | verify |
 | 2020 | Midnight Sun 2020 Finals | [Pwn Maze](events/2020/midnight-sun-finals/pwn-maze/README.md) | pwn | unknown | build |
 | 2020 | Midnight Sun 2020 Quals | [MIDI Mania](events/2020/midnight-sun-quals/midimaker/README.md) | pwn | unknown | build |
-| 2020 | Midnight Sun 2020 Quals | [Starcraft](events/2020/midnight-sun-quals/starcraft/README.md) | pwn | unknown | unsupported |
+| 2020 | Midnight Sun 2020 Quals | [Starcraft](events/2020/midnight-sun-quals/starcraft/README.md) | pwn | unknown | build |
 | 2020 | Midnight Sun 2020 Quals | [Verifier](events/2020/midnight-sun-quals/verifier/README.md) | crypto | unknown | verify |
 | 2020 | Midnight Sun 2020 Quals | [Verifier 2](events/2020/midnight-sun-quals/verifier2/README.md) | crypto | unknown | verify |
-| 2020 | Midnight Sun 2020 Quals | [masterpiece](events/2020/midnight-sun-quals/masterpiece/README.md) | forensics | unknown | manual |
+| 2020 | Midnight Sun 2020 Quals | [masterpiece](events/2020/midnight-sun-quals/masterpiece/README.md) | forensics | unknown | build |
 | 2020 | Midnight Sun 2020 Quals | [pysonIVY](events/2020/midnight-sun-quals/python-obfuscation/README.md) | rev | unknown | manual |
 | 2020 | Säkerhets-SM 2020 | [Bit Snek](events/2020/sakerhets-sm-2020/bit-snek/README.md) | rev | unknown | verify |
 | 2020 | Säkerhets-SM 2020 | [Copy Protection Challenge](events/2020/sakerhets-sm-2020/copy-protection/README.md) | rev | unknown | build |
@@ -149,7 +149,7 @@ this table.
 | 2022 | Säkerhets-SM 2022 Kval | [Megahash](events/2022/sakerhets-sm-2022-kval/megahash/README.md) | rev | unknown | verify |
 | 2022 | Säkerhets-SM 2022 Kval | [Patience](events/2022/sakerhets-sm-2022-kval/patience/README.md) | forensics | easy | verify |
 | 2022 | Säkerhets-SM 2022 Kval | [Svinstian - Affischproblemet](events/2022/sakerhets-sm-2022-kval/svinstian/README.md) | crypto | easy | unsupported |
-| 2023 | Google CTF 2023 Quals | [Mine The Gap](events/2023/google-ctf-2023-quals/misc-mine-the-gap/README.md) | misc | unknown | manual |
+| 2023 | Google CTF 2023 Quals | [Mine The Gap](events/2023/google-ctf-2023-quals/misc-mine-the-gap/README.md) | misc | unknown | build |
 | 2023 | LiveCTF 2023 Finals | [The Way](events/2023/livectf-2023-finals/the-way/README.md) | rev | unknown | verify |
 | 2023 | LiveCTF 2023 Quals | [Cheese and Crackers](events/2023/livectf-2023-quals/cheese-and-crackers/README.md) | rev | unknown | verify |
 | 2023 | Säkerhets-SM 2023 Final | [Condolences](events/2023/sakerhets-sm-2023-final/congratulations/README.md) | rev | unknown | verify |
@@ -183,7 +183,7 @@ this table.
 | 2025 | Säkerhets-SM 2025 Kval | [History Lesson](events/2025/sakerhets-sm-2025-kval/history-lesson/README.md) | pwn | unknown | build |
 | 2025 | Säkerhets-SM 2025 Kval | [Tricky Snake](events/2025/sakerhets-sm-2025-kval/tricky-snake/README.md) | rev | unknown | verify |
 | 2026 | SCSC 2026 Final | [Bark at the Moon](events/2026/scsc-2026-final/bark-at-the-moon/README.md) | rev | medium | verify |
-| 2026 | SCSC 2026 Final | [Pro Gamer 2](events/2026/scsc-2026-final/pro-gamer-2/README.md) | rev | unknown | unsupported |
+| 2026 | SCSC 2026 Final | [Pro Gamer 2](events/2026/scsc-2026-final/pro-gamer-2/README.md) | rev | unknown | build |
 | 2026 | SCSC 2026 Final | [Split Brain](events/2026/scsc-2026-final/split-brain/README.md) | rev | unknown | verify |
 | 2026 | Säkerhets-SM 2026 Final | [CryptoFlex 3000](events/2026/sakerhets-sm-2026-final/cryptoflex/README.md) | crypto | medium | verify |
 | 2026 | Säkerhets-SM 2026 Final | [Fragmented](events/2026/sakerhets-sm-2026-final/fragmented/README.md) | rev | hard | verify |
