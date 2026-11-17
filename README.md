@@ -180,7 +180,7 @@ this table.
 | 2025 | Säkerhets-SM 2025 Final | [Premium Cryptor](events/2025/sakerhets-sm-2025-final/premium-cryptor/README.md) | pwn | easy | verify |
 | 2025 | Säkerhets-SM 2025 Kval | [Crackme 1](events/2025/sakerhets-sm-2025-kval/crackme1/README.md) | rev | unknown | verify |
 | 2025 | Säkerhets-SM 2025 Kval | [Great Offers](events/2025/sakerhets-sm-2025-kval/great-offers/README.md) | web | unknown | verify |
-| 2025 | Säkerhets-SM 2025 Kval | [History Lesson](events/2025/sakerhets-sm-2025-kval/history-lesson/README.md) | pwn | unknown | build |
+| 2025 | Säkerhets-SM 2025 Kval | [History Lesson](events/2025/sakerhets-sm-2025-kval/history-lesson/README.md) | pwn | unknown | verify |
 | 2025 | Säkerhets-SM 2025 Kval | [Tricky Snake](events/2025/sakerhets-sm-2025-kval/tricky-snake/README.md) | rev | unknown | verify |
 | 2026 | SCSC 2026 Final | [Bark at the Moon](events/2026/scsc-2026-final/bark-at-the-moon/README.md) | rev | medium | verify |
 | 2026 | SCSC 2026 Final | [Pro Gamer 2](events/2026/scsc-2026-final/pro-gamer-2/README.md) | rev | unknown | build |

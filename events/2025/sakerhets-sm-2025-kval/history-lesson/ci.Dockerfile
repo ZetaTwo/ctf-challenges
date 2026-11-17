@@ -51,9 +51,15 @@ COPY --from=build_fs_dist /build/initramfs.cpio.gz build/initramfs-dist.cpio.gz
 RUN zip -X /historylesson.zip src/01-wait4.patch src/init src/kernel.config src/run.sh dist/Makefile build/bzImage build/initramfs-dist.cpio.gz Dockerfile kernel.Dockerfile
 
 # Served image: as Dockerfile, with the server initramfs.
+# CI serving: nsjail in port mode runs run.sh (QEMU) per connection, instead
+# of the shipped pwn.red/jail. The jail needs cgroup delegation the Dagger
+# sandbox denies, and only sandboxes the outer process — the challenge's
+# isolation is the QEMU VM itself, which this keeps. The shipped Dockerfile is
+# the real (jailed, PoW) deploy. QEMU needs a large address space and many
+# fds/threads, so those rlimits are lifted.
 FROM debian:bookworm-slim AS app
 ARG DEBIAN_FRONTEND="noninteractive"
-RUN apt-get update && apt-get -y install qemu-system-x86
+RUN apt-get update && apt-get -y install qemu-system-x86 && rm -rf /var/lib/apt/lists/*
 WORKDIR /app/
 COPY src/run.sh ./run
 RUN chmod 755 ./run
@@ -61,8 +67,16 @@ RUN mkdir build
 COPY --from=build_fs_server /build/initramfs.cpio.gz ./build/initramfs.cpio.gz
 COPY --from=build_kernel /build/linux-6.11.7/arch/x86/boot/bzImage ./build/bzImage
 
-FROM pwn.red/jail
-COPY --from=app / /srv
+FROM ghcr.io/google/nsjail/nsjail:latest
+ARG DEBIAN_FRONTEND=noninteractive
+RUN apt-get update && apt-get install -y netcat-traditional && rm -rf /var/lib/apt/lists/*
+COPY --from=app / /chroot
 COPY --from=handout /historylesson.zip /historylesson.zip
-
-ENV JAIL_PORT=31337 JAIL_TIME=300 JAIL_CONNS=500 JAIL_CONNS_PER_IP=5 JAIL_PIDS=20 JAIL_MEM=300M JAIL_CPU=300 JAIL_POW=1500
+EXPOSE 31337
+ENTRYPOINT ["nsjail", "--port", "31337", "--chroot", "/chroot/", "--cwd", "/app", \
+            "--time_limit", "0", "--tmpfsmount", "/tmp", \
+            "--bindmount", "/dev/null", "--bindmount", "/dev/zero", \
+            "--bindmount", "/dev/random", "--bindmount", "/dev/urandom", \
+            "--rlimit_as", "max", "--rlimit_nofile", "max", "--rlimit_nproc", "max", \
+            "/app/run"]
+HEALTHCHECK --start-period=20s --start-interval=1s CMD nc -zv 127.0.0.1 31337 || exit 1

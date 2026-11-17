@@ -33,9 +33,13 @@ covered by that repo's Apache 2.0 license (see `LICENSE`).
   of the handout).
 - `ci.Dockerfile` — CI build: the kernel and initramfs archives (`build/`
   in the Makefile flow), the handout `historylesson.zip`, and the served
-  image. None of these outputs are committed.
+  image. It serves the VM under nsjail (no proof-of-work) instead of the
+  shipped pwn.red/jail. None of these outputs are committed.
 - `dist/` — packaging Makefile for the handout.
-- `solve-zetatwo/`, `solve-ntomsic.py` — solve scripts.
+- `solve-ci.py` — CI solver: triggers the wait4 uid-overwrite bug for a root
+  shell in the VM and reads the flag.
+- `solve-zetatwo/`, `solve-ntomsic.py` — the authors' solve scripts (need a
+  PoW client for the live deploy).
 - `LICENSE` — Apache 2.0 license (inherited from the borrowed potluckctf
   challenge).
 - `challenge.yml` — challenge metadata (author, flag, deployment config).
