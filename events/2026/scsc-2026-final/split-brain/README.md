@@ -31,5 +31,7 @@ the flag.
 - `assembler.py` — assembler for the custom ISA.
 - `ARCHITECTURE.md`, `GUIDE.md` — author's own architecture spec and
   challenge writeup.
-- `build/split-brain` — the compiled binary handed to contestants.
+- `Makefile`, `Dockerfile` — build the binary `build/split-brain` handed to
+  contestants with the original toolchain (Rust nightly-2026-01-28); CI
+  builds it, not committed.
 - `challenge.yml` — challenge metadata (author, flag, deployment config).

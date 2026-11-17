@@ -3,7 +3,7 @@ flag.enc: challenge flag.txt
 	./challenge < flag.txt > flag.enc
 
 challenge: challenge.cpp parameters.cpp
-	clang++ -march=native -s -O3 -Wall -Wpedantic -o $@ $^
+	clang++ -march=x86-64-v3 -s -O3 -Wall -Wpedantic -o $@ $^
 
 challenge-dbg: challenge.cpp parameters.cpp
 	clang++ -march=native -g -DDEBUG -Wall -Wpedantic -o $@ $^

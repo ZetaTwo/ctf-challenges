@@ -28,6 +28,7 @@ decompiling again.
 
 - `challenge.c`, `obfuscate.py`, `generate-flag.py`, `build.sh` —
   challenge source and build files.
-- `cemetery` — the compiled binary handed to contestants.
+- `Dockerfile` — builds the binary `cemetery` handed to contestants (not
+  committed; CI builds it from the source above).
 - `ORIGINAL_README.md` — author's original problem statement and
   solution notes (Swedish), preserved as-is.

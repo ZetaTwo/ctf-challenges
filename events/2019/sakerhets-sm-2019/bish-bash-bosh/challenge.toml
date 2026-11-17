@@ -2,8 +2,11 @@ status = "verify"
 archetype = "offline"
 flag = "SSM{b1ng0_b@ng0_BONGO_sn34ky_b34ky_l1k3}"
 
+[build]
+context = "."
+
 [handout]
-files = ["bishbashbosh"]
+container_files = ["/build/bishbashbosh"]
 
 [[solvers]]
 # Consistency check: the binary accepts the documented flag passed as argv.

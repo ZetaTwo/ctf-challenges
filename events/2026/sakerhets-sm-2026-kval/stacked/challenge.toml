@@ -2,8 +2,11 @@ status = "verify"
 archetype = "offline"
 flag = "SSM{stack_em_h1gh}"
 
+[build]
+context = "."
+
 [handout]
-files = ["challenge"]
+container_files = ["/build/challenge"]
 
 [[solvers]]
 name = "validate"

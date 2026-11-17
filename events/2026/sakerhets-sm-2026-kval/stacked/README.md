@@ -21,10 +21,11 @@ A hard reversing crackme centered on stack manipulation (flag hint:
 
 ## Files
 
-- `program.c`, `program.h`, `challenge.c`, `Makefile` — challenge source
-  and build files.
-- `challenge` — the compiled binary handed to contestants.
-- `generate.py` — build/generation script.
+- `challenge.c`, `Makefile` — challenge source and build files.
+- `Dockerfile` — builds the binary `challenge` handed to contestants (not
+  committed; CI builds it from the source above).
+- `generate.py` — generates the stack program `program.{c,h}` (seeded, run
+  by the Makefile).
 - `GUIDE.md` — author's own challenge writeup.
 - `validate.sh` — deployment validation script.
 - `challenge.yml` — challenge metadata (author, flag, deployment config).

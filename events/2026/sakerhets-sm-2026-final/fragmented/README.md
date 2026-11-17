@@ -30,7 +30,9 @@ via `generator.c` into the final binary.
 - `src/main.rs`, `Cargo.toml`/`.lock`, `.cargo/config.toml` — the Rust
   component.
 - `generator.c`, `Makefile` — build/assembly files.
-- `build/fragmented` — the compiled binary handed to contestants.
+- `Dockerfile` — builds the binary `build/fragmented` handed to
+  contestants with the original toolchains (Rust nightly-2026-02-07,
+  wasmtime 41.0.3); CI builds it, not committed.
 - `GUIDE.md` — author's own challenge writeup.
 - `validate.sh` — deployment validation script.
 - `challenge.yml` — challenge metadata (author, flag, deployment config).

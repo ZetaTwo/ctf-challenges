@@ -2,8 +2,11 @@ status = "verify"
 archetype = "offline"
 flag = "SSM{D0wn_th3_ro4d_1_go!}"
 
+[build]
+context = "."
+
 [handout]
-files = ["recursive"]
+container_files = ["/build/recursive"]
 
 [[solvers]]
 # Consistency check: the binary accepts the documented flag (full recovery

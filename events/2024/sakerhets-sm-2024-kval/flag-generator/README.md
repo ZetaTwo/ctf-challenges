@@ -27,8 +27,10 @@ reasonable time.
 
 ## Files
 
-- `challenge.c`, `flag.c`, `encryptor.c`, `fib.c`, `fib-ref.c`, `Makefile`
-  — challenge source and build files.
-- `flag-generator` — the compiled binary handed to contestants.
+- `challenge.c`, `encryptor.c`, `fib.c`, `fib-ref.c`, `Makefile` —
+  challenge source and build files (`encryptor` emits the encrypted flag as
+  `flag.c` during the build).
+- `Dockerfile` — builds the binary `flag-generator` handed to contestants (not
+  committed; CI builds it from the source above).
 - `tester.c` — author's test harness.
 - `challenge.yml` — challenge metadata (author, flag, deployment config).

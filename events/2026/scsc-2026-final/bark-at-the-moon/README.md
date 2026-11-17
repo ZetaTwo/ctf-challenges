@@ -27,7 +27,8 @@ RC4 usage, and inverting the whole chain to compute the flag.
 
 - `src/` — challenge source (`challenge.c`/`.lua`, `rc4.c`/`.h`,
   `hex.c`/`.h`), `Makefile`, `generate.py`.
-- `challenge` — the compiled binary handed to contestants.
+- `Dockerfile` — builds the binary `challenge` handed to contestants (Lua
+  5.5.0 + luamin; CI builds it, not committed).
 - `GUIDE.md` — author's own challenge writeup (category, difficulty,
   intended solution).
 - `validate.sh` — deployment validation script.

@@ -9,7 +9,7 @@ import shutil
 import subprocess
 import time
 
-binary = shutil.copy("/handout/build/split-brain", "/tmp/split-brain")
+binary = shutil.copy("/handout/split-brain", "/tmp/split-brain")
 subprocess.run(["chmod", "+x", binary], check=True)
 
 FLAG = b"SCSC{1nsan3_iN_th3_Split_brainz}\n"

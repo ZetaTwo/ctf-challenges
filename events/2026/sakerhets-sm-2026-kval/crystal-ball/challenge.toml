@@ -2,8 +2,11 @@ status = "verify"
 archetype = "offline"
 flag = "SSM{I_see_3ndless_gl0ry}"
 
+[build]
+context = "."
+
 [handout]
-files = ["crystal-ball"]
+container_files = ["/build/crystal-ball"]
 
 [[solvers]]
 name = "validate"

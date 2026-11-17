@@ -24,7 +24,8 @@ fortune-telling theme.
 
 - `crystal-ball.cpp`, `keygen.cpp`, `keygen.hpp`, `Makefile` — challenge
   source and build files.
-- `crystal-ball` — the compiled binary handed to contestants.
+- `Dockerfile` — builds the binary `crystal-ball` handed to contestants (not
+  committed; CI builds it from the source above).
 - `GUIDE.md` — author's own challenge writeup.
 - `validate.sh` — deployment validation script.
 - `challenge.yml` — challenge metadata (author, flag, deployment config).

@@ -2,8 +2,11 @@ status = "verify"
 archetype = "offline"
 flag = "SSM{angr_l3ads_t0_the_darK_s1d3}"
 
+[build]
+context = "."
+
 [handout]
-files = ["cemetery"]
+container_files = ["/build/cemetery"]
 
 [[solvers]]
 # The intended solve is symbolic execution (angr); as a consistency check the

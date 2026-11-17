@@ -2,8 +2,11 @@ status = "verify"
 archetype = "offline"
 flag = "SSM{g0tt4_go_r33333l_f4zt!}"
 
+[build]
+context = "."
+
 [handout]
-files = ["flag-generator"]
+container_files = ["/build/flag-generator"]
 
 [[solvers]]
 name = "flag"

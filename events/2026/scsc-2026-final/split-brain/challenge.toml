@@ -2,8 +2,11 @@ status = "verify"
 archetype = "offline"
 flag = "SCSC{1nsan3_iN_th3_Split_brainz}"
 
+[build]
+context = "."
+
 [handout]
-files = ["build/split-brain"]
+container_files = ["/build/build/split-brain"]
 
 [[solvers]]
 name = "flag"

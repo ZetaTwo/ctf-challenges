@@ -24,6 +24,7 @@ notes.
 ## Files
 
 - `bishbashbosh.c`, `build.sh` — challenge source and build script.
-- `bishbashbosh` — the compiled binary handed to contestants.
+- `Dockerfile` — builds the binary `bishbashbosh` handed to contestants (not
+  committed; CI builds it from the source above).
 - `ORIGINAL_README.md` — author's original problem statement and
   solution notes (Swedish), preserved as-is.

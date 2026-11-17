@@ -2,8 +2,11 @@ status = "verify"
 archetype = "offline"
 flag = "SCSC{Lua_is_v3ry_e4sy_t0_Emb3d}"
 
+[build]
+context = "."
+
 [handout]
-files = ["challenge"]
+container_files = ["/build/challenge"]
 
 [[solvers]]
 name = "validate"

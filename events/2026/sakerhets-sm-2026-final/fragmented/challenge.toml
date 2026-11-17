@@ -3,14 +3,17 @@ archetype = "offline"
 # challenge.yml says eXcit1inG, but the checker only accepts eXcit1nG (as in validate.sh).
 flag = "SSM{eXcit1nG_0x1de_and_WASMT1M3}"
 
+[build]
+context = "."
+
 [handout]
-files = ["build/fragmented"]
+container_files = ["/build/build/fragmented"]
 
 [[solvers]]
 name = "validate"
 status = "verify"
 dir = "."
 files = ["validate.sh"]
-handout_path = "."
+handout_path = "build"
 entrypoint = ["bash", "validate.sh"]
 expect = "Flag: Correct!"

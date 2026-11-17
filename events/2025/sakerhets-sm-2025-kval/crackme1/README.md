@@ -26,5 +26,6 @@ Final stage.
 
 - `src/crackme.c`, `src/generate.py`, `Makefile` — challenge source and
   build files.
-- `crackme1` — the compiled binary handed to contestants.
+- `Dockerfile` — builds the binary `crackme1` handed to contestants (not
+  committed; CI builds it from the source above).
 - `challenge.yml` — challenge metadata (author, flag, deployment config).

@@ -28,8 +28,11 @@ central to the intended solve.
 
 ## Files
 
-- `challenge.cpp`, `parameters.cpp`/`.hpp`, `Makefile`, `generate.py` —
-  challenge source and build files.
-- `challenge`, `flag.enc` — files handed to contestants.
+- `challenge.cpp`, `parameters.hpp`, `Makefile`, `generate.py`,
+  `Dockerfile` — challenge source and build files. The build generates
+  `parameters.cpp` (seeded) and the handout `challenge` + `flag.enc`
+  (not committed; `flag.enc` rebuilds byte-identical to the original). The
+  Makefile's `-march=native` is pinned to `x86-64-v3` (AVX2), matching the
+  original binary's instruction set.
 - `solve-zetatwo.py` — author's own solve script.
 - `challenge.yml` — challenge metadata (author, flag, deployment config).

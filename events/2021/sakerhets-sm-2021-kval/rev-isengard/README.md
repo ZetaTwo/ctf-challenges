@@ -26,6 +26,7 @@ and [Durin's Doors](../rev-durins-dorrar/README.md)).
 
 - `saruman.c`, `generate.py`, `Makefile` — challenge source and build
   files.
-- `saruman` — the compiled binary handed to contestants.
+- `Dockerfile` — builds the binary `saruman` handed to contestants (not
+  committed; CI builds it from the source above).
 - `solution.md` — author's solution notes.
 - `challenge.yml` — challenge metadata (author, flag, deployment config).

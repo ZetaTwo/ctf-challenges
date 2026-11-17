@@ -2,8 +2,11 @@ status = "verify"
 archetype = "offline"
 flag = "SNHT{what_vector_victor_https://www.youtube.com/watch?v=fVq4_HhBK8Y}"
 
+[build]
+context = "."
+
 [handout]
-files = ["challenge", "flag.enc"]
+container_files = ["/build/challenge", "/build/flag.enc"]
 
 [[solvers]]
 name = "zetatwo"

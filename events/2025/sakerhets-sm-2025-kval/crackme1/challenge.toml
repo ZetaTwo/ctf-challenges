@@ -2,8 +2,11 @@ status = "verify"
 archetype = "offline"
 flag = "SSM{k33ping_1t_iN_mY_m3morY}"
 
+[build]
+context = "."
+
 [handout]
-files = ["crackme1"]
+container_files = ["/build/crackme1"]
 
 [[solvers]]
 # Consistency check: the binary accepts the documented flag (full recovery

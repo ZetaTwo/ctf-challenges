@@ -8,3 +8,4 @@ src/bytecode-min.h
 *.min.lua
 
 node_modules/
+challenge

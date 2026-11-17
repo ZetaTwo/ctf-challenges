@@ -28,6 +28,7 @@ Doors](../rev-durins-dorrar/README.md)).
 
 - `witch_king_of_angmar.c`, `generate.py`, `Makefile` — challenge source
   and build files.
-- `witch_king_of_angmar` — the compiled binary handed to contestants.
+- `Dockerfile` — builds the binary `witch_king_of_angmar` handed to contestants (not
+  committed; CI builds it from the source above).
 - `solve.py`, `solution.md` — author's solve script and solution notes.
 - `challenge.yml` — challenge metadata (author, flag, deployment config).

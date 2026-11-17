@@ -28,5 +28,6 @@ central to the intended solve.
 
 - `src/main.zig`, `build.zig`, `Makefile` — challenge source and build
   files.
-- `recursive` — the compiled binary handed to contestants.
+- `Dockerfile` — builds the binary `recursive` handed to contestants with
+  Zig 0.9.1 (CI builds it; not committed).
 - `challenge.yml` — challenge metadata (author, flag, deployment config).

@@ -18,7 +18,7 @@ src/challenge.min.luac: src/challenge.min.lua
 	lua-5.5.0/src/luac -o $@ $<
 
 src/challenge.min.lua: node_modules/luamin/bin/luamin src/challenge.lua
-	node_modules/luamin/bin/luamin --file src/challenge.lua > src/challenge.min.lua
+	node_modules/luamin/bin/luamin -c < src/challenge.lua > src/challenge.min.lua
 
 src/challenge.luac: src/challenge.lua
 	lua-5.5.0/src/luac -o $@ $<

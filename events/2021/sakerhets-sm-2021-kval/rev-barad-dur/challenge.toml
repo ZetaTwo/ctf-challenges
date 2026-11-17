@@ -2,8 +2,11 @@ status = "verify"
 archetype = "offline"
 flag = "SSM{I_4m_n0_mAn!!}"
 
+[build]
+context = "."
+
 [handout]
-files = ["witch_king_of_angmar"]
+container_files = ["/build/witch_king_of_angmar"]
 
 [[solvers]]
 name = "solve"
