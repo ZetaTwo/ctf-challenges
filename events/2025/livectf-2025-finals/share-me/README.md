@@ -28,5 +28,7 @@ the thing to double-check.
 ## Files
 
 - `challenge/` — challenge source and build files.
-- `solution-glenns/` — solve script/notes (includes a vendored RustCrypto
-  `sha2` crate used to reimplement the modified hash).
+- `solution-glenns/` — the offline reversing tool (`carls_crypto_bs/`, a
+  Rust brute-forcer with a vendored RustCrypto `sha2` crate for the modified
+  hash) and `solve-ci.py`, the CI solver that submits the recovered flag and
+  runs `./submitter` in the shell the server drops.
