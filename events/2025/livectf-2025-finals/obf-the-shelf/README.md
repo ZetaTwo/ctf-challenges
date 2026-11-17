@@ -27,4 +27,7 @@ counting is the intended solve path.
 ## Files
 
 - `challenge/` — challenge source and build files.
-- `solution-glenns/` — solve script/notes.
+- `solution-glenns/` — `solve.py`, a tester's dynamic recovery (times wine
+  runs of patched binaries), and `solve-ci.py`, the CI solver that recovers
+  the same flag from check.c's invertible per-byte tests, submits it, and
+  runs `./submitter` in the shell the server drops.
