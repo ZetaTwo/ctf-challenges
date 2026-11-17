@@ -11,6 +11,7 @@ files = ["crackme1"]
 name = "flag"
 status = "verify"
 dir = "."
+handout_path = "."
 entrypoint = ["./crackme1"]
 stdin = "SSM{k33ping_1t_iN_mY_m3morY}\n"
 expect = "Correct! Congratulations!"

@@ -10,5 +10,7 @@ files = ["build/fragmented"]
 name = "validate"
 status = "verify"
 dir = "."
+files = ["validate.sh"]
+handout_path = "."
 entrypoint = ["bash", "validate.sh"]
 expect = "Flag: Correct!"

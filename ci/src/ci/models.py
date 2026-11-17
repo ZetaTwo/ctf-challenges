@@ -6,6 +6,7 @@ challenge README front-matter; challenge.toml only carries CI settings.
 
 from __future__ import annotations
 
+import posixpath
 import re
 import tomllib
 from dataclasses import dataclass, field
@@ -79,7 +80,11 @@ class SolverConfig:
     name: str
     status: str = "manual"
     reason: str = ""
+    # Mounted at /work/<dir>: the whole dir, or only `files` (relative to dir)
+    # when given. A solver at the challenge root (dir ".") gets only its
+    # `files`, so the flag and non-handout source never reach it.
     dir: str = "."
+    files: list[str] = field(default_factory=list)
     entrypoint: list[str] = field(default_factory=list)
     image: str = ""
     # Registry image to run the solver in, instead of the shared base.
@@ -248,6 +253,7 @@ def parse_challenge(manifest: str, readme: str, path: str) -> ChallengeSpec:
             status=_choice(str(raw.get("status", "manual")), SOLVER_STATUSES, f"{where}: solvers.{name}.status"),
             reason=str(raw.get("reason", "")),
             dir=str(raw.get("dir", ".")),
+            files=[str(f) for f in raw.get("files", [])],
             entrypoint=[str(a) for a in raw.get("entrypoint", [])],
             image=str(raw.get("image", "")),
             base_image=str(raw.get("base_image", "")),
@@ -263,6 +269,11 @@ def parse_challenge(manifest: str, readme: str, path: str) -> ChallengeSpec:
             handout_path=str(raw.get("handout_path", "")),
             retries=int(raw.get("retries", 1)),
         )
+        for rel in [solver.dir, *solver.files]:
+            if posixpath.isabs(rel) or posixpath.normpath(rel).startswith(".."):
+                raise ManifestError(f"{where}: solver {name}: {rel!r} must be inside the challenge directory")
+        if solver.image and posixpath.dirname(posixpath.normpath(solver.image)) in ("", "."):
+            raise ManifestError(f"{where}: solver {name}: image must be in a subdirectory (its build context)")
         if solver.image and solver.base_image:
             raise ManifestError(f"{where}: solver {name}: set image or base_image, not both")
         if solver.status == "verify" and not solver.entrypoint:

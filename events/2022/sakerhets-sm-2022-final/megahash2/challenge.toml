@@ -9,6 +9,7 @@ context = "container"
 name = "solution"
 status = "verify"
 dir = "."
+files = ["solution.js"]
 entrypoint = ["node", "solution.js"]
 base_image = "node:22-slim"
 

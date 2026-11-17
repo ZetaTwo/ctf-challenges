@@ -11,6 +11,7 @@ files = ["saruman"]
 name = "flag"
 status = "verify"
 dir = "."
+handout_path = "."
 entrypoint = ["./saruman"]
 stdin = "SSM{Y0ur_staff_1s_br0ken!}\n"
 expect = "*gasp*"

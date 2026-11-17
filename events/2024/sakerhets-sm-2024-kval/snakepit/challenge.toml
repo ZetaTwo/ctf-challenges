@@ -9,4 +9,5 @@ files = ["challenge.py"]
 name = "ntomsic"
 status = "verify"
 dir = "."
+files = ["solve-ntomsic.py"]
 entrypoint = ["python3", "solve-ntomsic.py"]

@@ -9,4 +9,5 @@ files = ["tricky.py"]
 name = "mosu"
 status = "verify"
 dir = "."
+files = ["solve-mosu.py"]
 entrypoint = ["python3", "solve-mosu.py"]

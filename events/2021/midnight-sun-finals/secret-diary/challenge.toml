@@ -13,4 +13,5 @@ protocol = "http"
 name = "dev"
 status = "verify"
 dir = "dev"
+files = ["solution.py"]
 entrypoint = ["python3", "solution.py", "{url}"]

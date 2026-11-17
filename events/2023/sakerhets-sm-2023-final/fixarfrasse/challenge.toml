@@ -17,4 +17,6 @@ files = ["src/vuln/index.php"]
 name = "zetatwo"
 status = "verify"
 dir = "solve-zetatwo"
+# solve.py reads ../src/vuln/index.php (the handout).
+handout_path = ".."
 entrypoint = ["python3", "solve.py", "{url}"]

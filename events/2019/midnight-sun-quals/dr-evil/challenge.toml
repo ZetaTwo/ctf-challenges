@@ -2,9 +2,14 @@ status = "verify"
 archetype = "offline"
 flag = "midnight{1_Milli0n_evil_b1tz!}"
 
+[build]
+context = "."
+
+[handout]
+container_files = ["/drevil.tgz"]
+
 [[solvers]]
 name = "default"
 status = "verify"
 dir = "solution"
-# Regenerate the handout pcap from src/ (build.sh), then decode it.
-entrypoint = ["sh", "-c", "rm -f result.txt output.pcap && (cd ../src && rm -f output.pcap && python3 process.py) && mv ../src/output.pcap . && python3 solve.py && cat result.txt"]
+entrypoint = ["sh", "-c", "rm -f result.txt && cp /handout/dr-evil.pcap output.pcap && python3 solve.py && cat result.txt"]

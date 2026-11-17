@@ -18,4 +18,5 @@ context = "attacker"
 name = "ci"
 status = "verify"
 dir = "."
+files = ["solve-ci.py"]
 entrypoint = ["python3", "solve-ci.py", "{url}"]

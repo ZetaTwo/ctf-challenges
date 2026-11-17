@@ -13,6 +13,7 @@ protocol = "tcp"
 name = "solve"
 status = "verify"
 dir = "."
+files = ["solve.py"]
 entrypoint = ["python3", "solve.py", "{host}", "{port}"]
 
 [[solvers]]

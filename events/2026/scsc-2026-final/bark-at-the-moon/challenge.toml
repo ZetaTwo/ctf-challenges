@@ -9,5 +9,7 @@ files = ["challenge"]
 name = "validate"
 status = "verify"
 dir = "."
+files = ["validate.sh"]
+handout_path = "."
 entrypoint = ["sh", "validate.sh"]
 expect = "correct..."

@@ -9,4 +9,6 @@ files = ["character.py"]
 name = "validate"
 status = "verify"
 dir = "."
+files = ["validate.sh"]
+handout_path = "."
 entrypoint = ["bash", "validate.sh"]

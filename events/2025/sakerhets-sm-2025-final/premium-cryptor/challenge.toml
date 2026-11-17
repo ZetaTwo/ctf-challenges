@@ -17,6 +17,7 @@ files = ["container/chall", "challenge.c"]
 name = "ntomsic"
 status = "verify"
 dir = "."
+files = ["solve-ntomsic.py"]
 entrypoint = ["python3", "solve-ntomsic.py", "{host}", "{port}"]
 
 [[solvers]]

@@ -9,4 +9,5 @@ files = ["creature"]
 name = "flag"
 status = "verify"
 dir = "."
+files = ["solve-ci.py"]
 entrypoint = ["python3", "solve-ci.py"]

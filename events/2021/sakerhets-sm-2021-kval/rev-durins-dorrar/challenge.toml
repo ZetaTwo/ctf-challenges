@@ -11,6 +11,7 @@ files = ["speak_friend_and_enter"]
 name = "flag"
 status = "verify"
 dir = "."
+handout_path = "."
 entrypoint = ["./speak_friend_and_enter"]
 stdin = "SSM{Annon_edhellen_edro_hi_ammen_m3llon}\n"
 expect = "The doors open!"

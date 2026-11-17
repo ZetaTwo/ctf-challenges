@@ -13,4 +13,5 @@ protocol = "tcp"
 name = "ci"
 status = "verify"
 dir = "."
+files = ["solve-ci.py"]
 entrypoint = ["python3", "solve-ci.py", "{host}", "{port}"]

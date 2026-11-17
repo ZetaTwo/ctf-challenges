@@ -12,4 +12,5 @@ container_files = ["/passwords.txt"]
 name = "flag"
 status = "verify"
 dir = "."
+files = ["solve-ci.py"]
 entrypoint = ["python3", "solve-ci.py"]

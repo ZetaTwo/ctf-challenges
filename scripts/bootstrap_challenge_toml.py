@@ -238,7 +238,7 @@ class Draft:
         for p in sorted(self.dir.iterdir()):
             if p.is_file() and SOLVER_FILE_RE.match(p.name):
                 name = re.sub(r"^(solve|solution|exploit)[-_]?", "", p.stem) or p.stem
-                self.solvers.append({"name": name, "dir": ".", "entrypoint": entry_for(p)})
+                self.solvers.append({"name": name, "dir": ".", "files": [p.name], "entrypoint": entry_for(p)})
             elif p.is_dir() and SOLVER_DIR_RE.match(p.name):
                 scripts = [s for s in sorted(p.iterdir()) if s.is_file() and s.suffix in INTERPRETERS]
                 preferred = [s for s in scripts if SOLVER_FILE_RE.match(s.name)]
@@ -299,6 +299,8 @@ class Draft:
             out.append(f"name = {toml_str(s['name'])}")
             out.append('status = "manual"')
             out.append(f"dir = {toml_str(s['dir'])}")
+            if "files" in s:
+                out.append(f"files = {toml_value(s['files'])}")
             out.append(f"entrypoint = {toml_value(s['entrypoint'])}")
             if "image" in s:
                 out.append(f"image = {toml_str(s['image'])}")

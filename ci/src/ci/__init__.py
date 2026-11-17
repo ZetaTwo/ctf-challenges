@@ -178,6 +178,16 @@ class Runner:
             return core().container().from_(solver.base_image)
         return self.root.directory(SOLVER_BASE).docker_build()
 
+    def solver_files(self, solver: SolverConfig) -> Directory:
+        """The solver's own files; never the whole challenge directory."""
+        src = self.source.directory(solver.dir)
+        if not solver.files and solver.dir not in ("", "."):
+            return src
+        out = core().directory()
+        for f in solver.files:
+            out = out.with_file(f, src.file(f))
+        return out
+
     async def handout(self) -> Directory:
         """The files players get: handout.files plus files from the image."""
         spec = self.spec
@@ -243,7 +253,7 @@ class Runner:
         spec = self.spec
         values = self._template(solver)
         workdir = posixpath.normpath(f"{CHALLENGE_MOUNT}/{solver.dir}")
-        ctr = self.solver_image(solver).with_directory(CHALLENGE_MOUNT, self.source).with_workdir(workdir)
+        ctr = self.solver_image(solver).with_directory(workdir, self.solver_files(solver)).with_workdir(workdir)
         if nonce:
             ctr = ctr.with_env_variable("CI_ATTEMPT", nonce)
         if spec.archetype == "service":

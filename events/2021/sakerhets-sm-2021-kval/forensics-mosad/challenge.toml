@@ -9,6 +9,7 @@ files = ["mosad.png"]
 name = "image"
 status = "verify"
 dir = "."
+files = ["solve-ci.py"]
 entrypoint = ["python3", "solve-ci.py"]
 # The flag is read off the recovered image; assert the decoded pixels' hash.
 expect = "d2ec1ed3f673789bd9798c129d8335ace7c3711cb4f676fab7f5e146370de62f"

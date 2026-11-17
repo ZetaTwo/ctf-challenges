@@ -10,5 +10,6 @@ files = ["bishbashbosh"]
 name = "flag"
 status = "verify"
 dir = "."
+handout_path = "."
 entrypoint = ["./bishbashbosh", "SSM{b1ng0_b@ng0_BONGO_sn34ky_b34ky_l1k3}"]
 expect = "YES! We are sneaky beaky like."

@@ -9,5 +9,7 @@ files = ["crystal-ball"]
 name = "validate"
 status = "verify"
 dir = "."
+files = ["validate.sh"]
+handout_path = "."
 entrypoint = ["sh", "validate.sh"]
 expect = "Yes! That's it!"

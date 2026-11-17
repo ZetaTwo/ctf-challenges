@@ -9,6 +9,7 @@ files = ["patience.gif"]
 name = "frames"
 status = "verify"
 dir = "."
+files = ["solve-ci.py"]
 entrypoint = ["python3", "solve-ci.py"]
 # The flag is read off the (fast-flashing) frames; assert their pixel hash.
 expect = "8fc8afc0cd8c6b1daa9353efc8ef531505ad01a3b6e94bbdbab73da275dcdffa"

@@ -17,10 +17,12 @@ files = ["src/server.py"]
 name = "zetatwo"
 status = "verify"
 dir = "."
+files = ["solve.py"]
 entrypoint = ["python3", "solve.py", "{host}", "{port}"]
 
 [[solvers]]
 name = "elmer"
 status = "verify"
 dir = "."
+files = ["elmer_solve.py"]
 entrypoint = ["python3", "elmer_solve.py", "{host}", "{port}"]

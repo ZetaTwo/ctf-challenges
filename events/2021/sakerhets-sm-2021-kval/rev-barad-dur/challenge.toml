@@ -9,4 +9,5 @@ files = ["witch_king_of_angmar"]
 name = "solve"
 status = "verify"
 dir = "."
+files = ["solve.py"]
 entrypoint = ["python3", "solve.py"]

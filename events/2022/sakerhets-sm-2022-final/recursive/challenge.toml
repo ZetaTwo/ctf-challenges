@@ -11,6 +11,7 @@ files = ["recursive"]
 name = "flag"
 status = "verify"
 dir = "."
+handout_path = "."
 entrypoint = ["./recursive"]
 stdin = "SSM{D0wn_th3_ro4d_1_go!}\n"
 expect = "Correct!"

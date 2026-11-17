@@ -11,5 +11,6 @@ files = ["cemetery"]
 name = "flag"
 status = "verify"
 dir = "."
+handout_path = "."
 entrypoint = ["./cemetery", "SSM{angr_l3ads_t0_the_darK_s1d3}"]
 expect = "Ok!"

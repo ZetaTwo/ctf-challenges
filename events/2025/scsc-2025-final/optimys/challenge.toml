@@ -9,4 +9,6 @@ files = ["challenge", "flag.enc"]
 name = "zetatwo"
 status = "verify"
 dir = "."
+files = ["solve-zetatwo.py"]
+handout_path = "."
 entrypoint = ["python3", "solve-zetatwo.py"]

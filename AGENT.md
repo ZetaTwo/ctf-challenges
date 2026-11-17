@@ -148,6 +148,14 @@ reference code). Dagger CLI v1.0.0-beta.27, module in `ci/` (Python SDK).
   test flag. Solvers ending in `interactive()` get `stdin = "./submitter\n"`
   (add `stdin_delay` when a Python server would swallow it before the shell
   starts).
+- Solvers never see the challenge directory (it holds the flag and
+  non-handout source). A solver in a subdir gets that dir at `/work/<dir>`; a
+  solver at the challenge root (`dir = "."`) gets only its `files` (e.g.
+  `files = ["solve-ci.py"]`) at `/work`. Anything else must come from the
+  handout: `handout_path = "."` puts it next to a root solver (for
+  `./binary` checks), `".."` at the challenge root for a subdir solver
+  reading `../src/...`. If the handout is generated (e.g. dr-evil's pcap),
+  build it in a Dockerfile and use `handout.container_files`.
 - Solvers always get the player handout at `/handout` (handout.files plus
   image files, archives unpacked in place, e.g. LiveCTF
   `/handout/handout/challenge`); `handout_path` also places it where an

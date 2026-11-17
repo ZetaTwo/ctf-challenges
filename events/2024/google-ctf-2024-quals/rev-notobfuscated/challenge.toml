@@ -9,6 +9,7 @@ files = ["attachments/challenge"]
 name = "flag"
 status = "verify"
 dir = "."
+files = ["solve-ci.py"]
 entrypoint = ["python3", "solve-ci.py"]
 privileged = true  # libdebug needs ptrace to recover the folded check
 # The binary prints the flag lowercase (ctf{); submit with CTF{ (see README).
