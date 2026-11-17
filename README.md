@@ -160,7 +160,7 @@ this table.
 | 2024 | LiveCTF 2024 Finals | [Hercules](events/2024/livectf-2024-finals/hercules/README.md) | rev | unknown | verify |
 | 2024 | LiveCTF 2024 Finals | [Lost on the Ocean](events/2024/livectf-2024-finals/lost-on-the-ocean/README.md) | rev | unknown | verify |
 | 2024 | LiveCTF 2024 Finals | [Pwnamp](events/2024/livectf-2024-finals/pwnamp/README.md) | pwn | unknown | verify |
-| 2024 | LiveCTF 2024 Finals | [Rather Susceptible Service](events/2024/livectf-2024-finals/rather-susceptible-service/README.md) | web | unknown | unsupported |
+| 2024 | LiveCTF 2024 Finals | [Rather Susceptible Service](events/2024/livectf-2024-finals/rather-susceptible-service/README.md) | web | unknown | verify |
 | 2024 | LiveCTF 2024 Finals | [Something Rotten](events/2024/livectf-2024-finals/something-rotten/README.md) | misc | unknown | verify |
 | 2024 | LiveCTF 2024 Quals | [Durnk](events/2024/livectf-2024-quals/durnk/README.md) | pwn | unknown | build |
 | 2024 | Säkerhets-SM 2024 Final | [Eclipse](events/2024/sakerhets-sm-2024-final/eclipse/README.md) | rev | unknown | verify |
