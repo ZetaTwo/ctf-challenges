@@ -23,8 +23,7 @@ points at image dimensions/metadata mattering for recovery).
 
 ## Files
 
-- `build.py` — build script that produces `mosad.png` from
-  `original.png`.
-- `mosad.png` — the file handed to contestants.
+- `build.py`, `Dockerfile` — build script that produces the handout
+  `mosad.png` from `original.png`.
 - `original.png` — the pre-mangled source image.
 - `challenge.yml` — challenge metadata (author, flag, deployment config).

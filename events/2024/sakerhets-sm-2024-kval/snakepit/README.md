@@ -23,7 +23,9 @@ the "adventure" for finding the flag inside the script/bytecode.
 
 ## Files
 
-- `challenge.py` — the file handed to contestants.
-- `generate.py`, `build.sh` — build scripts.
-- `solve-ntomsic.py` — a tester's solve script.
+- `generate.py`, `build.sh`, `Dockerfile` — build scripts for the handout
+  `challenge.py` (random keys, so each build differs from the original).
+- `solve-ntomsic.py` — a tester's solve script (written against the
+  original handout).
+- `solve-ci.py` — CI solver that peels the layers of any generated handout.
 - `challenge.yml` — challenge metadata (author, flag, deployment config).

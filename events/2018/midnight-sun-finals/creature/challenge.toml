@@ -2,8 +2,11 @@ status = "verify"
 archetype = "offline"
 flag = "midnight{c4n_you_r3v1ve_4_d34d_snek}"
 
+[build]
+context = "."
+
 [handout]
-files = ["creature"]
+container_files = ["/creature.tgz"]
 
 [[solvers]]
 name = "flag"

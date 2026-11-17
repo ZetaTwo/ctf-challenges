@@ -2,8 +2,11 @@ status = "verify"
 archetype = "offline"
 flag = "fader_abraham"
 
+[build]
+context = "."
+
 [handout]
-files = ["static/mora.png"]
+container_files = ["/build/static/mora.png"]
 
 [[solvers]]
 name = "flag"

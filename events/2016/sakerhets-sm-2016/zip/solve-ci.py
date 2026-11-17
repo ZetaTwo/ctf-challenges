@@ -4,5 +4,5 @@
 # Read flag.txt out of the embedded archive.
 import zipfile
 
-with zipfile.ZipFile("/handout/static/mora.png") as z:
+with zipfile.ZipFile("/handout/mora.png") as z:
     print(z.read("flag.txt").decode())

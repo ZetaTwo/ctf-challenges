@@ -24,7 +24,8 @@ rather than the input/output behavior alone.
 
 ## Files
 
-- `encryptor.py`, `aes.py`, `aes_whitebox_template.py`,
-  `generate-and-test.py` — challenge source and build files.
-- `secret-message.txt` — the encrypted intel handed to contestants.
+- `aes.py`, `aes_whitebox_template.py`, `generate-and-test.py`,
+  `Dockerfile` — challenge source and build files. The build produces the
+  handout: the whitebox `encryptor.py` and the encrypted intel
+  `secret-message.txt`.
 - `challenge.yml` — challenge metadata (author, flag, deployment config).

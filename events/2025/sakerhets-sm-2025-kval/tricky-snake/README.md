@@ -22,7 +22,10 @@ A Python-based crackme (`tricky.py`) — the flag hint
 
 ## Files
 
-- `tricky.py` — the file handed to contestants.
-- `generate.py`, `Makefile` — build files.
-- `solve-mosu.py` — a tester's solve script.
+- `generate.py`, `Makefile`, `Dockerfile` — build files for the handout
+  `tricky.py` (random key, so each build differs from the original).
+- `solve-mosu.py` — a tester's solve script (written against the original
+  handout).
+- `solve-ci.py` — CI solver that extracts the key from any generated
+  handout.
 - `challenge.yml` — challenge metadata (author, flag, deployment config).

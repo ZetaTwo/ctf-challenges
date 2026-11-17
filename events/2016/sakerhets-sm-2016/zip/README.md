@@ -26,5 +26,6 @@ data.
 - `problem.json` — problem metadata (name, score, flag, category).
 - `problem.md` — problem statement (Swedish, shown to contestants).
 - `solution/solution.md` — author's solution notes.
-- `static/mora.png` — the polyglot file handed to contestants.
-- `secret/` — author's build script and original source image.
+- `secret/` — author's build script and original source image; the
+  `Dockerfile` runs it to build the polyglot `static/mora.png` handed to
+  contestants.

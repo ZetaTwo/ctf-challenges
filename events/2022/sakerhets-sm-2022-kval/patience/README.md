@@ -27,7 +27,7 @@ frame by frame (`adjust-timings.py` adjusts frame delays).
 
 ## Files
 
-- `patience.gif` — the file handed to contestants.
 - `frames/` — the individual source frames.
-- `adjust-timings.py`, `Makefile` — build script for assembling the GIF.
+- `adjust-timings.py`, `Makefile`, `Dockerfile` — build script for
+  assembling the handout `patience.gif`.
 - `challenge.yml` — challenge metadata (author, flag, deployment config).

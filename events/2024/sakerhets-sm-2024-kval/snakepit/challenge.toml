@@ -2,12 +2,23 @@ status = "verify"
 archetype = "offline"
 flag = "SSM{th4t_bel0ngs_1n_a_mus3um}"
 
+[build]
+context = "."
+
 [handout]
-files = ["challenge.py"]
+container_files = ["/build/challenge.py"]
+
+[[solvers]]
+name = "ci"
+status = "verify"
+dir = "."
+files = ["solve-ci.py"]
+entrypoint = ["python3", "solve-ci.py"]
 
 [[solvers]]
 name = "ntomsic"
-status = "verify"
+status = "manual"
+reason = "embeds the original handout's outer layer; the handout is now regenerated with fresh keys, see solve-ci.py"
 dir = "."
 files = ["solve-ntomsic.py"]
 entrypoint = ["python3", "solve-ntomsic.py"]

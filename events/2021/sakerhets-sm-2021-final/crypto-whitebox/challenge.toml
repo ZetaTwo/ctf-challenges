@@ -2,8 +2,11 @@ status = "verify"
 archetype = "offline"
 flag = "SSM{Whitebox_Blackbox_Greybox_Watbox}"
 
+[build]
+context = "."
+
 [handout]
-files = ["encryptor.py", "secret-message.txt"]
+container_files = ["/build/encryptor.py", "/build/secret-message.txt"]
 
 [[solvers]]
 name = "flag"

@@ -2,12 +2,23 @@ status = "verify"
 archetype = "offline"
 flag = "SSM{oh_no_my_sssecret_ssstasssh}"
 
+[build]
+context = "."
+
 [handout]
-files = ["tricky.py"]
+container_files = ["/build/tricky.py"]
+
+[[solvers]]
+name = "ci"
+status = "verify"
+dir = "."
+files = ["solve-ci.py"]
+entrypoint = ["python3", "solve-ci.py"]
 
 [[solvers]]
 name = "mosu"
-status = "verify"
+status = "manual"
+reason = "embeds the original handout's key and target; the handout is now regenerated with a fresh key, see solve-ci.py"
 dir = "."
 files = ["solve-mosu.py"]
 entrypoint = ["python3", "solve-mosu.py"]

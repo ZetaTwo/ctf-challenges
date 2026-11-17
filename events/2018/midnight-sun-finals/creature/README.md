@@ -22,3 +22,5 @@ interesting though. Dig it out from that goo.
 ## Files
 
 Original challenge source/handout files as committed to the organizer repo.
+The handout `creature.tgz` is packaged from `creature` by the `Dockerfile`
+(CI builds it; not committed).

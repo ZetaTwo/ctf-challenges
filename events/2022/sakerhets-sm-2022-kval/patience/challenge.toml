@@ -2,8 +2,11 @@ status = "verify"
 archetype = "offline"
 flag = "SSM{glory-fav0urs-th3-patient}"
 
+[build]
+context = "."
+
 [handout]
-files = ["patience.gif"]
+container_files = ["/build/patience.gif"]
 
 [[solvers]]
 name = "frames"
