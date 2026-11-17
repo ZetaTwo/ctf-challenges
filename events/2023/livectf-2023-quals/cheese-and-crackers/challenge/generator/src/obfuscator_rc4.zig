@@ -12,7 +12,7 @@ fn rc4(dst : []u8, src : []const u8, key : []const u8) void {
     
     var i: usize = 0;
     while (i < 256) : (i += 1) { 
-        rc4_state[i] =  @intCast(u8, i);
+        rc4_state[i] =  @intCast(i);
     }
 
     i = 0;

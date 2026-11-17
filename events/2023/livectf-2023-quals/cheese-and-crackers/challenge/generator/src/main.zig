@@ -26,5 +26,5 @@ fn call_module(comptime code : []const u8) callconv(.Inline) !*const fn (*const 
 
     const module = try std.os.mmap(null, code.len, std.os.PROT.READ | std.os.PROT.WRITE | std.os.PROT.EXEC, std.os.linux.MAP.ANONYMOUS | std.os.linux.MAP.PRIVATE, -1, 0);
     std.mem.copy(u8, module, &deobf_code);
-    return @ptrCast(*const fn (*const []const u8) bool, module.ptr);
+    return @ptrCast(module.ptr);
 }

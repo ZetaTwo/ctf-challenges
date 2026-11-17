@@ -45,7 +45,7 @@ pub fn build(b: *std.build.Builder) !void {
     validator_options.addOption([]const u8, "password", challenge_password);
     
     validator.strip = true;
-    validator.install();
+    b.installArtifact(validator);
     validator.addOptions("options", validator_options);
     validator.setLinkerScriptPath(.{.path = "src/validator.ld"});
 
@@ -77,9 +77,9 @@ pub fn build(b: *std.build.Builder) !void {
     exe.addOptions("options", options);
     exe.step.dependOn(&validator.step);
     exe.strip = true;
-    exe.install();
+    b.installArtifact(exe);
 
-    const run_cmd = exe.run();
+    const run_cmd = b.addRunArtifact(exe);
     run_cmd.step.dependOn(b.getInstallStep());
     if (b.args) |args| {
         run_cmd.addArgs(args);
@@ -89,9 +89,7 @@ pub fn build(b: *std.build.Builder) !void {
     run_step.dependOn(&run_cmd.step);
 
     const exe_tests = b.addTest(.{
-        .name = "main-tests",
-        .kind = .test_exe,
-        .root_source_file =  FileSource.relative("src/main.zig"),
+        .root_source_file = FileSource.relative("src/main.zig"),
         .target = target,
         .optimize = optimize,
     });

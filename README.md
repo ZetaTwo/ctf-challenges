@@ -133,7 +133,7 @@ this table.
 | 2021 | Säkerhets-SM 2021 Kval | [Durins Dörrar](events/2021/sakerhets-sm-2021-kval/rev-durins-dorrar/README.md) | rev | unknown | verify |
 | 2021 | Säkerhets-SM 2021 Kval | [Gissa Talet](events/2021/sakerhets-sm-2021-kval/pwn-gissa-talet/README.md) | pwn | unknown | verify |
 | 2021 | Säkerhets-SM 2021 Kval | [Isengård](events/2021/sakerhets-sm-2021-kval/rev-isengard/README.md) | rev | unknown | verify |
-| 2021 | Säkerhets-SM 2021 Kval | [Kodlås](events/2021/sakerhets-sm-2021-kval/rev-kodlas/README.md) | rev | unknown | unsupported |
+| 2021 | Säkerhets-SM 2021 Kval | [Kodlås](events/2021/sakerhets-sm-2021-kval/rev-kodlas/README.md) | rev | unknown | verify |
 | 2021 | Säkerhets-SM 2021 Kval | [Mosad bild](events/2021/sakerhets-sm-2021-kval/forensics-mosad/README.md) | forensics | unknown | verify |
 | 2021 | Säkerhets-SM 2021 Kval | [Spy Game](events/2021/sakerhets-sm-2021-kval/misc-spy-game/README.md) | misc | unknown | manual |
 | 2022 | Google CTF 2022 Quals | [Segfault Labyrinth](events/2022/google-ctf-2022-quals/misc-segfault-labyrinth/README.md) | misc | unknown | verify |
@@ -151,7 +151,7 @@ this table.
 | 2022 | Säkerhets-SM 2022 Kval | [Svinstian - Affischproblemet](events/2022/sakerhets-sm-2022-kval/svinstian/README.md) | crypto | easy | unsupported |
 | 2023 | Google CTF 2023 Quals | [Mine The Gap](events/2023/google-ctf-2023-quals/misc-mine-the-gap/README.md) | misc | unknown | manual |
 | 2023 | LiveCTF 2023 Finals | [The Way](events/2023/livectf-2023-finals/the-way/README.md) | rev | unknown | verify |
-| 2023 | LiveCTF 2023 Quals | [Cheese and Crackers](events/2023/livectf-2023-quals/cheese-and-crackers/README.md) | rev | unknown | manual |
+| 2023 | LiveCTF 2023 Quals | [Cheese and Crackers](events/2023/livectf-2023-quals/cheese-and-crackers/README.md) | rev | unknown | verify |
 | 2023 | Säkerhets-SM 2023 Final | [Condolences](events/2023/sakerhets-sm-2023-final/congratulations/README.md) | rev | unknown | verify |
 | 2023 | Säkerhets-SM 2023 Final | [Fixar-Frasse](events/2023/sakerhets-sm-2023-final/fixarfrasse/README.md) | web | unknown | verify |
 | 2023 | Säkerhets-SM 2023 Final | [Krösus Sork](events/2023/sakerhets-sm-2023-final/krosus-sork/README.md) | web | unknown | unsupported |

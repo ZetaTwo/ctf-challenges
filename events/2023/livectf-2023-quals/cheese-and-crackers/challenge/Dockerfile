@@ -10,9 +10,9 @@ RUN apt-get update && \
     apt-get install -y --no-install-recommends ${REQUIRED_PACKAGES} && \
     rm -rf /var/lib/apt/lists/*
 
-RUN curl -O https://ziglang.org/builds/zig-linux-x86_64-0.11.0-dev.1987+a2c6ecd6d.tar.xz
-RUN tar xf zig-linux-x86_64-0.11.0-dev.1987+a2c6ecd6d.tar.xz
-RUN mv zig-linux-x86_64-0.11.0-dev.1987+a2c6ecd6d /usr/local/zig
+RUN curl -O https://ziglang.org/download/0.11.0/zig-linux-x86_64-0.11.0.tar.xz
+RUN tar xf zig-linux-x86_64-0.11.0.tar.xz
+RUN mv zig-linux-x86_64-0.11.0 /usr/local/zig
 
 COPY generator/ /generator
 COPY server/ /home/livectf/
