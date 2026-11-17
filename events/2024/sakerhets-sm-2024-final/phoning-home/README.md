@@ -21,15 +21,25 @@ we suspect some bad actors have infected the lake admin laptop.
 A network-forensics challenge built around a simulated malware
 infection: a `victim`/`c2`/`dumper` set of containers (see
 `docker-compose.yml`) generate a malware C2 traffic capture
-(`c2/malware.py`, `c2/server.py`) that contestants analyze — the actual
-`.pcap` handout is distributed externally (Google Drive link in
+(`c2/malware.py`, `c2/server.py`) that contestants analyze — the original
+`.pcap` handout was distributed externally (Google Drive link in
 `challenge.yml`), not committed to the repo.
+
+For CI the capture is rebuilt offline by `generate/`: it reuses the real
+HTTP malware download and RC4 C2 protocol and adds synthetic DNS/HTTPS
+browsing noise, avoiding the original Chrome/compose setup and external
+internet. The solve path (reverse the downloaded malware, decrypt the C2
+channel) is unchanged.
 
 ## Files
 
-- `victim/`, `c2/`, `dumper/` — the containers used to generate the
-  traffic capture (Dockerfiles, malware/C2 source).
-- `docker-compose.yml`, `Makefile` — build/deployment files.
-- `solve-ntomsic.py` — a tester's solve script.
+- `victim/`, `c2/`, `dumper/` — the original containers used to generate
+  the traffic capture (Dockerfiles, malware/C2 source).
+- `docker-compose.yml`, `Makefile` — original build/deployment files.
+- `generate/` — offline handout generator used by CI (crafts an
+  equivalent `capture.pcap`).
+- `solve-ci.py` — CI solver: reads `/handout/capture.pcap`, finds the C2
+  stream, derives the RC4 key and decrypts the flag.
+- `solve-ntomsic.py` — a tester's solve script (tied to the original pcap).
 - `challenge.yml` — challenge metadata (author, flag, deployment config,
   external handout link).
