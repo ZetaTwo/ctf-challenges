@@ -1,16 +1,21 @@
-# Serves the prebuilt 32-bit PIE `chall` under nsjail against the exact i386
-# glibc 2.27 the challenge shipped (src/libc.so.6), so the solver can resolve
-# a ret2libc from that same file. i386/ubuntu:18.04 supplies the matching
-# loader and a 32-bit /bin/sh for the final shell. Deploy-only change; the
-# challenge binary is unchanged. Built from the challenge root for src/.
+# Builds src/blinderpwn.c (32-bit PIE, src/Makefile) with i386/ubuntu:18.04's
+# toolchain and serves it under nsjail against that image's own i386 glibc
+# 2.27. The binary and that libc are the player handout (/dist in the chroot),
+# so the solver resolves its ret2libc from exactly the deployed libc.
+# Built from the challenge root for src/.
+FROM i386/ubuntu:18.04 AS build
+RUN apt-get update && apt-get install -y --no-install-recommends gcc libc6-dev make && rm -rf /var/lib/apt/lists/*
+COPY src/Makefile src/blinderpwn.c /build/
+RUN make -C /build blinderpwn
+
 FROM i386/ubuntu:18.04 AS chroot
 
 RUN groupadd -g 1337 ctf && useradd -r -u 1337 -g ctf ctf
 RUN mkdir -p /home/ctf
-COPY docker/chall /home/ctf/chall
+COPY --from=build /build/blinderpwn /home/ctf/chall
 COPY docker/flag /home/ctf/flag
-COPY src/libc.so.6 /lib/i386-linux-gnu/libc.so.6
 RUN chmod 755 /home/ctf/chall && chown root:ctf /home/ctf/flag && chmod 440 /home/ctf/flag
+RUN mkdir /dist && cp /home/ctf/chall /dist/chall && cp -L /lib/i386-linux-gnu/libc.so.6 /dist/libc.so.6
 
 FROM ghcr.io/google/nsjail/nsjail:latest
 

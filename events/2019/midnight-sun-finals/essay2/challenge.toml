@@ -10,3 +10,6 @@ context = "."
 [service]
 port = 31337
 protocol = "tcp"
+[handout]
+container_files = ["/essay.tar.gz"]
+

@@ -13,11 +13,15 @@ privileged = true
 # still prints the "== proof-of-work: disabled ==" line the healthcheck expects.
 files = { "/kctf/pow/pow.conf" = "0\n" }
 
+[handout]
+files = ["attachments/README.txt"]
+container_files = ["/dist/firmware.ihx", "/dist/captured_transmission.dat"]
+
 [[solvers]]
 name = "healthcheck"
 status = "verify"
 reason = "kCTF healthcheck: asserts a known transmission, does not recover the flag"
 dir = "healthcheck"
 image = "healthcheck/Dockerfile"
-entrypoint = ["python3", "healthcheck.py", "{host}", "{port}"]
+entrypoint = ["python3", "healthcheck.py", "{host}", "{port}", "/handout/firmware.ihx"]
 success = "exit"

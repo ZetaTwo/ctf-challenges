@@ -10,6 +10,9 @@ RUN groupadd -r ctf && useradd -r -g ctf ctf
 #add chall items
 ADD src/keystore.py /home/ctf/keystore.py
 ADD src/static/index.html /home/ctf/static/index.html
+# Player handout: the corrupted capture, packaged as shipped.
+COPY src/capture_corrupted.pcap /tmp/handout/src/capture_corrupted.pcap
+RUN tar -C /tmp/handout -czf /whistleblower.tar.gz src && rm -rf /tmp/handout
 
 #set some proper permissions
 RUN chown -R root:ctf /home/ctf

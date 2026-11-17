@@ -9,6 +9,9 @@ context = "."
 port = 5000
 protocol = "http"
 
+[handout]
+container_files = ["/dist/secretdiary.tgz"]
+
 [[solvers]]
 name = "dev"
 status = "verify"

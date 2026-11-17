@@ -13,6 +13,8 @@
 # limitations under the License.
 FROM gcr.io/kctf-docker/healthcheck@sha256:57c1002a2a8b8741bd2f6b9ee3e1da2c5b3872459b789255895bb8cdf297b911
 
-COPY firmware.ihx healthcheck_loop.sh healthcheck.py healthz_webserver.py /home/user/
+COPY healthcheck_loop.sh healthcheck.py healthz_webserver.py /home/user/
 
+# The firmware is no longer committed: healthcheck.py takes its path as
+# argv[3], and CI passes the built handout (/handout/firmware.ihx).
 CMD kctf_drop_privs /home/user/healthcheck_loop.sh & /home/user/healthz_webserver.py

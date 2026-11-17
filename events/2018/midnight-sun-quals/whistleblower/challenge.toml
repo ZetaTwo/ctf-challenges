@@ -9,6 +9,9 @@ context = "."
 port = 80
 protocol = "http"
 
+[handout]
+container_files = ["/whistleblower.tar.gz"]
+
 [[solvers]]
 name = "default"
 status = "manual"

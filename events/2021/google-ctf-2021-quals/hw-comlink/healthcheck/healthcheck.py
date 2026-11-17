@@ -31,7 +31,7 @@ print(r.recvuntil('== proof-of-work: '))
 if r.recvline().startswith(b'enabled'):
     handle_pow(r)
 
-with open('/home/user/firmware.ihx', 'r') as fin:
+with open(sys.argv[3] if len(sys.argv) > 3 else '/home/user/firmware.ihx', 'r') as fin:
     firmware = fin.read()
 
 #print('Send firmware')

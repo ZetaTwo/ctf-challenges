@@ -12,7 +12,7 @@ protocol = "tcp"
 privileged = true
 
 [handout]
-files = ["docker/chall", "src/libc.so.6"]
+container_files = ["/chroot/dist/chall", "/chroot/dist/libc.so.6"]
 
 [[solvers]]
 name = "default"
@@ -25,5 +25,5 @@ entrypoint = ["python3", "solve.py"]
 name = "ci"
 status = "verify"
 dir = "solution"
-entrypoint = ["python3", "solve-ci.py", "{host}", "{port}", "/handout/src/libc.so.6"]
+entrypoint = ["python3", "solve-ci.py", "{host}", "{port}", "/handout/libc.so.6"]
 timeout = 1800  # DynELF memory walk over the network is slow (~15 min cold; cached after)

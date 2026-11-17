@@ -24,3 +24,5 @@ Followed up by "Essay V2" (`essay2/`) with a bugfix.
 ## Files
 
 Original challenge source/handout files as committed to the organizer repo.
+The binary `essay` and the handout `essay.tar.gz` are built by the
+`Dockerfile` with `build.sh`/`package.sh` (CI builds them; not committed).

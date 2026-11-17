@@ -24,3 +24,5 @@ WILL YOU MAKE IT OUT ALIVE?
 ## Files
 
 Original challenge source/handout files as committed to the organizer repo.
+The binary and the handout `maze.tgz` (binary + libc) are built by
+`docker/Dockerfile` (CI builds them; not committed).

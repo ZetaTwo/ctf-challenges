@@ -24,7 +24,7 @@ unexpected/out-of-domain input to a function.
 ## Files
 
 - `challenge.c`, `Makefile` — challenge source and build files.
-- `container/` — deployment container (Dockerfile, compiled `chall`
-  binary).
+- `container/` — deployment container; its `Dockerfile` builds the handout
+  binary `chall` from `challenge.c` (CI builds it; not committed).
 - `solve-zetatwo.py`, `solve-ntomsic.py` — solve scripts.
 - `challenge.yml` — challenge metadata (author, flag, deployment config).

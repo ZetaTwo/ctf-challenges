@@ -23,3 +23,5 @@ help recover the message.
 ## Files
 
 Original challenge source/handout files as committed to the organizer repo.
+The handout `whistleblower.tar.gz` (just `src/capture_corrupted.pcap`) is
+packaged by the `Dockerfile` (CI builds it; not committed).

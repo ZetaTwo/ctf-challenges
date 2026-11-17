@@ -24,3 +24,6 @@ Service: `http://secretdiary-01.play.midnightsunctf.se:5000`.
 ## Files
 
 Original challenge source/handout files as committed to the organizer repo.
+The `Dockerfile` seeds `challenge.sqlite` with `dev/generate.py` and
+packages the handout `dist/secretdiary.tgz` (`app.py`); neither is
+committed.

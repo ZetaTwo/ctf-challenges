@@ -3,7 +3,8 @@ archetype = "service"
 flag = "SSM{what_1s_a_funct1on_dom4in}"
 
 [build]
-context = "container"
+context = "."
+dockerfile = "container/Dockerfile"
 
 [service]
 port = 1337
@@ -11,7 +12,8 @@ protocol = "tcp"
 privileged = true
 
 [handout]
-files = ["container/chall", "challenge.c"]
+files = ["challenge.c"]
+container_files = ["/chroot/home/ctf/chall"]
 
 [[solvers]]
 name = "ntomsic"

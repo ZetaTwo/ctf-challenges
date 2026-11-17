@@ -13,6 +13,9 @@ privileged = true
 # still prints the "== proof-of-work: disabled ==" line the healthcheck expects.
 files = { "/kctf/pow/pow.conf" = "0\n" }
 
+[handout]
+container_files = ["/chroot/home/user/challenge"]
+
 [[solvers]]
 name = "healthcheck"
 status = "verify"

@@ -29,9 +29,11 @@ covered by that repo's Apache 2.0 license (see `LICENSE`).
 ## Files
 
 - `src/`, `kernel.Dockerfile`, `Dockerfile`, `Makefile` — kernel patch,
-  build config, and build files.
-- `build/` — the compiled kernel image and initramfs archives.
-- `historylesson.zip` — the handout given to contestants.
+  build config, and build files (as shipped; the two Dockerfiles are part
+  of the handout).
+- `ci.Dockerfile` — CI build: the kernel and initramfs archives (`build/`
+  in the Makefile flow), the handout `historylesson.zip`, and the served
+  image. None of these outputs are committed.
 - `dist/` — packaging Makefile for the handout.
 - `solve-zetatwo/`, `solve-ntomsic.py` — solve scripts.
 - `LICENSE` — Apache 2.0 license (inherited from the borrowed potluckctf

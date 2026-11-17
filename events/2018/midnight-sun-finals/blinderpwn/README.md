@@ -23,3 +23,6 @@ it was nothing to me but expensive!
 ## Files
 
 Original challenge source/handout files as committed to the organizer repo.
+The handout (`chall` and its i386 `libc.so.6`) is built by
+`docker/Dockerfile` from `src/` on i386/ubuntu:18.04 (CI builds it; not
+committed).

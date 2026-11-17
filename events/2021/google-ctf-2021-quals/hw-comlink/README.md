@@ -35,7 +35,9 @@ peripheral's implementation.
 - `challenge/` — challenge source: the Z80+AES emulator, firmware, build
   files, server.
 - `healthcheck/` — deployment healthcheck.
-- `attachments/` — files handed to contestants (firmware, captured
-  transmission).
+- `attachments/` — the handout README. The rest of the handout (the
+  firmware `firmware.ihx` and `captured_transmission.dat`) is built by
+  `challenge/Dockerfile` (CI builds it; not committed). The transmission
+  rebuilds byte-identical to the original.
 - `ORIGINAL_README.md` — Google's generic kCTF challenge-authoring
   template, shipped as-is in the original challenge directory.

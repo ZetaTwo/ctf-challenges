@@ -14,9 +14,9 @@
 
 # Please use docker for building your challenges so that SREs can rebuild it
 # if necessary without installing any dependencies.
-chal: src/*.c src/*.h build.dockerfile
+chal: src/*.c src/*.h Dockerfile
 	- docker rm tmp-chal-container 2>/dev/null
-	docker build -t tmp-chal-image -f build.dockerfile .
+	docker build --target build -t tmp-chal-image -f Dockerfile .
 	docker run --name tmp-chal-container tmp-chal-image /bin/true
 	docker cp tmp-chal-container:/build/emulator .
 	docker cp tmp-chal-container:/build/captured_transmission.dat .

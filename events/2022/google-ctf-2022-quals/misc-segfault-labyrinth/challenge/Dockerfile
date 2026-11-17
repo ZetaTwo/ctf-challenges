@@ -12,6 +12,13 @@
 # See the License for the specific language governing permissions and
 # limitations under the License.
 
+# Build stage: the author's Makefile (nasm prologue + gcc -O3, stripped).
+FROM ubuntu:20.04 as build
+RUN apt-get update && DEBIAN_FRONTEND=noninteractive apt-get install -y --no-install-recommends gcc libc6-dev make nasm binutils && rm -rf /var/lib/apt/lists/*
+WORKDIR /build
+COPY Makefile challenge.c prologue.S seccomp-bpf.h ./
+RUN make challenge
+
 FROM ubuntu:20.04 as chroot
 
 RUN /usr/sbin/useradd --no-create-home -u 1000 user
@@ -20,7 +27,7 @@ RUN apt-get update -y && apt-get upgrade -y
 
 COPY flag.txt /home/user/
 RUN chmod +r /home/user/flag.txt
-COPY challenge /home/user/
+COPY --from=build /build/challenge /home/user/
 RUN chmod +x /home/user/challenge
 
 FROM gcr.io/kctf-docker/challenge@sha256:d884e54146b71baf91603d5b73e563eaffc5a42d494b1e32341a5f76363060fb

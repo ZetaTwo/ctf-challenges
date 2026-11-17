@@ -11,6 +11,9 @@ dockerfile = "docker/Dockerfile"
 port = 1337
 protocol = "tcp"
 
+[handout]
+container_files = ["/maze.tgz"]
+
 [[solvers]]
 name = "solve"
 status = "manual"

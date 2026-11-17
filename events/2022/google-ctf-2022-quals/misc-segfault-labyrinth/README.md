@@ -25,8 +25,7 @@ core to the intended solve path.
 ## Files
 
 - `challenge/` — challenge source (`challenge.c`, `prologue.S`,
-  `seccomp-bpf.h`), `Dockerfile`, prebuilt `challenge`/`challenge-debug`
-  binaries.
+  `seccomp-bpf.h`) and `Dockerfile`, which builds the handout binary
+  `challenge` (CI builds it; not committed).
 - `healthcheck/` — deployment healthcheck.
-- `attachments/` — files handed to contestants.
 - `solution/` — solve script.
