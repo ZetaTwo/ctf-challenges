@@ -1,2 +1,4 @@
 build.js
 *.sage.py
+solution.js
+container/html/megahash.js

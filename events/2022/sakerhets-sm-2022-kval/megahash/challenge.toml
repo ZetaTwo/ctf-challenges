@@ -3,12 +3,16 @@ archetype = "offline"
 flag = "SSM{th3_MEGAHASH_m3ga_c00l}"
 
 [build]
-context = "container"
+context = "."
+dockerfile = "container/Dockerfile"
+
+[handout]
+container_files = ["/usr/share/nginx/html/megahash.js"]
 
 [[solvers]]
-name = "solution"
+name = "ci"
 status = "verify"
 dir = "."
-files = ["solution.js"]
-entrypoint = ["node", "solution.js"]
+files = ["solve-ci.js"]
+entrypoint = ["node", "solve-ci.js"]
 base_image = "node:22-slim"

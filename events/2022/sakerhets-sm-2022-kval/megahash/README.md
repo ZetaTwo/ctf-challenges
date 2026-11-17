@@ -28,6 +28,10 @@ in the same event's Final stage.
 
 - `challenge.js.tpl`, `megahash.js.tpl`, `build.js.tpl`, `build.py`,
   `Makefile` — challenge source and build files.
-- `container/` — deployment container (Dockerfile).
-- `solution.js`, `solution.js.tpl` — solve scripts.
+- `container/` — deployment container (Dockerfile); its build stage
+  generates the page script `html/megahash.js`, which is also the handout.
+- `solution.js.tpl` — author's inverse; `build.py` emits `solution.js`
+  from it alongside each build.
+- `solve-ci.js` — CI solver: inverts the hash using only the handout
+  `megahash.js`.
 - `challenge.yml` — challenge metadata (author, flag, deployment config).

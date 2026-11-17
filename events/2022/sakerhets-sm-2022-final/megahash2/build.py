@@ -15,7 +15,7 @@ with open('build.js.tpl', 'r') as fin:
 with open('challenge.js.tpl', 'r') as fin:
     challenge_template = fin.read()
 
-parameters = json.loads(subprocess.check_output(['sage', 'generate_parameters.sage', str(HASH_LEN)]).decode())
+parameters = json.loads(subprocess.check_output(['python3', 'generate_parameters.py', str(HASH_LEN)]).decode())
 rand_mat_n_js = '],\n\t['.join(', '.join(f'{x:#04x}' for x in row) for row in parameters['matrix'])
 rand_mat_inv_n_js = '],\n\t['.join(', '.join(f'{x:#04x}' for x in row) for row in parameters['matrix_inv'])
 
