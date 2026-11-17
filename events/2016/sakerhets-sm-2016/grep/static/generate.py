@@ -1,9 +1,8 @@
 import random
 
 with open('/usr/share/dict/words', 'r') as f:
-	words = list(map(lambda x: x.strip(), f.read().split('\n')))
-
-words = words[100:]
+	words = [x.strip() for x in f.read().split('\n')]
+	words = words[100:]
 
 with open('passwords.txt', 'w') as f:
 	for i in range(1000000):
