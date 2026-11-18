@@ -1,4 +1,4 @@
 status = "unsupported"
-reason = "bonus flag of fixarfrasse; no artifacts of its own, so its recovery is exercised by the fixarfrasse verification"
+reason = "bonus flag of fixarfrasse with no artifacts of its own: the fixarfrasse service returns it (FLAG2) only on a full fix. Its recovery IS asserted in CI by fixarfrasse's `krosus-sork-bonus` verify solver (expect = this flag), so it has no standalone build/service here"
 archetype = "offline"
 flag = "SSM{man_saljer_den_till_dumbommar_och_sa_blir_man_rik_he_he}"

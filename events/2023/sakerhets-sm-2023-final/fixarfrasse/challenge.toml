@@ -20,3 +20,14 @@ dir = "solve-zetatwo"
 # solve.py reads ../src/vuln/index.php (the handout).
 handout_path = ".."
 entrypoint = ["python3", "solve.py", "{url}"]
+
+[[solvers]]
+# The same full-fix submission also earns the companion bonus flag of
+# ../krosus-sork (/evaluate returns FLAG2 only when every vuln is fixed),
+# so asserting it here is what verifies krosus-sork.
+name = "krosus-sork-bonus"
+status = "verify"
+dir = "solve-zetatwo"
+handout_path = ".."
+entrypoint = ["python3", "solve.py", "{url}"]
+expect = "SSM{man_saljer_den_till_dumbommar_och_sa_blir_man_rik_he_he}"
