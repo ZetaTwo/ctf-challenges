@@ -26,7 +26,7 @@ entrypoint = ["python3", "solve.py", "--network", "{host}:{port}"]
 [[solvers]]
 name = "ci"
 status = "manual"
-reason = "WIP: derives the msvcrt gadgets from the handout dll and leaks the base at runtime; the ROP reaches control flow but the gets() target (main's return slot) still needs pinning for the current Wine, and the per-connection xvfb+wine service is flaky"
+reason = "WIP: derives the msvcrt gadgets from the handout dll and leaks the base at runtime. STACK_WRITE is now set for the current winehq-stable 10.0.0.0~bullseye-1 (main's frame base is a deterministic 0x7ffffe2ffee0, measured under the real service invocation), but the solver still does not retrieve the flag (exit 0, flag absent — the chain/execve path needs more work), the per-connection xvfb+wine service is slow/flaky, and Wine is unpinned upstream so the address will drift again on the next release"
 dir = "solution"
 entrypoint = ["python3", "solve-ci.py", "{host}", "{port}"]
 timeout = 600
