@@ -11,8 +11,8 @@ A personal archive of CTF challenges **authored by Calle Svensson**
 <calle.svensson@zeta-two.com>`), pulled out of various CTF-organizer repos
 where they originally lived mixed in with challenges by other authors. The
 goal is one place with every challenge's source, handout, and solution
-files, plus a short cover page per challenge. Currently a private, local-only
-repo — not pushed anywhere, no decision yet on whether/when it goes public.
+files, plus a short cover page per challenge. The repo is
+public on GitHub (`ZetaTwo/ctf-challenges`).
 
 ## Layout
 
@@ -85,7 +85,8 @@ unknown — ask the user).
    the user if a new case doesn't clearly fit the existing pattern.
 5. Copy confirmed challenge dirs verbatim into
    `events/<year>/<event-slug[-quals|-finals]>/<slug>/`. Flags are kept
-   as-is (user decision — private archive for now).
+   as-is (user decision — these are all old challenges, so visible flags are
+   fine).
 6. **Check for a pre-existing `README.md`** in the copied challenge dir
    before writing the cover page — if one exists (original author's dev
    notes), `mv` it to `ORIGINAL_README.md` first, don't clobber it. (The
