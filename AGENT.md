@@ -135,7 +135,7 @@ reference code). Dagger CLI v1.0.0-beta.27, module in `ci/` (Python SDK).
   select one; `scripts/ci.sh` runs only what changed vs `main`.
   Failure details only show with `dagger -vvv --progress=plain check ...`.
 - `dagger api call report` prints a status table;
-  `dagger api call verifications challenge --path=<p> solve --solver=<name>`
+  `dagger api call verifications get --key=<p> solve --solver=<name>`
   runs one solver.
 - After changing any function signature in `ci/src/ci/`, run
   `dagger -y generate` (regenerates `ci/sdk/entrypoint/types.dang`).

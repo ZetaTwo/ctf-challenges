@@ -25,6 +25,53 @@ separate stages (e.g. `events/2018/midnight-sun-quals/`,
 
 For how challenges are imported and indexed (source repos, helper scripts), see [docs/MAINTAINING.md](docs/MAINTAINING.md).
 
+## Building and testing
+
+Most challenges can be built and checked automatically: the challenge is built,
+a solution is run against it and the flag it finds is compared to the real
+one. This runs in containers with [Dagger](https://dagger.io), so all you need
+is Docker and the Dagger CLI. Use the same Dagger version as the CI:
+
+```sh
+curl -fsSL https://dl.dagger.io/dagger/install.sh \
+  | DAGGER_VERSION=v1.0.0-beta.27 BIN_DIR="$HOME/.local/bin" sh
+```
+
+Then, from the root of the repository:
+
+```sh
+# List all available checks
+dagger check -l --all
+
+# Build a single challenge
+dagger check --ci-build=events/2026/sakerhets-sm-2026-kval/lottery
+
+# Build a single challenge, run its solvers and check the flag
+dagger check --ci-verification=events/2026/sakerhets-sm-2026-kval/lottery
+
+# Run one solver and show its output (solver names are in challenge.toml)
+dagger api call verifications \
+  get --key=events/2026/sakerhets-sm-2026-kval/lottery \
+  solve --solver=ci
+
+# Check only the challenges you have changed compared to main (needs PyYAML)
+scripts/ci.sh
+
+# Check everything (this takes a long time)
+dagger check
+```
+
+If a check fails, add `-vvv --progress=plain` to see the full output.
+
+The CI column in the index below shows what is checked for each challenge:
+
+| Status | Meaning |
+|---|---|
+| `verify` | Built, solved and flag checked automatically |
+| `build` | Only the build is checked |
+| `manual` | Has to be tested by hand |
+| `unsupported` | Not covered by the CI, see the reason in its `challenge.toml` |
+
 ## Index
 
 <!-- BEGIN CHALLENGE INDEX -->
