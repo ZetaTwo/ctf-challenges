@@ -1,8 +1,6 @@
 name: Verify challenges
+# Automatic runs are paused while the CI setup is being built (see TODO.md).
 on:
-  pull_request:
-  push:
-    branches: [main]
   workflow_dispatch:
 
 env:

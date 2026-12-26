@@ -11,3 +11,8 @@
 * Go through every challenge and validate it manually
   * The handout contains exactly what players should get: nothing missing, no flag, solution or non-public source
   * The service starts and works when run locally (where there is one)
+* Re-enable automatic CI runs once the CI setup is done (currently manual only)
+  * Only check challenges changed since the last good run on `main`, not the whole archive
+  * Only check the README index for docs-only changes
+  * For changes to the CI code itself, check a small representative sample of challenges
+  * Keep the full run as a manual option
