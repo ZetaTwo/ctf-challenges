@@ -12,13 +12,13 @@ format. Helper scripts:
   cloned repo for author metadata / git-blame signals to find candidate
   challenges.
 - `scripts/generate_index.py` — rebuilds the sources table below and the
-  challenge index in the root `README.md`, from `sources.yaml` and each
+  challenge index in the root `README.md`, from `docs/sources.yaml` and each
   challenge's front-matter. Run after adding a source repo URL or importing
   challenges.
 
 ## Sources
 
-Tracked in `sources.yaml` (event name, source repo URL, subdirectory `path`
+Tracked in `docs/sources.yaml` (event name, source repo URL, subdirectory `path`
 when several events share one repo, and import status). Update that file —
 filling in a `repo` URL, a `path` for shared repos, or flipping `status` to
 `in-progress`/`done` — then rerun `scripts/generate_index.py` to refresh

@@ -31,7 +31,7 @@ it's baked into the slug. Single-stage events just don't have the suffix.
 Root files:
 - `README.md` — project overview + two auto-generated tables (Sources,
   Challenge Index) between `<!-- BEGIN/END ... -->` markers.
-- `sources.yaml` — one entry per event: `event`, `repo`, `path` (subdir
+- `docs/sources.yaml` — one entry per event: `event`, `repo`, `path` (subdir
   within the repo when several events share one repo), `status`
   (`not-started` / `in-progress` / `done`), optional free-text `note`.
 - `templates/CHALLENGE_README.md.template` — the per-challenge cover-page
@@ -41,7 +41,7 @@ Root files:
   back to a git-blame-by-directory summary. **Surfaces candidates only —
   never trust it blindly, see gotchas below.**
 - `scripts/generate_index.py` — rebuilds both README tables from
-  `sources.yaml` and every challenge's front-matter. Run after any import;
+  `docs/sources.yaml` and every challenge's front-matter. Run after any import;
   `--check` (run by `scripts/ci.sh` and CI) fails if README.md is stale.
 
 ## Current state (as of the 2021 import)
@@ -59,10 +59,10 @@ Root files:
 | 2021 Quals | *(none — confirmed empty, see below)* |
 | 2021 Finals | secret-diary |
 
-All Midnight Sun sources in `sources.yaml` are `status: done`. One commit
+All Midnight Sun sources in `docs/sources.yaml` are `status: done`. One commit
 per source repo (see `git log`).
 
-**Not started yet** (`status: not-started` in `sources.yaml`): Google CTF
+**Not started yet** (`status: not-started` in `docs/sources.yaml`): Google CTF
 2021–2024 (one shared repo, `google/google-ctf`), LiveCTF Finals/Quals
 2022–2026 (one repo per year), Säkerhets-SM 2016–2026 (several years share
 `Kodsport/sakerhetssm-problemskapning`), and `SNHT ???` (repo URL still
@@ -94,7 +94,7 @@ unknown — ask the user).
 7. Write the cover-page `README.md` per the template.
    Then generate the CI manifest: `scripts/bootstrap_challenge_toml.py --write <dir>`,
    review it, and wire up solvers where feasible (see "Build & CI" below).
-8. Update `sources.yaml` (`path`, `status: done`), run
+8. Update `docs/sources.yaml` (`path`, `status: done`), run
    `scripts/generate_index.py`.
 9. **Before `git add`**: grep the new files for secrets/PII (private keys,
    participant DBs/emails — organizer-only cruft that sometimes sits next

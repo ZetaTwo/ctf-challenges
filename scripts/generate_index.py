@@ -6,7 +6,7 @@ Two tables are kept in sync:
   (event-slug carries a -quals/-finals suffix when an event has separate
   stages), parses each file's YAML front-matter, and writes a table between
   the CHALLENGE INDEX markers.
-- Sources: reads sources.yaml (event name / source repo / import status)
+- Sources: reads docs/sources.yaml (event name / source repo / import status)
   and writes a table between the SOURCES markers in docs/MAINTAINING.md.
 
 With --check, nothing is written; exits 1 if README.md is out of date.
@@ -22,7 +22,7 @@ ROOT = Path(__file__).resolve().parent.parent
 EVENTS_DIR = ROOT / "events"
 ROOT_README = ROOT / "README.md"
 MAINTAINING_DOC = ROOT / "docs" / "MAINTAINING.md"
-SOURCES_FILE = ROOT / "sources.yaml"
+SOURCES_FILE = ROOT / "docs" / "sources.yaml"
 
 CHALLENGE_BEGIN = "<!-- BEGIN CHALLENGE INDEX -->"
 CHALLENGE_END = "<!-- END CHALLENGE INDEX -->"

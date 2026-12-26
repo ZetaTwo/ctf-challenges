@@ -39,7 +39,7 @@ if [[ $all -eq 0 ]]; then
     for f in "${changed[@]}"; do
         case "$f" in
             events/*/*/*/*) ;;
-            *.md|sources.yaml|templates/*|scripts/generate_index.py|scripts/find_author_challenges.py) ;;
+            *.md|docs/*|templates/*|scripts/generate_index.py|scripts/find_author_challenges.py) ;;
             *) echo "Infrastructure change ($f): running all checks."; all=1; break ;;
         esac
     done
