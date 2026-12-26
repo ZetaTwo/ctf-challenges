@@ -5,6 +5,10 @@ from the various CTF-organizer repositories they were originally written in.
 Each challenge keeps its original source, handout, and solution files
 alongside a cover-page `README.md` with context about the challenge.
 
+> **Note:** This repository is still being organized and cleaned up.
+> Structure, metadata, and contents may change as more challenges are
+> imported and tidied.
+
 ## Layout
 
 ```
