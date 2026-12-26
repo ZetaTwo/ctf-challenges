@@ -20,7 +20,7 @@ repo — not pushed anywhere, no decision yet on whether/when it goes public.
 events/<year>/<event-slug>/<challenge-slug>/
   README.md              # cover page: YAML front-matter + description/context
   ORIGINAL_README.md     # only if the source challenge shipped its own README (preserved, not overwritten)
-  ...                    # original challenge files as-is (source, Dockerfile, handout, solution, flag, etc)
+  ...                    # challenge files (source, Dockerfile, handout, solution, flag, etc)
 ```
 
 `<event-slug>` gets a `-quals` / `-finals` suffix when an event has separate

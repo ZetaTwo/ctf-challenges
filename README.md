@@ -1,9 +1,10 @@
 # CTF Challenges by ZetaTwo
 
-An archive of CTF challenges authored by Calle Svensson (`zetatwo`), collected
-from the various CTF-organizer repositories they were originally written in.
-Each challenge keeps its original source, handout, and solution files
-alongside a cover-page `README.md` with context about the challenge.
+This is a collection of CTF challenges I've made over the years for various
+competitions. You'll find source code, handouts and solutions here, along with
+a short README for each challenge. Some of them have been changed since the
+competition they were used in, for example to keep them building and solvable
+today, so don't expect everything to be exactly as it was back then.
 
 > [!WARNING]
 > This repository is still being organized and cleaned up.
@@ -15,7 +16,7 @@ alongside a cover-page `README.md` with context about the challenge.
 ```
 events/<year>/<event-slug>/<challenge-slug>/
   README.md          # cover page: metadata front-matter + description/context
-  ...                # original challenge files (source, Dockerfile, handout, solution, etc)
+  ...                # challenge files (source, Dockerfile, handout, solution, etc)
 ```
 
 `<event-slug>` gets a `-quals` / `-finals` suffix when an event is split into
