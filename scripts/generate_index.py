@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Regenerate the generated tables in the root README.md.
+"""Regenerate the generated tables.
 
 Two tables are kept in sync:
 - Challenge index: walks events/<year>/<event-slug>/<challenge>/README.md
@@ -7,7 +7,7 @@ Two tables are kept in sync:
   stages), parses each file's YAML front-matter, and writes a table between
   the CHALLENGE INDEX markers.
 - Sources: reads sources.yaml (event name / source repo / import status)
-  and writes a table between the SOURCES markers.
+  and writes a table between the SOURCES markers in docs/MAINTAINING.md.
 
 With --check, nothing is written; exits 1 if README.md is out of date.
 """
@@ -21,6 +21,7 @@ import yaml
 ROOT = Path(__file__).resolve().parent.parent
 EVENTS_DIR = ROOT / "events"
 ROOT_README = ROOT / "README.md"
+MAINTAINING_DOC = ROOT / "docs" / "MAINTAINING.md"
 SOURCES_FILE = ROOT / "sources.yaml"
 
 CHALLENGE_BEGIN = "<!-- BEGIN CHALLENGE INDEX -->"
@@ -100,25 +101,30 @@ def replace_between_markers(text, begin, end, content):
 
 
 def main():
-    text = ROOT_README.read_text() if ROOT_README.exists() else ""
-
     challenges = load_challenges()
-    text = replace_between_markers(
-        text, CHALLENGE_BEGIN, CHALLENGE_END, render_challenge_table(challenges)
+    readme = replace_between_markers(
+        ROOT_README.read_text(), CHALLENGE_BEGIN, CHALLENGE_END,
+        render_challenge_table(challenges),
     )
 
     sources = load_sources()
-    text = replace_between_markers(
-        text, SOURCES_BEGIN, SOURCES_END, render_sources_table(sources)
+    doc = replace_between_markers(
+        MAINTAINING_DOC.read_text(), SOURCES_BEGIN, SOURCES_END,
+        render_sources_table(sources),
     )
 
+    targets = [(ROOT_README, readme), (MAINTAINING_DOC, doc)]
     if "--check" in sys.argv[1:]:
-        if text != ROOT_README.read_text():
-            raise SystemExit("README.md is out of date: run scripts/generate_index.py")
-        print("README.md is up to date")
+        stale = [p.name for p, new in targets if new != p.read_text()]
+        if stale:
+            raise SystemExit(
+                f"{', '.join(stale)} out of date: run scripts/generate_index.py"
+            )
+        print("generated tables are up to date")
         return
 
-    ROOT_README.write_text(text)
+    for path, new in targets:
+        path.write_text(new)
     print(f"indexed {len(challenges)} challenge(s), {len(sources)} source(s)")
 
 
