@@ -107,7 +107,7 @@ this table.
 | 2018 | Midnight Sun 2018 Quals | [diary](events/2018/midnight-sun-quals/diary/README.md) | forensics | easy | verify |
 | 2018 | Midnight Sun 2018 Quals | [whistleblower](events/2018/midnight-sun-quals/whistleblower/README.md) | crypto | medium | verify |
 | 2019 | Midnight Sun 2019 Finals | [Essay](events/2019/midnight-sun-finals/essay/README.md) | pwn | unknown | verify |
-| 2019 | Midnight Sun 2019 Finals | [Essay V2](events/2019/midnight-sun-finals/essay2/README.md) | pwn | unknown | build |
+| 2019 | Midnight Sun 2019 Finals | [Essay V2](events/2019/midnight-sun-finals/essay2/README.md) | pwn | unknown | verify |
 | 2019 | Midnight Sun 2019 Quals | [Dr. Evil](events/2019/midnight-sun-quals/dr-evil/README.md) | forensics | unknown | verify |
 | 2019 | Midnight Sun 2019 Quals | [polyshell](events/2019/midnight-sun-quals/polyshell/README.md) | misc | unknown | verify |
 | 2019 | Säkerhets-SM 2019 | [Bish Bash Bosh](events/2019/sakerhets-sm-2019/bish-bash-bosh/README.md) | rev | unknown | verify |

@@ -1,5 +1,4 @@
-status = "build"
-reason = "needs printable-ASCII English shellcode: the NUL-free variant of essay (flag: _but_n0_null_byt3z), so the essay NUL-truncation trick is blocked and every byte must be in [0x20,0x7f] and tokenize into dictionary words. int 0x80 (CD 80) isn't printable, so a working solver is a self-modifying English-shellcode decoder built via a short-jump sled — a from-scratch research build, not a wire-up"
+status = "verify"
 archetype = "service"
 flag = "midnight{its_4ll_jUst_d4TA_in_dat_e55ay_but_n0_null_byt3z}"
 
@@ -12,4 +11,11 @@ protocol = "tcp"
 
 [handout]
 container_files = ["/essay.tar.gz"]
+
+[[solvers]]
+name = "default"
+status = "verify"
+dir = "solution"
+files = ["solve-ci.py"]
+entrypoint = ["python3", "solve-ci.py", "{host}", "{port}"]
 
